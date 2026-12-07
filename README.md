@@ -1,0 +1,54 @@
+# Ramadan Du'a & Greetings Coach (MVP)
+
+A mobile-first web app for reverts and solo Muslim learners to practice Ramadan du'as and community greetings **out loud**, with warm, one-tip-at-a-time pronunciation coaching.
+
+Built with Next.js (App Router), TypeScript and Tailwind CSS. No login: progress, mastered phrases and the daily streak live in `localStorage`.
+
+## Quick start
+
+```bash
+npm install
+cp .env.example .env.local   # MOCK_COACH=true works with no API key
+npm run dev                  # http://localhost:3000
+```
+
+Microphone recording needs `localhost` or `https`.
+
+## AI coach
+
+`POST /api/evaluate` (multipart: `audio` blob + `payload` JSON) runs server-side only:
+
+| Setting | Behaviour |
+|---|---|
+| `MOCK_COACH=true` or no key | Built-in practice feedback, same JSON shape |
+| `GEMINI_API_KEY` | Gemini listens to the audio directly (default model `gemini-2.5-flash`, override with `GEMINI_MODEL`) |
+| `OPENAI_API_KEY` | Transcribes with `gpt-4o-transcribe`, then coaches with `gpt-4o-mini` using a strict JSON schema |
+
+If the AI call fails, the route falls back to gentle mock feedback so learners are never stuck.
+`GET /api/evaluate` reports which mode is active.
+
+The system prompt, rubric and strict JSON schema live in [`prompts/pronunciation_coach_prompt.md`](prompts/pronunciation_coach_prompt.md); the server reads the fenced `system-prompt` and `json` blocks at runtime. Responses are also sanitised server-side (one chip per word, one tip, no scores or harsh words).
+
+## Content
+
+All packs and phrases live in [`data/ramadan_dua_coach_pack.json`](data/ramadan_dua_coach_pack.json):
+
+- **Ramadan, Fasting & Night of Power** (5): new crescent, "Innī ṣāʾim", iftar du'a, thanking an iftar host, Laylat al-Qadr du'a
+- **Ramadan & Eid Socials** (6, call-and-response): Ramadan Mubārak / Karīm replies, Taqabbal Allāhu minnā wa minkum, Kull ʿām wa antum bi-khayr, full salām reply, "wa iyyāk"
+- **Daily Purity & Sleep** (5): entering/leaving the washroom, after wuḍūʾ, before sleep, on waking
+
+Every phrase lists its hadith or usage source. **Please have a qualified teacher review the Arabic and sources before launch.**
+
+### Optional recorded audio
+
+Drop MP3s into `public/audio/` named `<phraseId>.mp3` or `<phraseId>-<variantKey>.mp3` (e.g. `rs_ramadan_mubarak-f.mp3`). They are used instead of the browser's text-to-speech when present, at 0.75x and 1.0x.
+
+## Judge Demo Mode
+
+The **Judge Demo** switch in the header backs up your real progress, then loads a 3-day streak and 4 mastered phrases. Switching it off restores your progress.
+
+## Scripts
+
+- `npm run dev`: development server
+- `npm run build`: production build
+- `npm run lint`: ESLint

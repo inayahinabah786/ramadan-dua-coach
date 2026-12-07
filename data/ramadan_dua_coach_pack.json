@@ -1,0 +1,420 @@
+{
+  "schema_version": "1.0",
+  "app": "Ramadan Du'a & Greetings Coach",
+  "notes": "Arabic is fully voweled (tashkeel). Sources are listed per phrase so a teacher can review them. delivery is one of: say_out_loud, say_quietly, before_stepping_in, after_stepping_out, say_in_reply. practice_mode is one of: listen_and_repeat, call_and_response.",
+  "packs": [
+    {
+      "id": "ramadan_fasting",
+      "title": "Ramadan, Fasting & Night of Power",
+      "subtitle": "The moon, the fast, iftar, and the last ten nights",
+      "emoji": "🌙",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "rf_new_moon",
+          "title": "Seeing the new crescent",
+          "arabic": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
+          "transliteration": "Allāhumma ahillahu ʿalaynā bil-yumni wal-īmān, was-salāmati wal-islām, rabbī wa rabbuka-llāh",
+          "meaning": "O Allah, bring this moon upon us with blessing and faith, with safety and Islam. My Lord and your Lord is Allah.",
+          "source": "Jāmiʿ at-Tirmidhī 3451",
+          "key_letters": [
+            { "letter": "ه", "name": "hāʾ", "hint": "A soft breathy 'h' from deep in the throat, like fogging a mirror." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Tighten the middle of the throat as if starting a gentle gulp." },
+            { "letter": "ي", "name": "yāʾ (long ī)", "hint": "Hold the long ī in īmān for two counts." }
+          ],
+          "pronunciation_tip": "Keep the double l in Allāhumma heavy and full, then let 'ahillahu' stay light with a soft h.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "When you first see the new crescent moon, including the moon that begins Ramadan.",
+            "how": "Look toward the moon or the direction it was sighted and say it calmly. The last line, 'my Lord and your Lord is Allah', is addressed to the moon itself."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "rf_inni_saim",
+          "title": "When provoked while fasting",
+          "arabic": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ",
+          "transliteration": "Innī ṣāʾim, innī ṣāʾim",
+          "meaning": "I am fasting, I am fasting.",
+          "source": "Ṣaḥīḥ Muslim 1151",
+          "key_letters": [
+            { "letter": "ص", "name": "ṣād", "hint": "A heavy s: raise the back of the tongue and round the mouth slightly." },
+            { "letter": "ء", "name": "hamza", "hint": "A tiny catch in the throat between ṣā and im." }
+          ],
+          "pronunciation_tip": "Make the ṣ in ṣāʾim heavy, as if saying 'saw' with your tongue pressed low, not a thin 'see'.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "If someone argues with you, insults you or tries to start a fight while you are fasting.",
+            "how": "Say it calmly, not angrily. It reminds you and them that you are holding back for Allah. Many scholars say it aloud to the person, and it is also fine to say it to yourself."
+          },
+          "gender_variants": {
+            "prompt": "Who is speaking?",
+            "default": "m",
+            "options": [
+              { "key": "m", "label": "-im", "audience": "Brother speaking", "arabic": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ", "transliteration": "Innī ṣāʾim, innī ṣāʾim" },
+              { "key": "f", "label": "-imah", "audience": "Sister speaking", "arabic": "إِنِّي صَائِمَةٌ، إِنِّي صَائِمَةٌ", "transliteration": "Innī ṣāʾimah, innī ṣāʾimah" }
+            ]
+          },
+          "call_prompt": null
+        },
+        {
+          "id": "rf_iftar",
+          "title": "Breaking the fast",
+          "arabic": "ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+          "transliteration": "Dhahaba-ẓ-ẓamaʾu, wabtallati-l-ʿurūqu, wa thabata-l-ajru in shāʾ Allāh",
+          "meaning": "The thirst is gone, the veins are moistened, and the reward is certain, if Allah wills.",
+          "source": "Sunan Abī Dāwūd 2357",
+          "key_letters": [
+            { "letter": "ذ", "name": "dhāl", "hint": "Tongue tip lightly between the teeth, like 'th' in 'this'." },
+            { "letter": "ظ", "name": "ẓāʾ", "hint": "Like dhāl but heavy: tongue between the teeth and the back of the tongue raised." },
+            { "letter": "ث", "name": "thāʾ", "hint": "Tongue between the teeth, like 'th' in 'think'." }
+          ],
+          "pronunciation_tip": "Let your tongue peek out between your teeth for ẓamaʾu, and keep the sound deep and full.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Right after you break your fast at sunset, once you have had your date or water.",
+            "how": "Say 'Bismillāh' as you begin eating, then say this du'a after the first sips. It is a moment of gratitude, so take a breath and say it slowly."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "rf_host_iftar",
+          "title": "Thanking your iftar host",
+          "arabic": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+          "transliteration": "Afṭara ʿindakumu-ṣ-ṣāʾimūn, wa akala ṭaʿāmakumu-l-abrār, wa ṣallat ʿalaykumu-l-malāʾikah",
+          "meaning": "May fasting people break their fast with you, may the righteous eat your food, and may the angels send blessings upon you.",
+          "source": "Sunan Abī Dāwūd 3854",
+          "key_letters": [
+            { "letter": "ط", "name": "ṭāʾ", "hint": "A heavy t: press the tongue tip up and raise the back of the tongue." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Squeeze the middle of the throat gently for ʿindakum and ṭaʿāmakum." },
+            { "letter": "ص", "name": "ṣād", "hint": "Heavy s in aṣ-ṣāʾimūn and ṣallat." }
+          ],
+          "pronunciation_tip": "In ṭaʿāmakum, keep the ṭ heavy and make a gentle throat squeeze for the ʿayn right after it.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "When someone hosts you for iftar or a meal.",
+            "how": "Say it warmly to your host before you leave. The -kum form is used for a household or as a respectful form for one person."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "rf_laylat_qadr",
+          "title": "Night of Power du'a",
+          "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+          "transliteration": "Allāhumma innaka ʿafuwwun tuḥibbu-l-ʿafwa faʿfu ʿannī",
+          "meaning": "O Allah, You are Most Forgiving and You love to forgive, so forgive me.",
+          "source": "Jāmiʿ at-Tirmidhī 3513 (taught by the Prophet ﷺ to ʿĀʾishah)",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Appears four times: a gentle squeeze in the middle of the throat each time." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "A breathy, clean h from the middle of the throat, like a whispered sigh. Not a k sound." }
+          ],
+          "pronunciation_tip": "For tuḥibbu, breathe out a clean, warm ḥ from the middle of your throat, as if fogging glass, with no scratch.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "During the last ten nights of Ramadan, especially the odd nights, when Laylat al-Qadr is hoped for.",
+            "how": "Say it softly and often, in sujood, after prayer, or any time in the night. Repeating it with presence matters more than speed."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
+    },
+    {
+      "id": "ramadan_eid_socials",
+      "title": "Ramadan & Eid Socials",
+      "subtitle": "Greet your community and reply with confidence",
+      "emoji": "🤝",
+      "practice_mode": "call_and_response",
+      "phrases": [
+        {
+          "id": "rs_ramadan_mubarak",
+          "title": "Replying to Ramadan Mubārak",
+          "arabic": "بَارَكَ اللَّهُ فِيكَ",
+          "transliteration": "Bārak Allāhu fīk",
+          "meaning": "May Allah bless you.",
+          "source": "Common greeting reply; a du'a of blessing used widely among Muslims",
+          "key_letters": [
+            { "letter": "ب", "name": "bāʾ", "hint": "Close the lips fully for a crisp b." },
+            { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "After a, the l in Allāh is full and deep." }
+          ],
+          "pronunciation_tip": "Stretch the first a in Bārak for two counts, then keep Allāhu deep and round.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "When someone wishes you 'Ramadan Mubārak' (a blessed Ramadan).",
+            "how": "Smile and reply right away. Choose the ending for who you are speaking to."
+          },
+          "gender_variants": {
+            "prompt": "Who are you replying to?",
+            "default": "m",
+            "options": [
+              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "بَارَكَ اللَّهُ فِيكَ", "transliteration": "Bārak Allāhu fīk(a)" },
+              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "بَارَكَ اللَّهُ فِيكِ", "transliteration": "Bārak Allāhu fīki" },
+              { "key": "pl", "label": "-kum", "audience": "To a group", "arabic": "بَارَكَ اللَّهُ فِيكُمْ", "transliteration": "Bārak Allāhu fīkum" }
+            ]
+          },
+          "call_prompt": {
+            "text": "Ramadan Mubārak, brother/sister!",
+            "arabic": "رَمَضَانُ مُبَارَكٌ",
+            "transliteration": "Ramaḍānu mubārak"
+          }
+        },
+        {
+          "id": "rs_ramadan_kareem",
+          "title": "Replying to Ramadan Karīm",
+          "arabic": "اللَّهُ أَكْرَمُ",
+          "transliteration": "Allāhu akram",
+          "meaning": "Allah is more generous.",
+          "source": "Common cultural reply in Arabic-speaking communities",
+          "key_letters": [
+            { "letter": "ك", "name": "kāf", "hint": "A light, crisp k from the back of the mouth, not heavy like qāf." },
+            { "letter": "ر", "name": "rāʾ", "hint": "A single light tap of the tongue, not rolled long." }
+          ],
+          "pronunciation_tip": "Keep the k in akram light and crisp, and give the r just one quick tap.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "When someone says 'Ramadan Karīm' (a generous Ramadan).",
+            "how": "The reply gently points the generosity back to Allah. Say it warmly; it is a friendly exchange, not a correction."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "Ramadan Karīm!",
+            "arabic": "رَمَضَانُ كَرِيمٌ",
+            "transliteration": "Ramaḍānu karīm"
+          }
+        },
+        {
+          "id": "rs_eid_taqabbal",
+          "title": "The Eid greeting of the Companions",
+          "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+          "transliteration": "Taqabbal Allāhu minnā wa minkum",
+          "meaning": "May Allah accept (good deeds) from us and from you.",
+          "source": "Reported of the Companions by Jubayr ibn Nufayr; graded ḥasan by Ibn Ḥajar (Fatḥ al-Bārī)",
+          "key_letters": [
+            { "letter": "ق", "name": "qāf", "hint": "A deep q from the very back of the throat, deeper than k." },
+            { "letter": "ب", "name": "bāʾ with shaddah", "hint": "Double the b in taqabbal: hold the lips closed a beat longer." }
+          ],
+          "pronunciation_tip": "Start taqabbal with a deep q from the back of your throat, then hold the doubled b for a beat.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "On the day of Eid, after the Eid prayer, when greeting other Muslims.",
+            "how": "The same words are used to greet and to reply. Change the last word for who you are speaking to."
+          },
+          "gender_variants": {
+            "prompt": "Who are you replying to?",
+            "default": "pl",
+            "options": [
+              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكَ", "transliteration": "Taqabbal Allāhu minnā wa minka" },
+              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكِ", "transliteration": "Taqabbal Allāhu minnā wa minki" },
+              { "key": "pl", "label": "-kum", "audience": "To a group", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ", "transliteration": "Taqabbal Allāhu minnā wa minkum" }
+            ]
+          },
+          "call_prompt": {
+            "text": "Taqabbal Allāhu minnā wa minkum!",
+            "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+            "transliteration": "Taqabbal Allāhu minnā wa minkum"
+          }
+        },
+        {
+          "id": "rs_kull_am",
+          "title": "Replying to 'every year in goodness'",
+          "arabic": "وَأَنْتَ بِخَيْرٍ",
+          "transliteration": "Wa anta bi-khayr",
+          "meaning": "And you too, in goodness.",
+          "source": "Common Eid and Ramadan greeting in Arabic-speaking communities",
+          "key_letters": [
+            { "letter": "خ", "name": "khāʾ", "hint": "A raspy sound from the back of the mouth, like clearing your throat softly or the 'ch' in Scottish 'loch'." }
+          ],
+          "pronunciation_tip": "For khayr, let air rasp gently at the back of your mouth, like the 'ch' in 'loch', not a plain k.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "When someone says 'Kull ʿām wa antum bi-khayr' (may you be well every year) at Eid or the start of Ramadan.",
+            "how": "Reply right away with the matching 'you' for the person or group."
+          },
+          "gender_variants": {
+            "prompt": "Who are you replying to?",
+            "default": "m",
+            "options": [
+              { "key": "m", "label": "-ta", "audience": "To a brother", "arabic": "وَأَنْتَ بِخَيْرٍ", "transliteration": "Wa anta bi-khayr" },
+              { "key": "f", "label": "-ti", "audience": "To a sister", "arabic": "وَأَنْتِ بِخَيْرٍ", "transliteration": "Wa anti bi-khayr" },
+              { "key": "pl", "label": "-tum", "audience": "To a group", "arabic": "وَأَنْتُمْ بِخَيْرٍ", "transliteration": "Wa antum bi-khayr" }
+            ]
+          },
+          "call_prompt": {
+            "text": "Kull ʿām wa antum bi-khayr!",
+            "arabic": "كُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ",
+            "transliteration": "Kullu ʿāmin wa antum bi-khayr"
+          }
+        },
+        {
+          "id": "rs_salam_reply",
+          "title": "Returning the salām in full",
+          "arabic": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+          "transliteration": "Wa ʿalaykumu-s-salāmu wa raḥmatu-llāhi wa barakātuh",
+          "meaning": "And upon you be peace, and the mercy of Allah and His blessings.",
+          "source": "Qur'an 4:86 (return a greeting with better); Jāmiʿ at-Tirmidhī 2689",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿalaykum." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in raḥmatu, like a whispered sigh." },
+            { "letter": "س", "name": "sīn with shaddah", "hint": "Hold the s in as-salām a little longer." }
+          ],
+          "pronunciation_tip": "In raḥmatu, breathe out a smooth ḥ from the middle of the throat rather than a scratchy kh.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "Whenever someone greets you with 'As-salāmu ʿalaykum', at the masjid, iftar, or Eid.",
+            "how": "Returning the greeting is an obligation. Replying with the full form earns more reward, and the plural 'ʿalaykum' is used even for one person."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "As-salāmu ʿalaykum!",
+            "arabic": "السَّلَامُ عَلَيْكُمْ",
+            "transliteration": "As-salāmu ʿalaykum"
+          }
+        },
+        {
+          "id": "rs_wa_iyyak",
+          "title": "Replying to 'Jazāk Allāhu khayran'",
+          "arabic": "وَإِيَّاكَ",
+          "transliteration": "Wa iyyāk",
+          "meaning": "And you as well.",
+          "source": "Common reply to 'Jazāk Allāhu khayran' (Jāmiʿ at-Tirmidhī 2035 for the original thanks)",
+          "key_letters": [
+            { "letter": "ي", "name": "yāʾ with shaddah", "hint": "Double the y in iyyāk: lean into it for a beat." }
+          ],
+          "pronunciation_tip": "Lean into the doubled y in iyyāk and stretch the ā for two counts.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "When someone thanks you with 'Jazāk Allāhu khayran' (may Allah reward you with good), for example after you bring food to an iftar.",
+            "how": "Reply with the form that matches who thanked you."
+          },
+          "gender_variants": {
+            "prompt": "Who are you replying to?",
+            "default": "m",
+            "options": [
+              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "وَإِيَّاكَ", "transliteration": "Wa iyyāk(a)" },
+              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "وَإِيَّاكِ", "transliteration": "Wa iyyāki" },
+              { "key": "pl", "label": "-kum", "audience": "To a group", "arabic": "وَإِيَّاكُمْ", "transliteration": "Wa iyyākum" }
+            ]
+          },
+          "call_prompt": {
+            "text": "Jazāk Allāhu khayran!",
+            "arabic": "جَزَاكَ اللَّهُ خَيْرًا",
+            "transliteration": "Jazāk Allāhu khayran"
+          }
+        }
+      ]
+    },
+    {
+      "id": "daily_purity_sleep",
+      "title": "Daily Purity & Sleep",
+      "subtitle": "Washroom, wuḍūʾ, bedtime and waking",
+      "emoji": "💧",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "dp_enter_washroom",
+          "title": "Before entering the washroom",
+          "arabic": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+          "transliteration": "Bismillāh, Allāhumma innī aʿūdhu bika mina-l-khubuthi wal-khabāʾith",
+          "meaning": "In the name of Allah. O Allah, I seek refuge in You from the male and female evil beings.",
+          "source": "Ṣaḥīḥ al-Bukhārī 142, Ṣaḥīḥ Muslim 375; 'Bismillāh' from Jāmiʿ at-Tirmidhī 606",
+          "key_letters": [
+            { "letter": "خ", "name": "khāʾ", "hint": "A soft rasp at the back of the mouth, like 'loch'." },
+            { "letter": "ث", "name": "thāʾ", "hint": "Tongue between the teeth, like 'th' in 'think'." },
+            { "letter": "ذ", "name": "dhāl", "hint": "Tongue between the teeth, like 'th' in 'this'." }
+          ],
+          "pronunciation_tip": "In aʿūdhu, let your tongue touch your top teeth for the 'dh', like 'th' in 'this', not a 'z'.",
+          "delivery": "before_stepping_in",
+          "etiquette": {
+            "when": "Just before you enter the washroom or toilet.",
+            "how": "Say it quietly outside the door, then step in with your left foot. Avoid saying Allah's name once inside."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "dp_leave_washroom",
+          "title": "After leaving the washroom",
+          "arabic": "غُفْرَانَكَ",
+          "transliteration": "Ghufrānak",
+          "meaning": "(I ask) Your forgiveness.",
+          "source": "Sunan Abī Dāwūd 30, Jāmiʿ at-Tirmidhī 7",
+          "key_letters": [
+            { "letter": "غ", "name": "ghayn", "hint": "A soft gargle at the back of the mouth, like a French r." }
+          ],
+          "pronunciation_tip": "Start with a soft gargle at the back of your mouth for gh, like a French 'r', then a clear u.",
+          "delivery": "after_stepping_out",
+          "etiquette": {
+            "when": "Right after you leave the washroom.",
+            "how": "Step out with your right foot, then say it quietly."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "dp_after_wudu",
+          "title": "After wuḍūʾ",
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "transliteration": "Ashhadu an lā ilāha illa-llāhu waḥdahu lā sharīka lah, wa ashhadu anna Muḥammadan ʿabduhu wa rasūluh",
+          "meaning": "I bear witness that there is no god but Allah alone, with no partner, and I bear witness that Muhammad is His servant and Messenger.",
+          "source": "Ṣaḥīḥ Muslim 234",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in waḥdahu and Muḥammad." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze at the start of ʿabduhu." },
+            { "letter": "ش", "name": "shīn", "hint": "Like English 'sh'." }
+          ],
+          "pronunciation_tip": "In Muḥammad, breathe a smooth ḥ from the middle of the throat and double the m before the last syllable.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "Right after completing wuḍūʾ.",
+            "how": "Say it quietly. The hadith promises that the eight gates of Paradise are opened for whoever says it."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "dp_before_sleep",
+          "title": "Before sleeping",
+          "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "transliteration": "Bismika-llāhumma amūtu wa aḥyā",
+          "meaning": "In Your name, O Allah, I die and I live.",
+          "source": "Ṣaḥīḥ al-Bukhārī 6324",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Breathy ḥ in aḥyā, from the middle of the throat." }
+          ],
+          "pronunciation_tip": "In aḥyā, push a clean, warm breath from the middle of your throat for the ḥ, with no scratch.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "When you lie down to sleep.",
+            "how": "Lie on your right side, place your right hand under your cheek if you like, and say it softly."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "dp_on_waking",
+          "title": "On waking up",
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "transliteration": "Al-ḥamdu lillāhi-lladhī aḥyānā baʿda mā amātanā wa ilayhi-n-nushūr",
+          "meaning": "All praise is for Allah, who gave us life after He caused us to die, and to Him is the return.",
+          "source": "Ṣaḥīḥ al-Bukhārī 6324",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in al-ḥamdu and aḥyānā." },
+            { "letter": "ذ", "name": "dhāl", "hint": "Tongue between the teeth in alladhī, like 'th' in 'this'." },
+            { "letter": "ش", "name": "shīn", "hint": "Like English 'sh' in nushūr." }
+          ],
+          "pronunciation_tip": "In al-ḥamdu, start with a clean breathy ḥ from the middle of the throat, not an English h or a k.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "As soon as you wake up, including for suḥūr in Ramadan.",
+            "how": "Say it as your first words of the day, before reaching for your phone."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
+    }
+  ]
+}

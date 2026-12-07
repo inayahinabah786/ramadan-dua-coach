@@ -1,0 +1,225 @@
+import "server-only";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { splitArabicWords } from "./packs";
+import type { CoachFeedback, EvaluatePayload, WordFeedback, WordStatus } from "./types";
+
+// ---------- Prompt loading (from prompts/pronunciation_coach_prompt.md) ----------
+
+interface CoachPrompt {
+  system: string;
+  schema: Record<string, unknown>;
+  userTemplate: string;
+}
+
+let promptCache: CoachPrompt | null = null;
+
+function extractFence(md: string, lang: string): string {
+  const re = new RegExp("```" + lang + "\\n([\\s\\S]*?)\\n```");
+  const m = md.match(re);
+  if (!m) throw new Error(`Missing \`\`\`${lang} block in pronunciation_coach_prompt.md`);
+  return m[1].trim();
+}
+
+export async function loadCoachPrompt(): Promise<CoachPrompt> {
+  if (promptCache) return promptCache;
+  const md = await readFile(path.join(process.cwd(), "prompts", "pronunciation_coach_prompt.md"), "utf8");
+  const userSection = md.split("## User message template")[1] ?? "";
+  promptCache = {
+    system: extractFence(md, "system-prompt"),
+    schema: JSON.parse(extractFence(md, "json")) as Record<string, unknown>,
+    userTemplate: extractFence(userSection, ""),
+  };
+  return promptCache;
+}
+
+export function buildUserMessage(template: string, p: EvaluatePayload): string {
+  const words = splitArabicWords(p.arabic);
+  return template
+    .replace("{arabic}", p.arabic)
+    .replace("{transliteration}", p.transliteration)
+    .replace("{meaning}", p.meaning)
+    .replace("{key_letters}", p.key_letters.map((k) => `${k.letter} (${k.name}): ${k.hint}`).join("; "))
+    .replace("{pronunciation_tip}", p.pronunciation_tip)
+    .replace("{words}", words.join(" | "));
+}
+
+// ---------- Safety net: keep feedback warm, aligned and single-tip ----------
+
+const HARSH = /\b(wrong|fail(ed|ure)?|incorrect|bad)\b|\d+\s*%|\b\d+\s*\/\s*\d+\b/gi;
+
+function soften(s: string): string {
+  return s.replace(HARSH, "").replace(/\s{2,}/g, " ").trim();
+}
+
+function firstSentence(s: string): string {
+  const m = s.match(/^[^.!?]*[.!?]/);
+  return (m ? m[0] : s).trim();
+}
+
+export function sanitizeFeedback(raw: unknown, p: EvaluatePayload): CoachFeedback {
+  const r = (raw ?? {}) as Partial<CoachFeedback>;
+  const targetWords = splitArabicWords(p.arabic);
+  const translitWords = p.transliteration.split(/\s+/);
+  const modelWords = Array.isArray(r.word_feedback) ? r.word_feedback : [];
+  const valid: WordStatus[] = ["good", "polish", "missing"];
+
+  // Always one chip per target word, in order, even if the model drifted.
+  const word_feedback: WordFeedback[] = targetWords.map((w, i) => {
+    const m = modelWords[i] as Partial<WordFeedback> | undefined;
+    return {
+      word: w,
+      transliteration: (m?.transliteration || (translitWords.length === targetWords.length ? translitWords[i] : "")).replace(/[,،]/g, ""),
+      status: m && valid.includes(m.status as WordStatus) ? (m.status as WordStatus) : "good",
+      note: soften(m?.note ?? ""),
+    };
+  });
+
+  return {
+    encouragement: soften(r.encouragement || "Beautiful effort. Every time you say it out loud, it gets more natural."),
+    word_feedback,
+    single_tip: firstSentence(soften(r.single_tip || p.pronunciation_tip)),
+    focus_word: typeof r.focus_word === "string" ? r.focus_word : "",
+  };
+}
+
+// ---------- Mock coach (MOCK_COACH=true, or no API key) ----------
+
+const ENCOURAGEMENTS = [
+  "MashaAllah, that was clear and confident!",
+  "Lovely effort. Your rhythm is really coming together.",
+  "Beautiful! You kept every word flowing nicely.",
+  "Great job saying it out loud. That's the hardest step.",
+];
+
+export function mockFeedback(p: EvaluatePayload, audioBytes: number): CoachFeedback {
+  const words = splitArabicWords(p.arabic);
+  if (audioBytes < 1500) {
+    return sanitizeFeedback(
+      {
+        encouragement: "I couldn't quite hear you that time, and that's okay.",
+        word_feedback: words.map((w) => ({ word: w, transliteration: "", status: "missing", note: "" })),
+        single_tip: "Hold your phone a little closer and say the phrase at a comfortable volume.",
+        focus_word: "",
+      },
+      p,
+    );
+  }
+  // Pick a word that contains one of the key letters to "polish" about half the time.
+  const keyLetters = p.key_letters.map((k) => k.letter);
+  const focusIdx = words.findIndex((w) => keyLetters.some((l) => w.includes(l)));
+  const polish = focusIdx >= 0 && Math.random() < 0.5;
+  const focusLetter = polish ? p.key_letters.find((k) => words[focusIdx].includes(k.letter)) : undefined;
+  return sanitizeFeedback(
+    {
+      encouragement: ENCOURAGEMENTS[Math.floor(Math.random() * ENCOURAGEMENTS.length)],
+      word_feedback: words.map((w, i) => ({
+        word: w,
+        transliteration: "",
+        status: polish && i === focusIdx ? "polish" : "good",
+        note: polish && i === focusIdx && focusLetter ? `Give the ${focusLetter.name} a little more shape.` : "",
+      })),
+      single_tip: polish && focusLetter ? focusLetter.hint : "Keep that same calm pace and let the words join smoothly.",
+      focus_word: polish ? words[focusIdx] : "",
+    },
+    p,
+  );
+}
+
+// ---------- Gemini (native audio understanding) ----------
+
+/** Gemini's responseSchema uses an OpenAPI subset: no additionalProperties. */
+function toGeminiSchema(schema: unknown): unknown {
+  if (Array.isArray(schema)) return schema.map(toGeminiSchema);
+  if (schema && typeof schema === "object") {
+    const out: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(schema)) {
+      if (k === "additionalProperties") continue;
+      out[k] = toGeminiSchema(v);
+    }
+    return out;
+  }
+  return schema;
+}
+
+export async function evaluateWithGemini(audio: Blob, p: EvaluatePayload): Promise<CoachFeedback> {
+  const prompt = await loadCoachPrompt();
+  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const b64 = Buffer.from(await audio.arrayBuffer()).toString("base64");
+  const mimeType = (audio.type || "audio/webm").split(";")[0];
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY! },
+    body: JSON.stringify({
+      system_instruction: { parts: [{ text: prompt.system }] },
+      contents: [
+        {
+          role: "user",
+          parts: [{ text: buildUserMessage(prompt.userTemplate, p) }, { inline_data: { mime_type: mimeType, data: b64 } }],
+        },
+      ],
+      generationConfig: {
+        temperature: 0.3,
+        responseMimeType: "application/json",
+        responseSchema: toGeminiSchema(prompt.schema),
+      },
+    }),
+  });
+  if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  const json = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+  const text = json.candidates?.[0]?.content?.parts?.map((x) => x.text ?? "").join("") ?? "{}";
+  return sanitizeFeedback(JSON.parse(text), p);
+}
+
+// ---------- OpenAI (transcribe, then judge with strict JSON schema) ----------
+
+export async function evaluateWithOpenAI(audio: Blob, p: EvaluatePayload): Promise<CoachFeedback> {
+  const prompt = await loadCoachPrompt();
+  const key = process.env.OPENAI_API_KEY!;
+  const ext = (audio.type || "audio/webm").includes("mp4") ? "mp4" : (audio.type || "").includes("ogg") ? "ogg" : "webm";
+
+  const form = new FormData();
+  form.append("file", audio, `recording.${ext}`);
+  form.append("model", process.env.OPENAI_TRANSCRIBE_MODEL || "gpt-4o-transcribe");
+  form.append("language", "ar");
+  const tr = await fetch("https://api.openai.com/v1/audio/transcriptions", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${key}` },
+    body: form,
+  });
+  if (!tr.ok) throw new Error(`OpenAI transcription error ${tr.status}: ${(await tr.text()).slice(0, 300)}`);
+  const transcript = ((await tr.json()) as { text?: string }).text ?? "";
+
+  const chat = await fetch("https://api.openai.com/v1/chat/completions", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: process.env.OPENAI_MODEL || "gpt-4o-mini",
+      temperature: 0.3,
+      messages: [
+        { role: "system", content: prompt.system },
+        {
+          role: "user",
+          content:
+            buildUserMessage(prompt.userTemplate, p) +
+            `\n\nYou cannot hear the audio directly. Here is an automatic Arabic transcript of what the learner said: "${transcript}". ` +
+            "Judge from the transcript; be generous, because transcription can miss subtle sounds.",
+        },
+      ],
+      response_format: {
+        type: "json_schema",
+        json_schema: { name: "coach_feedback", strict: true, schema: prompt.schema },
+      },
+    }),
+  });
+  if (!chat.ok) throw new Error(`OpenAI error ${chat.status}: ${(await chat.text()).slice(0, 300)}`);
+  const cj = (await chat.json()) as { choices?: { message?: { content?: string } }[] };
+  return sanitizeFeedback(JSON.parse(cj.choices?.[0]?.message?.content ?? "{}"), p);
+}
+
+export function coachMode(): "mock" | "gemini" | "openai" {
+  if (process.env.MOCK_COACH === "true") return "mock";
+  if (process.env.GEMINI_API_KEY) return "gemini";
+  if (process.env.OPENAI_API_KEY) return "openai";
+  return "mock";
+}

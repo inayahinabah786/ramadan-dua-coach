@@ -1,0 +1,28 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+import { Header } from "@/components/Header";
+
+export const metadata: Metadata = {
+  title: "Ramadan Du'a & Greetings Coach",
+  description: "Practice Ramadan du'as and community greetings out loud, with gentle pronunciation coaching.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0f4c3a",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" className="h-full antialiased">
+      <body className="min-h-full flex flex-col">
+        <Header />
+        <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-16 pt-4">{children}</main>
+        <footer className="mx-auto w-full max-w-2xl px-4 pb-8 text-center text-xs text-stone-500">
+          Sources are listed on each card. Please review with a trusted teacher.
+        </footer>
+      </body>
+    </html>
+  );
+}

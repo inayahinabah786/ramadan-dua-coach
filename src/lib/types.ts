@@ -1,0 +1,96 @@
+export type Delivery =
+  | "say_out_loud"
+  | "say_quietly"
+  | "before_stepping_in"
+  | "after_stepping_out"
+  | "say_in_reply";
+
+export type PracticeMode = "listen_and_repeat" | "call_and_response";
+
+export interface KeyLetter {
+  letter: string;
+  name: string;
+  hint: string;
+}
+
+export interface GenderVariantOption {
+  key: string;
+  label: string;
+  audience: string;
+  arabic: string;
+  transliteration: string;
+}
+
+export interface GenderVariants {
+  prompt: string;
+  default: string;
+  options: GenderVariantOption[];
+}
+
+export interface CallPrompt {
+  text: string;
+  arabic: string;
+  transliteration: string;
+}
+
+export interface Phrase {
+  id: string;
+  title: string;
+  arabic: string;
+  transliteration: string;
+  meaning: string;
+  source: string;
+  key_letters: KeyLetter[];
+  pronunciation_tip: string;
+  delivery: Delivery;
+  etiquette: { when: string; how: string };
+  gender_variants: GenderVariants | null;
+  call_prompt: CallPrompt | null;
+}
+
+export interface Pack {
+  id: string;
+  title: string;
+  subtitle: string;
+  emoji: string;
+  practice_mode: PracticeMode;
+  phrases: Phrase[];
+}
+
+export interface PackFile {
+  schema_version: string;
+  app: string;
+  notes: string;
+  packs: Pack[];
+}
+
+export type WordStatus = "good" | "polish" | "missing";
+
+export interface WordFeedback {
+  word: string;
+  transliteration: string;
+  status: WordStatus;
+  note: string;
+}
+
+export interface CoachFeedback {
+  encouragement: string;
+  word_feedback: WordFeedback[];
+  single_tip: string;
+  focus_word: string;
+}
+
+/** What the client sends to /api/evaluate alongside the audio blob. */
+export interface EvaluatePayload {
+  phraseId: string;
+  arabic: string;
+  transliteration: string;
+  meaning: string;
+  key_letters: KeyLetter[];
+  pronunciation_tip: string;
+}
+
+export interface EvaluateResponse {
+  feedback: CoachFeedback;
+  mode: "mock" | "gemini" | "openai";
+}
