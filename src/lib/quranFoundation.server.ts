@@ -27,13 +27,18 @@ export const RECITER = {
   creditUrl: "https://quran.foundation",
 };
 
+type Env = keyof typeof HOSTS;
+type Config = NonNullable<ReturnType<typeof config>>;
+
 function config() {
   const clientId = process.env.QF_CLIENT_ID?.trim();
   const clientSecret = process.env.QF_CLIENT_SECRET?.trim();
   if (!clientId || !clientSecret) return null;
-  const env = process.env.QF_ENV?.trim() === "prelive" ? "prelive" : "production";
+  const setEnv = process.env.QF_ENV?.trim();
+  // With QF_ENV unset, try production first, then pre-live (test keys only work there).
+  const envs: Env[] = setEnv === "prelive" ? ["prelive"] : setEnv === "production" ? ["production"] : ["production", "prelive"];
   const recitationId = process.env.QF_RECITATION_ID?.trim() || DEFAULT_RECITATION_ID;
-  return { clientId, clientSecret, recitationId, ...HOSTS[env] };
+  return { clientId, clientSecret, recitationId, envs };
 }
 
 export function isQuranFoundationConfigured() {
@@ -52,24 +57,40 @@ export function isKnownRecitation(ref: RecitationRef) {
   );
 }
 
-let cachedToken: { value: string; expiresAt: number } | null = null;
+let cachedToken: { value: string; env: Env; expiresAt: number } | null = null;
 
-async function getToken(cfg: NonNullable<ReturnType<typeof config>>): Promise<string> {
-  if (cachedToken && cachedToken.expiresAt > Date.now() + 60_000) return cachedToken.value;
-  const res: Response = await fetch(`${cfg.oauth}/oauth2/token`, {
+async function requestToken(cfg: Config, env: Env, scope: string): Promise<Response> {
+  return fetch(`${HOSTS[env].oauth}/oauth2/token`, {
     method: "POST",
     headers: {
       Authorization: `Basic ${Buffer.from(`${cfg.clientId}:${cfg.clientSecret}`).toString("base64")}`,
       "Content-Type": "application/x-www-form-urlencoded",
     },
-    // New server apps get granular scopes; older credentials hold the legacy "content" scope.
-    body: new URLSearchParams({ grant_type: "client_credentials", scope: process.env.QF_SCOPE?.trim() || "content.audio.read" }),
+    body: new URLSearchParams({ grant_type: "client_credentials", scope }),
     cache: "no-store",
   });
-  if (!res.ok) throw new Error(`Quran Foundation token request failed (${res.status})`);
-  const json = (await res.json()) as { access_token: string; expires_in?: number };
-  cachedToken = { value: json.access_token, expiresAt: Date.now() + (json.expires_in ?? 3600) * 1000 };
-  return json.access_token;
+}
+
+async function getToken(cfg: Config): Promise<{ value: string; env: Env }> {
+  if (cachedToken && cachedToken.expiresAt > Date.now() + 60_000) return cachedToken;
+  const statuses: string[] = [];
+  // New server apps get granular scopes; older credentials only hold the legacy "content" scope.
+  const setScope = process.env.QF_SCOPE?.trim();
+  const scopes = setScope ? [setScope] : ["content.audio.read", "content"];
+  for (const env of cfg.envs) {
+    for (const scope of scopes) {
+      const res = await requestToken(cfg, env, scope);
+      if (!res.ok) {
+        statuses.push(`${env}/${scope} ${res.status}`);
+        if (res.status === 401) break; // wrong keys for this environment: no point trying other scopes
+        continue;
+      }
+      const json = (await res.json()) as { access_token: string; expires_in?: number };
+      cachedToken = { value: json.access_token, env, expiresAt: Date.now() + (json.expires_in ?? 3600) * 1000 };
+      return cachedToken;
+    }
+  }
+  throw new Error(`Quran Foundation token request failed (${statuses.join(", ")})`);
 }
 
 interface AudioFile {
@@ -87,9 +108,9 @@ export async function getRecitationUrls(ref: RecitationRef): Promise<string[]> {
   try {
     const token = await getToken(cfg);
     const res: Response = await fetch(
-      `${cfg.api}/content/api/v4/recitations/${cfg.recitationId}/by_chapter/${ref.surah}?per_page=300`,
+      `${HOSTS[token.env].api}/content/api/v4/recitations/${cfg.recitationId}/by_chapter/${ref.surah}?per_page=300`,
       {
-        headers: { "x-auth-token": token, "x-client-id": cfg.clientId },
+        headers: { "x-auth-token": token.value, "x-client-id": cfg.clientId },
         // Under the terms' one-week limit on caching Quran Foundation content.
         next: { revalidate: 86_400 },
       },
