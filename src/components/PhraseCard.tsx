@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Phrase } from "@/lib/types";
 import { DELIVERY_LABELS } from "@/lib/packs";
-import { playPhrase, type Speed } from "@/lib/audio";
+import { getSavedVoice, playPhrase, saveVoice, type Speed, type VoiceChoice } from "@/lib/audio";
 
 interface Props {
   phrase: Phrase;
@@ -17,13 +17,23 @@ interface Props {
 export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVariantChange, mastered }: Props) {
   const [playing, setPlaying] = useState<Speed | null>(null);
   const [voiceNote, setVoiceNote] = useState<string | null>(null);
+  const [voice, setVoice] = useState<VoiceChoice>("muslim");
   const delivery = DELIVERY_LABELS[phrase.delivery];
   const variant = phrase.gender_variants?.options.find((o) => o.key === variantKey);
+
+  useEffect(() => {
+    setVoice(getSavedVoice());
+  }, []);
+
+  const selectVoice = (next: VoiceChoice) => {
+    setVoice(next);
+    saveVoice(next);
+  };
 
   const play = async (rate: Speed) => {
     setPlaying(rate);
     setVoiceNote(null);
-    const result = await playPhrase({ phraseId: phrase.id, variantKey, arabic, rate });
+    const result = await playPhrase({ phraseId: phrase.id, variantKey, arabic, rate, voice });
     if (result === "no-voice")
       setVoiceNote("Your device has no Arabic voice installed, so playback may sound off. Add an Arabic voice in your system settings.");
     if (result === "unsupported") setVoiceNote("Audio playback isn't supported in this browser.");
@@ -88,7 +98,35 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
       </p>
       <p className="mt-2 text-center text-sm text-stone-600">“{phrase.meaning}”</p>
 
-      <div className="mt-5 grid grid-cols-2 gap-3">
+      <div className="mt-5 flex items-center justify-between gap-2">
+        <span className="text-xs font-medium text-stone-500">Voice</span>
+        <div
+          role="radiogroup"
+          aria-label="Voice"
+          className="inline-flex rounded-xl bg-stone-100 p-1"
+          data-testid="voice-toggle"
+        >
+          {([
+            { key: "muslim", label: "Muslim" },
+            { key: "muslimah", label: "Muslimah" },
+          ] as const).map((v) => (
+            <button
+              key={v.key}
+              type="button"
+              role="radio"
+              aria-checked={v.key === voice}
+              onClick={() => selectVoice(v.key)}
+              className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
+                v.key === voice ? "bg-white text-emerald-900 shadow" : "text-stone-600"
+              }`}
+            >
+              {v.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-3 grid grid-cols-2 gap-3">
         {([0.75, 1] as Speed[]).map((rate) => (
           <button
             key={rate}

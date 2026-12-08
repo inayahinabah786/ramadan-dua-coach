@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Phrase } from "@/lib/types";
-import { speakArabic } from "@/lib/audio";
+import { playPhrase } from "@/lib/audio";
 import { splitArabicWords } from "@/lib/packs";
 import { useCoach } from "@/lib/useCoach";
 import { MicButton } from "./MicButton";
@@ -30,7 +30,7 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
     timers.current.forEach(clearTimeout);
     timers.current = [];
     setStage("calling");
-    await speakArabic(call.arabic, 1);
+    await playPhrase({ phraseId: `${phrase.id}-call`, arabic: call.arabic, rate: 1, voice: "muslim" });
     setStage("countdown");
     setCount(3);
     later(() => setCount(2), 1000);

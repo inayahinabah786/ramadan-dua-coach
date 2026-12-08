@@ -1,12 +1,37 @@
 "use client";
 
 export type Speed = 0.75 | 1;
+export type VoiceChoice = "muslim" | "muslimah";
 
+const VOICE_STORAGE_KEY = "rdc_voice_choice";
 const audioFileCache = new Map<string, boolean>();
 
-/** Preloaded recordings live in public/audio/<phraseId>.mp3 or <phraseId>-<variant>.mp3 */
-export function audioPathsFor(phraseId: string, variantKey?: string | null): string[] {
+export function getSavedVoice(): VoiceChoice {
+  if (typeof window === "undefined") return "muslim";
+  return window.localStorage.getItem(VOICE_STORAGE_KEY) === "muslimah" ? "muslimah" : "muslim";
+}
+
+export function saveVoice(voice: VoiceChoice) {
+  if (typeof window !== "undefined") window.localStorage.setItem(VOICE_STORAGE_KEY, voice);
+}
+
+/** Preloaded recordings live in public/audio/[voice/]<phraseId>[-variant][-slow].mp3 */
+export function audioPathsFor(
+  phraseId: string,
+  variantKey?: string | null,
+  voice: VoiceChoice = "muslim",
+  rate: Speed = 1,
+): string[] {
   const paths: string[] = [];
+  const slow = rate === 0.75;
+  if (voice === "muslimah") {
+    if (slow && variantKey) paths.push(`/audio/muslimah/${phraseId}-${variantKey}-slow.mp3`);
+    if (slow) paths.push(`/audio/muslimah/${phraseId}-slow.mp3`);
+    if (variantKey) paths.push(`/audio/muslimah/${phraseId}-${variantKey}.mp3`);
+    paths.push(`/audio/muslimah/${phraseId}.mp3`);
+  }
+  if (slow && variantKey) paths.push(`/audio/${phraseId}-${variantKey}-slow.mp3`);
+  if (slow) paths.push(`/audio/${phraseId}-slow.mp3`);
   if (variantKey) paths.push(`/audio/${phraseId}-${variantKey}.mp3`);
   paths.push(`/audio/${phraseId}.mp3`);
   return paths;
@@ -83,12 +108,13 @@ export async function playPhrase(opts: {
   variantKey?: string | null;
   arabic: string;
   rate: Speed;
+  voice?: VoiceChoice;
 }): Promise<"file" | "spoken" | "no-voice" | "unsupported"> {
   stopAllAudio();
-  for (const src of audioPathsFor(opts.phraseId, opts.variantKey)) {
+  for (const src of audioPathsFor(opts.phraseId, opts.variantKey, opts.voice, opts.rate)) {
     if (await exists(src)) {
       const audio = new Audio(src);
-      audio.playbackRate = opts.rate;
+      audio.playbackRate = src.endsWith("-slow.mp3") ? 1 : opts.rate;
       currentAudio = audio;
       await new Promise<void>((resolve) => {
         audio.onended = () => resolve();

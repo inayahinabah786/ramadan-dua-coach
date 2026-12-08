@@ -144,7 +144,7 @@ function toGeminiSchema(schema: unknown): unknown {
 
 export async function evaluateWithGemini(audio: Blob, p: EvaluatePayload): Promise<CoachFeedback> {
   const prompt = await loadCoachPrompt();
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   const b64 = Buffer.from(await audio.arrayBuffer()).toString("base64");
   const mimeType = (audio.type || "audio/webm").split(";")[0];
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
