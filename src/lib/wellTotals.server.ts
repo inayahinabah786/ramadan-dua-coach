@@ -65,13 +65,57 @@ export const fallbackTotals = (): WellTotals => ({
   updated: data.updated,
 });
 
+/** Accepts "my-store", "my-store.myshopify.com" or a full https:// URL. */
+function normalizeDomain(raw: string): string {
+  const host = raw.trim().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
+  return host.includes(".") ? host : `${host}.myshopify.com`;
+}
+
+let cachedToken: { value: string; expiresAt: number } | null = null;
+
+/**
+ * Dev Dashboard apps don't get a permanent Admin token. They exchange their client ID and
+ * secret for one (client credentials grant) that lasts 24 hours, so we fetch and cache it here.
+ * A static SHOPIFY_ADMIN_TOKEN (legacy custom app) still works and takes priority.
+ */
+async function getAccessToken(domain: string): Promise<string | null> {
+  const staticToken = process.env.SHOPIFY_ADMIN_TOKEN;
+  if (staticToken) return staticToken;
+
+  const clientId = process.env.SHOPIFY_CLIENT_ID;
+  const clientSecret = process.env.SHOPIFY_CLIENT_SECRET;
+  if (!clientId || !clientSecret) return null;
+
+  if (cachedToken && Date.now() < cachedToken.expiresAt) return cachedToken.value;
+
+  const res = await fetch(`https://${domain}/admin/oauth/access_token`, {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      grant_type: "client_credentials",
+      client_id: clientId,
+      client_secret: clientSecret,
+    }),
+    cache: "no-store",
+  });
+  if (!res.ok) throw new Error(`Shopify token ${res.status}: ${await res.text()}`);
+  const json = (await res.json()) as { access_token: string; expires_in?: number };
+  // Refresh 5 minutes before Shopify's stated expiry (usually 86399 seconds).
+  const lifetime = Math.max((json.expires_in ?? 86399) - 300, 60);
+  cachedToken = { value: json.access_token, expiresAt: Date.now() + lifetime * 1000 };
+  return json.access_token;
+}
+
 /** Live total for the well from Shopify orders, plus other_cad. Falls back to data/giving.json. */
 export async function getWellTotals(): Promise<WellTotals> {
-  const domain = process.env.SHOPIFY_STORE_DOMAIN;
-  const token = process.env.SHOPIFY_ADMIN_TOKEN;
-  if (!domain || !token) return fallbackTotals();
+  const rawDomain = process.env.SHOPIFY_STORE_DOMAIN;
+  if (!rawDomain) return fallbackTotals();
+  const domain = normalizeDomain(rawDomain);
 
   try {
+    const token = await getAccessToken(domain);
+    if (!token) return fallbackTotals();
+
     let raised = 0;
     let giftsFromApp = 0;
     let cursor: string | null = null;
