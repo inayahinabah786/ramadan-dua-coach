@@ -12,6 +12,10 @@ export default function Home() {
           Listen, repeat, and get one gentle tip at a time. Built for new Muslims who want to engage with the Ummah with
           confidence this Ramadan.
         </p>
+        <p className="mt-2 text-sm text-sand">
+          Whether you took your shahādah yesterday or decades ago: gentle enough for new Muslims, meaningful for every
+          heart drawing closer to Allah ﷻ.
+        </p>
       </section>
       <PackPicker />
     </div>

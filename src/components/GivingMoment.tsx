@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { MASTERED_EVENT } from "@/lib/progress";
 import type { Pack, Phrase } from "@/lib/types";
 import { GiveButtons, GivingNote } from "./SadaqahBanner";
 
@@ -32,8 +33,20 @@ function isLastTenNights(): boolean {
 
 type Moment = { title: string; body: string };
 
-function pickMoment(pack: Pack, phrase: Phrase, mastered: string[], lastTen: boolean): Moment | null {
+function pickMoment(
+  pack: Pack,
+  phrase: Phrase,
+  mastered: string[],
+  lastTen: boolean,
+  justMastered: string | null,
+): Moment | null {
   const packDone = pack.phrases.every((p) => mastered.includes(p.id));
+  if (justMastered === phrase.id && !packDone) {
+    return {
+      title: `MashaAllah, you've mastered "${phrase.title}"`,
+      body: "Let what you learn keep giving. A $10 ripple to the community well brings clean water for drinking and wudu, long after today.",
+    };
+  }
   if (packDone) {
     return {
       title: `You've learned every phrase in ${pack.title}`,
@@ -65,9 +78,16 @@ export function GivingMoment({ pack, phrase, mastered }: { pack: Pack; phrase: P
   const savedHidden = useSyncExternalStore(subscribeNoop, isHiddenSaved, () => true);
   const lastTen = useSyncExternalStore(subscribeNoop, isLastTenNights, () => false);
   const [hiddenNow, setHiddenNow] = useState(false);
+  const [justMastered, setJustMastered] = useState<string | null>(null);
+
+  useEffect(() => {
+    const onMastered = (e: Event) => setJustMastered((e as CustomEvent<{ phraseId: string }>).detail.phraseId);
+    window.addEventListener(MASTERED_EVENT, onMastered);
+    return () => window.removeEventListener(MASTERED_EVENT, onMastered);
+  }, []);
 
   if (hiddenNow || savedHidden) return null;
-  const moment = pickMoment(pack, phrase, mastered, lastTen);
+  const moment = pickMoment(pack, phrase, mastered, lastTen, justMastered);
   if (!moment) return null;
 
   const hide = () => {

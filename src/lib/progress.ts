@@ -48,6 +48,13 @@ function read(): Progress {
   return cachedValue;
 }
 
+/** Fired on window with detail { phraseId } when a phrase becomes mastered. */
+export const MASTERED_EVENT = "rdc:mastered";
+
+function announceMastered(phraseId: string) {
+  window.dispatchEvent(new CustomEvent(MASTERED_EVENT, { detail: { phraseId } }));
+}
+
 function write(next: Progress) {
   window.localStorage.setItem(KEY, JSON.stringify(next));
   listeners.forEach((l) => l());
@@ -89,6 +96,7 @@ export function useProgress() {
       attempts: { ...p.attempts, [phraseId]: (p.attempts[phraseId] ?? 0) + 1 },
       mastered: mastered && !p.mastered.includes(phraseId) ? [...p.mastered, phraseId] : p.mastered,
     });
+    if (mastered && !p.mastered.includes(phraseId)) announceMastered(phraseId);
   }, []);
 
   const toggleMastered = useCallback((phraseId: string) => {
@@ -99,6 +107,7 @@ export function useProgress() {
         ? p.mastered.filter((id) => id !== phraseId)
         : [...p.mastered, phraseId],
     });
+    if (!p.mastered.includes(phraseId)) announceMastered(phraseId);
   }, []);
 
   const setDemoMode = useCallback((on: boolean) => {

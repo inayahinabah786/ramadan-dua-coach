@@ -24,7 +24,7 @@ export function GiveButtons({ compact = false }: { compact?: boolean }) {
         data-testid="give-10"
         className="inline-flex items-center rounded-xl bg-card px-4 py-2.5 text-sm font-semibold text-forest ring-1 ring-gold/60 transition hover:ring-gold"
       >
-        Give $10
+        Give a $10 ripple
       </a>
       {!compact && <ShareButton />}
     </div>

@@ -1,6 +1,7 @@
 {
   "goal_cad": 15000,
   "raised_cad": 0,
+  "other_cad": 0,
   "updated": "2026-12-08",
-  "_note": "Update raised_cad by hand each month, using the same total as the giving ledger at thegivingwell.ca/pages/our-promise."
+  "_note": "raised_cad is the fallback total, used when the Shopify token isn't set. other_cad is money for the well that isn't a well/Direct Donation order (e.g. the shop's charity share); it is added to the live Shopify total. Update monthly from the giving ledger."
 }

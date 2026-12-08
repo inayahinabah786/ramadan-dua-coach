@@ -1,8 +1,33 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import { formatCad, wellGoal, wellRaised, wellUpdated } from "@/lib/giving";
+import type { WellTotals } from "@/lib/wellTotals.server";
+
+const INITIAL: WellTotals = { raised: wellRaised, goal: wellGoal, giftsFromApp: null, live: false, updated: wellUpdated };
 
 export function WellProgress() {
-  const pct = Math.min(100, Math.round((wellRaised / wellGoal) * 100));
-  const updated = new Date(`${wellUpdated}T12:00:00`).toLocaleDateString("en-CA", { month: "short", year: "numeric" });
+  const [t, setT] = useState<WellTotals>(INITIAL);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/well-total")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: WellTotals | null) => {
+        if (!cancelled && data) setT(data);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const pct = Math.min(100, Math.round((t.raised / t.goal) * 100));
+  const updated = new Date(`${t.updated}T12:00:00`).toLocaleDateString("en-CA", {
+    month: "short",
+    ...(t.live ? { day: "numeric" } : {}),
+    year: "numeric",
+  });
 
   return (
     <div className="mt-3" data-testid="well-progress">
@@ -11,22 +36,32 @@ export function WellProgress() {
         role="progressbar"
         aria-label="Raised toward the community well"
         aria-valuemin={0}
-        aria-valuemax={wellGoal}
-        aria-valuenow={wellRaised}
+        aria-valuemax={t.goal}
+        aria-valuenow={t.raised}
       >
-        <div className="h-full rounded-full bg-forest" style={{ width: `${Math.max(pct, wellRaised > 0 ? 2 : 0)}%` }} />
+        <div
+          className="h-full rounded-full bg-forest transition-[width] duration-700"
+          style={{ width: `${Math.max(pct, t.raised > 0 ? 2 : 0)}%` }}
+        />
       </div>
       <p className="mt-1.5 text-xs text-espresso">
-        {wellRaised > 0 ? (
+        {t.raised > 0 ? (
           <>
-            <span className="font-semibold text-forest">{formatCad(wellRaised)}</span> of {formatCad(wellGoal)} raised
+            <span className="font-semibold text-forest">{formatCad(t.raised)}</span> of {formatCad(t.goal)} raised
           </>
         ) : (
           <>
-            Goal: <span className="font-semibold text-forest">{formatCad(wellGoal)}</span> for one deep community well. Be
+            Goal: <span className="font-semibold text-forest">{formatCad(t.goal)}</span> for one deep community well. Be
             among the first to give.
           </>
         )}
+        {t.giftsFromApp ? (
+          <>
+            {" "}
+            · <span className="font-semibold text-forest">{t.giftsFromApp}</span>{" "}
+            {t.giftsFromApp === 1 ? "gift" : "gifts"} from people practising here
+          </>
+        ) : null}
         <span className="text-espresso/70"> · updated {updated}</span>
       </p>
     </div>
