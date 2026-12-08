@@ -33,6 +33,13 @@ export interface CallPrompt {
   transliteration: string;
 }
 
+/** A phrase that is itself Qur'an text, played from a real qārī recording (see data/recitations). */
+export interface RecitationRef {
+  surah: number;
+  ayah_from: number;
+  ayah_to: number;
+}
+
 export interface Phrase {
   id: string;
   title: string;
@@ -46,6 +53,7 @@ export interface Phrase {
   etiquette: { when: string; how: string };
   gender_variants: GenderVariants | null;
   call_prompt: CallPrompt | null;
+  recitation?: RecitationRef | null;
 }
 
 export interface Pack {
