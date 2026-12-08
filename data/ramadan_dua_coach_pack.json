@@ -530,7 +530,8 @@
             "how": "Say it calmly before beginning the opening verses."
           },
           "gender_variants": null,
-          "call_prompt": null
+          "call_prompt": null,
+          "recitation": { "surah": 1, "ayah_from": 1, "ayah_to": 1 }
         },
         {
           "id": "hq_after_quran",
@@ -621,7 +622,8 @@
             "how": "Recite slowly and clearly; follow it with a short sūrah or verses in the first two rakʿāt."
           },
           "gender_variants": null,
-          "call_prompt": null
+          "call_prompt": null,
+          "recitation": { "surah": 1, "ayah_from": 1, "ayah_to": 7 }
         },
         {
           "id": "ps_ruku",
