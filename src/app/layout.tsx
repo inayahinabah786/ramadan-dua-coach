@@ -3,7 +3,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 
 export const metadata: Metadata = {
-  title: "Ramadan Du'a & Greetings Coach",
+  title: "The Giving Well Du'as Coach",
   description: "Practice Ramadan du'as and community greetings out loud, with gentle pronunciation coaching.",
 };
 

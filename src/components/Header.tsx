@@ -10,7 +10,7 @@ export function Header() {
       <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-4 py-3">
         <Link href="/" className="flex min-w-0 items-center gap-2">
           <span aria-hidden className="text-2xl">🌙</span>
-          <span className="truncate text-base font-semibold leading-tight sm:text-lg"><span className="sm:hidden">Du&apos;a Coach</span><span className="hidden sm:inline">Du&apos;a &amp; Greetings Coach</span></span>
+          <span className="truncate text-base font-semibold leading-tight sm:text-lg"><span className="sm:hidden">Du&apos;as Coach</span><span className="hidden sm:inline">The Giving Well Du&apos;as Coach</span></span>
         </Link>
         <div className="flex shrink-0 items-center gap-2">
           <span
