@@ -28,8 +28,16 @@ export default function Home() {
         </h2>
         <p className="mt-1 text-sm text-stone-700">
           This du&apos;a coach is free for everyone, always. If it&apos;s helping you practice with confidence, consider
-          supporting The Giving Well&apos;s Community Well fundraising project—ongoing charity that keeps giving long
-          after Ramadan.
+          supporting{" "}
+          <a
+            href="https://www.thegivingwell.ca"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-emerald-900 underline underline-offset-2 hover:text-emerald-950"
+          >
+            The Giving Well
+          </a>
+          &apos;s Community Well fundraising project—ongoing charity that keeps giving long after Ramadan.
         </p>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
           {donationUrl ? (
