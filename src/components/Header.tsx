@@ -14,7 +14,7 @@ export function Header() {
             alt=""
             className="h-8 w-8 shrink-0 rounded-full bg-stone-50 object-contain p-0.5 shadow-sm"
           />
-          <span className="truncate text-base font-semibold leading-tight sm:text-lg"><span className="sm:hidden">Du&apos;as Coach</span><span className="hidden sm:inline">The Giving Well Du&apos;as Coach</span></span>
+          <span className="truncate text-base font-semibold leading-tight sm:text-lg"><span className="sm:hidden">Du&apos;a Coach</span><span className="hidden sm:inline">The Giving Well Du&apos;a &amp; Greetings Coach</span></span>
         </Link>
         <div className="flex shrink-0 items-center gap-2">
           <span
