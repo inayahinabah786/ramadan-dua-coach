@@ -4,6 +4,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { MASTERED_EVENT } from "@/lib/progress";
 import type { Pack, Phrase } from "@/lib/types";
 import { GiveButtons, GivingNote } from "./SadaqahBanner";
+import { CollectiveDuaCard } from "./CollectiveDuaCard";
 
 const HIDE_KEY = "giving-moment-hidden-until";
 const HIDE_DAYS = 30;
@@ -31,7 +32,7 @@ function isLastTenNights(): boolean {
   }
 }
 
-type Moment = { title: string; body: string };
+type Moment = { title: string; body: string; dua?: boolean };
 
 function pickMoment(
   pack: Pack,
@@ -51,6 +52,7 @@ function pickMoment(
     return {
       title: `You've learned every phrase in ${pack.title}`,
       body: "Alhamdulillah. Turn what you've learned into ongoing charity: a share in the community well gives clean water for drinking and wudu for years to come.",
+      dua: true,
     };
   }
   if (phrase.id === "rf_laylat_qadr" || lastTen) {
@@ -120,6 +122,7 @@ export function GivingMoment({ pack, phrase, mastered }: { pack: Pack; phrase: P
         </button>
       </div>
       <p className="text-sm text-ink">{moment.body}</p>
+      {moment.dua && <CollectiveDuaCard />}
       <GiveButtons compact />
       <GivingNote />
     </aside>

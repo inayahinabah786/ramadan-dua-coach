@@ -18,3 +18,6 @@ export const wellUpdated = data.updated;
 
 export const formatCad = (n: number) =>
   new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD", maximumFractionDigits: 0 }).format(n);
+
+/** Qaf passage for the Collective Du'a (al-ʿAjlūnī, Kashf al-Khafāʾ no. 550). */
+export const CUSTOM_DUA_SOURCE_URL = "https://qaf.ai/passages/57c02877-7642-5530-83e9-fc217ede1b4f";

@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { GIVE_10_URL, LEDGER_URL, WELL_URL } from "@/lib/giving";
+import { CollectiveDuaCard } from "./CollectiveDuaCard";
 import { ShareButton } from "./ShareButton";
 import { WellProgress } from "./WellProgress";
 
@@ -80,6 +81,7 @@ export function SadaqahBanner() {
           </>
         )}
       </p>
+      {!isPracticePage && <CollectiveDuaCard />}
       <WellProgress />
       <div className="mt-4 space-y-3">
         <GiveButtons />
