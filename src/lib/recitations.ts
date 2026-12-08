@@ -1,34 +1,32 @@
-import alafasy from "../../data/recitations/alafasy_ayah_by_ayah.json";
 import type { RecitationRef } from "./types";
 
-export interface RecitedAyah {
-  surah: number;
-  ayah: number;
-  audio_url: string;
-}
-
-export interface RecitationSet {
-  id: string;
+export interface Recitation {
+  urls: string[];
   reciter: string;
-  reciter_short: string;
-  riwayah: string;
-  source: string;
-  source_url: string;
-  licence: string;
-  notes: string;
-  ayahs: RecitedAyah[];
+  credit: string;
+  creditUrl: string;
 }
 
-export const recitation = alafasy as RecitationSet;
+const cache = new Map<string, Promise<Recitation | null>>();
 
-/** Audio URLs for a phrase's ayah range, in order. Empty if any ayah is missing. */
-export function recitationUrls(ref: RecitationRef | null | undefined): string[] {
-  if (!ref) return [];
-  const urls: string[] = [];
-  for (let n = ref.ayah_from; n <= ref.ayah_to; n++) {
-    const hit = recitation.ayahs.find((a) => a.surah === ref.surah && a.ayah === n);
-    if (!hit) return [];
-    urls.push(hit.audio_url);
+/**
+ * Fetches a real qārī's ayah-by-ayah audio for a Qur'an phrase from our server route,
+ * which calls the Quran Foundation API. Resolves null when it isn't available
+ * (no credentials, offline, API error), so the app uses its own recordings instead.
+ */
+export function loadRecitation(ref: RecitationRef | null | undefined): Promise<Recitation | null> {
+  if (!ref) return Promise.resolve(null);
+  const key = `${ref.surah}:${ref.ayah_from}-${ref.ayah_to}`;
+  let pending = cache.get(key);
+  if (!pending) {
+    pending = fetch(`/api/recitation?surah=${ref.surah}&from=${ref.ayah_from}&to=${ref.ayah_to}`)
+      .then((res) => (res.ok ? (res.json() as Promise<Recitation>) : null))
+      .then((r) => (r && r.urls.length > 0 ? r : null))
+      .catch(() => null);
+    pending.then((r) => {
+      if (!r) cache.delete(key); // try again next time
+    });
+    cache.set(key, pending);
   }
-  return urls;
+  return pending;
 }

@@ -43,11 +43,16 @@ Every phrase lists its hadith or usage source. **Please have a qualified teacher
 
 Drop MP3s into `public/audio/` named `<phraseId>.mp3` or `<phraseId>-<variantKey>.mp3` (e.g. `rs_ramadan_mubarak-f.mp3`). They are used instead of the browser's text-to-speech when present, at 0.75x and 1.0x.
 
-### Qur'an recitation (QUL)
+### Qur'an recitation (Quran Foundation API)
 
-Phrases that are Qur'an text have a `recitation` field (`{ surah, ayah_from, ayah_to }`). They also get a **Qārī** voice that streams Mishari Rashid al-ʿAfāsī's ayah-by-ayah recitation from the [Quranic Universal Library (QUL)](https://qul.tarteel.ai/resources/recitation/mishari-rashid-al-afasy-ayah-by-ayah) by Tarteel. That voice is the default for those phrases. Right now that's Sūrat al-Fātiḥah (1:1–7) and the Basmalah (1:1).
+Phrases that are Qur'an text have a `recitation` field (`{ surah, ayah_from, ayah_to }`). Right now that's Sūrat al-Fātiḥah (1:1–7) and the Basmalah (1:1). For these phrases, the app offers a **Qārī** voice: Mishari Rashid al-ʿAfāsī's ayah-by-ayah recitation, streamed through the [Quran Foundation Content API](https://api-docs.quran.foundation/docs/quickstart/). When available, it is the default voice for those phrases, and the card credits the reciter and Quran Foundation, as the [developer terms](https://api-docs.quran.foundation/legal/developer-terms/) require.
 
-The ayah to audio URL map lives in [`data/recitations/alafasy_ayah_by_ayah.json`](data/recitations/alafasy_ayah_by_ayah.json). To cover another ayah, add its row there and a `recitation` ref to the phrase. URLs follow `https://audio-cdn.tarteel.ai/quran/alafasy/{SSS}{AAA}.mp3`. If the CDN can't be reached, playback falls back to the recorded MP3s or text-to-speech. QUL lists this resource's licence as *not yet confirmed*, so check it before public launch.
+- `/api/recitation` runs on the server. It gets an OAuth2 token (client credentials) and asks for the ayah audio. It only serves ayah ranges used by a phrase in the app. The client secret never reaches the browser.
+- Responses are cached for one day. That keeps the app within the terms' one-week limit on storing Quran Foundation content. Audio is streamed from Quran Foundation's own host and not rehosted.
+- Without `QF_CLIENT_ID` and `QF_CLIENT_SECRET`, or if the API can't be reached, the Qārī option stays hidden or falls back, and the app plays its own recordings as before.
+- To cover another ayah, add a `recitation` ref to that phrase. Nothing else is needed.
+
+Set it up: create a project in the [Quran Foundation Developer Console](https://dev-console.quran.foundation/projects), then copy the production client ID and secret into `.env.local` and your Vercel project settings (see `.env.example`).
 
 ## Judge Demo Mode
 

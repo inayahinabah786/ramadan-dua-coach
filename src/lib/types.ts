@@ -33,7 +33,7 @@ export interface CallPrompt {
   transliteration: string;
 }
 
-/** A phrase that is itself Qur'an text, played from a real qārī recording (see data/recitations). */
+/** A phrase that is itself Qur'an text, played from a real qārī recording (streamed from the Quran Foundation API). */
 export interface RecitationRef {
   surah: number;
   ayah_from: number;

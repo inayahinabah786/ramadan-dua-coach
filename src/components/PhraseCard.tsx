@@ -1,10 +1,10 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import type { Phrase } from "@/lib/types";
 import { DELIVERY_LABELS } from "@/lib/packs";
 import { getSavedVoice, playPhrase, saveVoice, type Speed, type VoiceChoice } from "@/lib/audio";
-import { recitation, recitationUrls } from "@/lib/recitations";
+import { loadRecitation, type Recitation } from "@/lib/recitations";
 
 const subscribeNoop = () => () => {};
 
@@ -25,7 +25,19 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
   const [chosenVoice, setChosenVoice] = useState<VoiceChoice | null>(null);
   const delivery = DELIVERY_LABELS[phrase.delivery];
   const variant = phrase.gender_variants?.options.find((o) => o.key === variantKey);
-  const qariUrls = recitationUrls(phrase.recitation);
+  // Qur'an phrases ask the server for a real qārī recording; until it arrives (or if it can't), the regular voices play.
+  const [qari, setQari] = useState<Recitation | null>(null);
+  const recitationRef = phrase.recitation;
+  useEffect(() => {
+    let live = true;
+    loadRecitation(recitationRef).then((r) => {
+      if (live) setQari(r);
+    });
+    return () => {
+      live = false;
+    };
+  }, [recitationRef]);
+  const qariUrls = qari?.urls ?? [];
   const hasQari = qariUrls.length > 0;
   // Qur'an phrases default to the real recitation until the learner picks a voice.
   const voice: VoiceChoice = chosenVoice ?? savedVoice ?? (hasQari ? "qari" : "muslim");
@@ -50,6 +62,8 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
     });
     if (result === "no-voice")
       setVoiceNote("Your device has no Arabic voice installed, so playback may sound off. Add an Arabic voice in your system settings.");
+    if (activeVoice === "qari" && result !== "recitation" && result !== "unsupported")
+      setVoiceNote("The Qārī recording couldn't load, so the regular recording played instead.");
     if (result === "unsupported") setVoiceNote("Audio playback isn't supported in this browser.");
     setPlaying(null);
   };
@@ -144,9 +158,9 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
       </div>
       {activeVoice === "qari" && (
         <p className="mt-1 text-right text-xs text-espresso/80" data-testid="qari-credit">
-          Recited by {recitation.reciter} ·{" "}
-          <a href={recitation.source_url} target="_blank" rel="noopener noreferrer" className="text-forest underline underline-offset-2">
-            QUL by Tarteel
+          Recited by {qari?.reciter} · Audio:{" "}
+          <a href={qari?.creditUrl} target="_blank" rel="noopener noreferrer" className="text-forest underline underline-offset-2">
+            {qari?.credit}
           </a>
         </p>
       )}
