@@ -19,11 +19,11 @@ export function getPhrase(id: string): Phrase | undefined {
 export const allPhraseIds = packs.flatMap((p) => p.phrases.map((ph) => ph.id));
 
 export const DELIVERY_LABELS: Record<Delivery, { label: string; icon: string; className: string }> = {
-  say_out_loud: { label: "Say out loud", icon: "🔊", className: "bg-amber-100 text-amber-900 ring-amber-300" },
-  say_quietly: { label: "Say quietly", icon: "🤫", className: "bg-indigo-100 text-indigo-900 ring-indigo-300" },
-  before_stepping_in: { label: "Before stepping in", icon: "🚪", className: "bg-sky-100 text-sky-900 ring-sky-300" },
-  after_stepping_out: { label: "After stepping out", icon: "👣", className: "bg-teal-100 text-teal-900 ring-teal-300" },
-  say_in_reply: { label: "Say in reply", icon: "💬", className: "bg-rose-100 text-rose-900 ring-rose-300" },
+  say_out_loud: { label: "Say out loud", icon: "🔊", className: "bg-gold-pale text-espresso ring-gold" },
+  say_quietly: { label: "Say quietly", icon: "🤫", className: "bg-forest-mist text-forest ring-forest/30" },
+  before_stepping_in: { label: "Before stepping in", icon: "🚪", className: "bg-sand text-espresso ring-gold/60" },
+  after_stepping_out: { label: "After stepping out", icon: "👣", className: "bg-bone text-espresso ring-espresso/30" },
+  say_in_reply: { label: "Say in reply", icon: "💬", className: "bg-forest text-bone ring-forest" },
 };
 
 /** Split Arabic into words for word chips (drops Arabic/Latin punctuation). */

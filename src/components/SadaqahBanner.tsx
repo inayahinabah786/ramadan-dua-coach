@@ -1,73 +1,90 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { GIVE_10_URL, LEDGER_URL, WELL_URL } from "@/lib/giving";
+import { ShareButton } from "./ShareButton";
+import { WellProgress } from "./WellProgress";
+
+export function GiveButtons({ compact = false }: { compact?: boolean }) {
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      <a
+        href={WELL_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-testid="give-well"
+        className="inline-flex items-center gap-1.5 rounded-xl bg-forest px-4 py-2.5 text-sm font-semibold text-bone ring-1 ring-gold/60 transition hover:bg-forest-deep"
+      >
+        Give a share to the Well →
+      </a>
+      <a
+        href={GIVE_10_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-testid="give-10"
+        className="inline-flex items-center rounded-xl bg-card px-4 py-2.5 text-sm font-semibold text-forest ring-1 ring-gold/60 transition hover:ring-gold"
+      >
+        Give $10
+      </a>
+      {!compact && <ShareButton />}
+    </div>
+  );
+}
+
+export function GivingNote() {
+  return (
+    <p className="text-xs text-espresso/90">
+      100% goes to Muslim Hands Canada&apos;s well project, after payment fees. We keep $0. The Giving Well is a social
+      enterprise, not a registered charity, so gifts don&apos;t get a tax receipt.{" "}
+      <a
+        href={LEDGER_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-medium text-forest underline underline-offset-2 hover:text-forest-deep"
+      >
+        See where every dollar goes
+      </a>
+      .
+    </p>
+  );
+}
 
 export function SadaqahBanner() {
   const pathname = usePathname();
   const isPracticePage = pathname?.startsWith("/pack/");
-  const donationUrl = process.env.NEXT_PUBLIC_DONATION_URL;
 
   return (
     <section
       aria-labelledby="sadaqah-heading"
-      className="mt-8 rounded-2xl bg-amber-50/80 p-5 ring-1 ring-amber-200"
+      data-testid="sadaqah-banner"
+      className="mt-8 rounded-2xl bg-sand/70 p-5 ring-1 ring-gold/50"
     >
-      <p className="text-xs font-bold uppercase tracking-wide text-amber-900">
-        💧 Sadaqah Jariyah · Always Free
-      </p>
-      <h2 id="sadaqah-heading" className="mt-1 text-base font-bold text-emerald-950">
+      <p className="text-xs font-bold uppercase tracking-wide text-espresso">💧 Sadaqah Jariyah · Always Free</p>
+      <h2 id="sadaqah-heading" className="mt-1 text-base font-bold text-forest">
         {isPracticePage
-          ? "“Which charity is best?” The Prophet ﷺ replied, “Providing water.”"
+          ? "“Which charity is best?” The Prophet ﷺ replied, “Water.”"
           : "Help build our Collective Du'a Community Well"}
       </h2>
-      <p className="mt-1 text-sm text-stone-700">
+      <p className="mt-1 text-sm text-ink">
         {isPracticePage ? (
           <>
-            When Sa&apos;d ibn &apos;Ubadah (may Allah be pleased with him) asked the Prophet ﷺ which charity is best, he
-            answered, &ldquo;Water&rdquo; (Sunan Abī Dāwūd 1679). If this free app is helping you, consider supporting{" "}
-            <a
-              href="https://www.thegivingwell.ca"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-emerald-900 underline underline-offset-2 hover:text-emerald-950"
-            >
-              The Giving Well
-            </a>
-            &apos;s Collective Du&apos;a Community Well as ongoing Sadaqah Jariyah.
+            When Sa&apos;d ibn &apos;Ubadah (may Allah be pleased with him) asked which charity is best, the Prophet ﷺ
+            answered, &ldquo;Water&rdquo; (Sunan Abī Dāwūd 1679). If this free app is helping you, a share in the well
+            keeps giving long after Ramadan.
           </>
         ) : (
           <>
-            This du&apos;a coach is free for everyone, always. If it&apos;s helping you practice with confidence,
-            consider supporting{" "}
-            <a
-              href="https://www.thegivingwell.ca"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-emerald-900 underline underline-offset-2 hover:text-emerald-950"
-            >
-              The Giving Well
-            </a>
-            &apos;s Collective Du&apos;a Community Well fundraising project—ongoing charity that keeps giving long
-            after Ramadan.
+            This du&apos;a coach is free for everyone, always. If it&apos;s helping you practise with confidence, a share
+            in The Giving Well&apos;s community well with Muslim Hands Canada is ongoing charity: clean water for drinking
+            and wudu, and a standing du&apos;a for all the believers, living and passed.
           </>
         )}
       </p>
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-        {donationUrl ? (
-          <a
-            href={donationUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-800 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-900"
-          >
-            Support the Collective Du&apos;a Community Well →
-          </a>
-        ) : (
-          <span className="inline-flex items-center rounded-xl bg-amber-100 px-3 py-2 text-xs font-semibold text-amber-900 ring-1 ring-amber-300">
-            Collective Du&apos;a Community Well link coming soon
-          </span>
-        )}
-        <span className="text-xs text-stone-500">No paywalls, no account needed—every feature stays free.</span>
+      <WellProgress />
+      <div className="mt-4 space-y-3">
+        <GiveButtons />
+        <GivingNote />
+        <p className="text-xs text-espresso/80">No paywalls, no account needed. Every feature stays free.</p>
       </div>
     </section>
   );

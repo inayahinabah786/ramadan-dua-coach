@@ -52,26 +52,26 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
   const isRecording = coach.state === "recording";
 
   return (
-    <section className="space-y-5 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200" aria-labelledby="cr-h">
+    <section className="space-y-5 rounded-3xl bg-card p-5 shadow-sm ring-1 ring-gold/30" aria-labelledby="cr-h">
       <div>
         <h2 id="cr-h" className="font-semibold">
           Call &amp; response
         </h2>
-        <p className="text-sm text-stone-600">Someone greets you. After the countdown, reply out loud.</p>
+        <p className="text-sm text-espresso/90">Someone greets you. After the countdown, reply out loud.</p>
       </div>
 
       <div
         className={`rounded-2xl p-4 text-center ring-1 transition ${
-          stage === "calling" ? "bg-rose-50 ring-rose-300" : "bg-stone-50 ring-stone-200"
+          stage === "calling" ? "bg-gold-pale ring-gold" : "bg-bone ring-gold/30"
         }`}
         data-testid="call-prompt"
       >
-        <p className="text-xs font-bold uppercase tracking-wide text-rose-700">They say</p>
+        <p className="text-xs font-bold uppercase tracking-wide text-gold-ink">They say</p>
         <p className="mt-1 text-lg font-semibold">{call.text}</p>
-        <p className="font-arabic text-2xl text-emerald-950" dir="rtl" lang="ar">
+        <p className="font-arabic text-2xl text-forest" dir="rtl" lang="ar">
           {call.arabic}
         </p>
-        <p className="text-sm italic text-stone-600">{call.transliteration}</p>
+        <p className="text-sm italic text-espresso/90">{call.transliteration}</p>
       </div>
 
       <div className="flex min-h-28 flex-col items-center justify-center" aria-live="assertive">
@@ -80,18 +80,18 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
             type="button"
             onClick={begin}
             data-testid="start-call"
-            className="rounded-2xl bg-rose-600 px-6 py-4 text-base font-bold text-white shadow-lg hover:bg-rose-700"
+            className="rounded-2xl bg-forest px-6 py-4 text-base font-bold text-bone shadow-lg ring-1 ring-gold hover:bg-forest-deep"
           >
             {stage === "ready" ? "▶ Start greeting" : "↻ Try again"}
           </button>
         ) : stage === "calling" ? (
-          <p className="text-lg font-semibold text-rose-700">🗣️ Listen…</p>
+          <p className="text-lg font-semibold text-gold-ink">🗣️ Listen…</p>
         ) : stage === "countdown" ? (
           <div className="flex flex-col items-center" data-testid="countdown">
-            <span key={count} className="text-6xl font-black text-emerald-800">
+            <span key={count} className="text-6xl font-black text-forest">
               {count}
             </span>
-            <span className="text-sm text-stone-600">Get ready to reply</span>
+            <span className="text-sm text-espresso/90">Get ready to reply</span>
           </div>
         ) : (
           <MicButton state={coach.state} onStart={coach.start} onStop={finish} disabled={!isRecording && stage === "replying"} />

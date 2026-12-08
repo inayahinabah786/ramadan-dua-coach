@@ -1,13 +1,34 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fbf7ef;
-  --foreground: #1c2b27;
+  /* The Giving Well brand system */
+  --tgw-bone: #f5f2eb;      /* Vintage Bone Cream: page background */
+  --tgw-forest: #1a3324;    /* Deep Forest Green: primary surfaces & buttons */
+  --tgw-gold: #b89550;      /* Antique Matte Gold: borders & accents */
+  --tgw-sand: #e5dfd3;      /* Warm Sand: secondary cards */
+  --tgw-ink: #1a1a1a;       /* Charcoal Off-Black: body text */
+  --tgw-espresso: #2b1e16;  /* Deep Espresso: captions & subheadings */
+  --background: var(--tgw-bone);
+  --foreground: var(--tgw-ink);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-bone: #f5f2eb;
+  --color-card: #fbf9f4;
+  --color-sand: #e5dfd3;
+  --color-sand-deep: #d9d0bf;
+  --color-forest: #1a3324;
+  --color-forest-deep: #10231a;
+  --color-forest-soft: #2c4a37;
+  --color-forest-mist: #e3e9e1;
+  --color-gold: #b89550;
+  /* Darker gold for small text: passes WCAG AA (4.5:1) on bone and white. */
+  --color-gold-ink: #7a5f2a;
+  --color-gold-pale: #f1e8d4;
+  --color-ink: #1a1a1a;
+  --color-espresso: #2b1e16;
   --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-serif: var(--font-playfair), Georgia, serif;
   --font-brand: var(--font-cinzel), var(--font-playfair), Georgia, serif;
@@ -20,9 +41,28 @@ body {
   font-family: var(--font-sans);
 }
 
-h1,
-h2 {
-  font-family: var(--font-serif);
+/* In the base layer so utility classes (e.g. text-bone on dark panels) still win. */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    color: var(--tgw-forest);
+    letter-spacing: 0.01em;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--tgw-gold);
+  outline-offset: 2px;
+}
+
+/* Thin antique-gold rule, echoing The Giving Well's section dividers. */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--tgw-gold), transparent);
 }
 
 .font-brand {

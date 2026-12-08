@@ -8,6 +8,7 @@ import { stopAllAudio } from "@/lib/audio";
 import { PhraseCard } from "./PhraseCard";
 import { CoachPanel } from "./CoachPanel";
 import { CallAndResponse } from "./CallAndResponse";
+import { GivingMoment } from "./GivingMoment";
 
 export function PracticeView({ pack }: { pack: Pack }) {
   const [index, setIndex] = useState(0);
@@ -29,10 +30,10 @@ export function PracticeView({ pack }: { pack: Pack }) {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-2">
-        <Link href="/" className="text-sm font-medium text-emerald-800 hover:underline">
+        <Link href="/" className="text-sm font-medium text-forest hover:underline">
           ← All packs
         </Link>
-        <span className="text-xs text-stone-500">
+        <span className="text-xs text-espresso/80">
           {index + 1} of {pack.phrases.length}
         </span>
       </div>
@@ -53,8 +54,8 @@ export function PracticeView({ pack }: { pack: Pack }) {
                   data-testid={`phrase-tab-${ph.id}`}
                   className={`whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-medium ring-1 transition ${
                     i === index
-                      ? "bg-emerald-800 text-white ring-emerald-800"
-                      : "bg-white text-stone-700 ring-stone-300 hover:ring-emerald-500"
+                      ? "bg-forest text-white ring-forest"
+                      : "bg-card text-ink ring-gold/50 hover:ring-gold"
                   }`}
                 >
                   {mastered ? "✓ " : ""}
@@ -87,12 +88,14 @@ export function PracticeView({ pack }: { pack: Pack }) {
         <CoachPanel key={`${phrase.id}-${variantKey}`} phrase={phrase} arabic={arabic} transliteration={transliteration} />
       )}
 
+      <GivingMoment pack={pack} phrase={phrase} mastered={progress.mastered} />
+
       <div className="flex justify-between gap-3 pt-2">
         <button
           type="button"
           onClick={() => go(index - 1)}
           disabled={index === 0}
-          className="flex-1 rounded-xl bg-white py-3 text-sm font-semibold text-emerald-900 ring-1 ring-stone-300 disabled:opacity-40"
+          className="flex-1 rounded-xl bg-card py-3 text-sm font-semibold text-forest ring-1 ring-gold/50 disabled:opacity-40"
         >
           ← Previous
         </button>
@@ -101,7 +104,7 @@ export function PracticeView({ pack }: { pack: Pack }) {
           onClick={() => go(index + 1)}
           disabled={index === pack.phrases.length - 1}
           data-testid="next-phrase"
-          className="flex-1 rounded-xl bg-emerald-800 py-3 text-sm font-semibold text-white disabled:opacity-40"
+          className="flex-1 rounded-xl bg-forest py-3 text-sm font-semibold text-bone ring-1 ring-gold/60 hover:bg-forest-deep disabled:opacity-40"
         >
           Next →
         </button>

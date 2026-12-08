@@ -16,7 +16,7 @@
           "arabic": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
           "transliteration": "Allāhumma ahillahu ʿalaynā bil-yumni wal-īmān, was-salāmati wal-islām, rabbī wa rabbuka-llāh",
           "meaning": "O Allah, bring this moon upon us with blessing and faith, with safety and Islam. My Lord and your Lord is Allah.",
-          "source": "Jāmiʿ at-Tirmidhī 3451",
+          "source": "Jāmiʿ at-Tirmidhī 3451 (graded ḥasan gharīb by at-Tirmidhī; his wording is ahlilhu); this wording (ahillahu) is in Musnad Aḥmad 1397. Both forms are narrated.",
           "key_letters": [
             { "letter": "ه", "name": "hāʾ", "hint": "A soft breathy 'h' from deep in the throat, like fogging a mirror." },
             { "letter": "ع", "name": "ʿayn", "hint": "Tighten the middle of the throat as if starting a gentle gulp." },
@@ -106,7 +106,7 @@
           "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
           "transliteration": "Allāhumma innaka ʿafuwwun tuḥibbu-l-ʿafwa faʿfu ʿannī",
           "meaning": "O Allah, You are Most Forgiving and You love to forgive, so forgive me.",
-          "source": "Jāmiʿ at-Tirmidhī 3513 (taught by the Prophet ﷺ to ʿĀʾishah)",
+          "source": "Jāmiʿ at-Tirmidhī 3513, Sunan Ibn Mājah 3850 (taught by the Prophet ﷺ to ʿĀʾishah). This wording matches Ibn Mājah; some printed editions of at-Tirmidhī add karīm.",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Appears four times: a gentle squeeze in the middle of the throat each time." },
             { "letter": "ح", "name": "ḥāʾ", "hint": "A breathy, clean h from the middle of the throat, like a whispered sigh. Not a k sound." }
@@ -167,7 +167,7 @@
           "arabic": "اللَّهُ أَكْرَمُ",
           "transliteration": "Allāhu akram",
           "meaning": "Allah is more generous.",
-          "source": "Common cultural reply in Arabic-speaking communities",
+          "source": "A cultural custom in Arabic-speaking communities, not a narration from the Prophet ﷺ",
           "key_letters": [
             { "letter": "ك", "name": "kāf", "hint": "A light, crisp k from the back of the mouth, not heavy like qāf." },
             { "letter": "ر", "name": "rāʾ", "hint": "A single light tap of the tongue, not rolled long." }
@@ -223,7 +223,7 @@
           "arabic": "وَأَنْتَ بِخَيْرٍ",
           "transliteration": "Wa anta bi-khayr",
           "meaning": "And you too, in goodness.",
-          "source": "Common Eid and Ramadan greeting in Arabic-speaking communities",
+          "source": "Common Eid and Ramadan greeting in Arabic-speaking communities. Permitted as a custom, though some scholars prefer the Companions' greeting 'Taqabbal Allāhu minnā wa minkum'",
           "key_letters": [
             { "letter": "خ", "name": "khāʾ", "hint": "A raspy sound from the back of the mouth, like clearing your throat softly or the 'ch' in Scottish 'loch'." }
           ],
@@ -319,7 +319,7 @@
           "arabic": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
           "transliteration": "Bismillāh, Allāhumma innī aʿūdhu bika mina-l-khubuthi wal-khabāʾith",
           "meaning": "In the name of Allah. O Allah, I seek refuge in You from the male and female evil beings.",
-          "source": "Ṣaḥīḥ al-Bukhārī 142, Ṣaḥīḥ Muslim 375; 'Bismillāh' from Jāmiʿ at-Tirmidhī 606",
+          "source": "Ṣaḥīḥ al-Bukhārī 142, Ṣaḥīḥ Muslim 375; 'Bismillāh' from Jāmiʿ at-Tirmidhī 606 (at-Tirmidhī says its chain is not strong, though many scholars still say it)",
           "key_letters": [
             { "letter": "خ", "name": "khāʾ", "hint": "A soft rasp at the back of the mouth, like 'loch'." },
             { "letter": "ث", "name": "thāʾ", "hint": "Tongue between the teeth, like 'th' in 'think'." },
@@ -538,7 +538,7 @@
           "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
           "transliteration": "Subḥānaka-llāhumma wa bi-ḥamdika, ashhadu an lā ilāha illā anta, astaghfiruka wa atūbu ilayk",
           "meaning": "Glory be to You, O Allah, and praise be to You. I bear witness that there is none worthy of worship except You; I seek Your forgiveness and turn to You in repentance.",
-          "source": "Sunan Abī Dāwūd 4859, Jāmiʿ at-Tirmidhī 3433; Sunan an-Nasāʾī al-Kubrā 10067 (closing gatherings & Qur'an recitation)",
+          "source": "Sunan Abī Dāwūd 4859, Jāmiʿ at-Tirmidhī 3433; an-Nasāʾī, ʿAmal al-Yawm wal-Laylah (ʿĀʾishah: the Prophet ﷺ closed gatherings, Qur'an recitation and prayer with these words)",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
             { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in astaghfiruka." }
@@ -587,7 +587,7 @@
           "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ",
           "transliteration": "Subḥānaka-llāhumma wa bi-ḥamdika, wa tabāraka-smuka, wa taʿālā jadduka, wa lā ilāha ghayruk",
           "meaning": "Glory be to You, O Allah, and praise be to You. Blessed is Your name, exalted is Your majesty, and there is no god besides You.",
-          "source": "Sunan Abī Dāwūd 775, Jāmiʿ at-Tirmidhī 243, Sunan an-Nasāʾī 899",
+          "source": "Sunan Abī Dāwūd 775, Jāmiʿ at-Tirmidhī 243, Sunan an-Nasāʾī 899. Abū Dāwūd notes a weakness in its chain, but at-Tirmidhī reports that most scholars act on it",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in taʿālā." },
@@ -605,7 +605,7 @@
         {
           "id": "ps_fatihah",
           "title": "3. Sūrat al-Fātiḥah (The Opening)",
-          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، الرَّحْمَٰنِ الرَّحِيمِ، مَالِكِ يَوْمِ الدِّينِ، إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ، اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ، صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، الرَّحْمَٰنِ الرَّحِيمِ، مَالِكِ يَوْمِ الدِّينِ، إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ، اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ، صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّآلِّينَ",
           "transliteration": "Bismillāhi-r-Raḥmāni-r-Raḥīm, al-ḥamdu lillāhi rabbi-l-ʿālamīn, ar-Raḥmāni-r-Raḥīm, māliki yawmi-d-dīn, iyyāka naʿbudu wa iyyāka nastaʿīn, ihdina-ṣ-ṣirāṭa-l-mustaqīm, ṣirāṭa-lladhīna anʿamta ʿalayhim ghayri-l-maghḍūbi ʿalayhim wa la-ḍ-ḍāllīn",
           "meaning": "In the name of Allah, the Most Compassionate, the Most Merciful. All praise is for Allah, Lord of all worlds—the Most Compassionate, the Most Merciful, Master of the Day of Judgment. You alone we worship and You alone we ask for help. Guide us along the Straight Path—the path of those You have blessed, not those who earned anger nor those who went astray.",
           "source": "Qur'an 1:1–7; Ṣaḥīḥ al-Bukhārī 756, Ṣaḥīḥ Muslim 394",
@@ -629,7 +629,7 @@
           "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
           "transliteration": "Subḥāna rabbiya-l-ʿaẓīm",
           "meaning": "Glory be to my Lord, the Almighty.",
-          "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 870",
+          "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 871",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥāna." },
             { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze at the start of al-ʿaẓīm." },
@@ -639,7 +639,7 @@
           "delivery": "say_quietly",
           "etiquette": {
             "when": "While bowing with your back level and hands on your knees.",
-            "how": "Say it calmly three times (or more in odd numbers) without rushing."
+            "how": "Say it calmly, usually three times, without rushing."
           },
           "gender_variants": null,
           "call_prompt": null
@@ -659,7 +659,7 @@
           "delivery": "say_quietly",
           "etiquette": {
             "when": "As you rise from bowing until you stand completely upright.",
-            "how": "If praying behind an imam, you say 'Rabbanā wa laka-l-ḥamd' once upright."
+            "how": "The imam or a person praying alone says both lines. Behind an imam, the Ḥanafī, Mālikī and Ḥanbalī schools say only 'Rabbanā wa laka-l-ḥamd', while the Shāfiʿī school says both. Follow the school you learned from."
           },
           "gender_variants": null,
           "call_prompt": null
@@ -670,7 +670,7 @@
           "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَىٰ",
           "transliteration": "Subḥāna rabbiya-l-aʿlā",
           "meaning": "Glory be to my Lord, the Most High.",
-          "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 870",
+          "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 871",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥāna." },
             { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in the middle of al-aʿlā." }
@@ -791,7 +791,7 @@
           "arabic": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ، وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ، وَنُثْنِي عَلَيْكَ الْخَيْرَ، نَشْكُرُكَ وَلَا نَكْفُرُكَ، وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ، اللَّهُمَّ إِيَّاكَ نَعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَىٰ وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ وَنَخْشَىٰ عَذَابَكَ، إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
           "transliteration": "Allāhumma innā nastaʿīnuka wa nastaghfiruk, wa nuʾminu bika wa natawakkalu ʿalayk, wa nuthnī ʿalayka-l-khayr, nashkuruka wa lā nakfuruk, wa nakhlaʿu wa natruku man yafjuruk. Allāhumma iyyāka naʿbudu, wa laka nuṣallī wa nasjud, wa ilayka nasʿā wa naḥfid, narjū raḥmataka wa nakhshā ʿadhābak, inna ʿadhābaka bil-kuffāri mulḥiq",
           "meaning": "O Allah, we seek Your help and Your forgiveness, we believe in You and rely upon You, and we praise You with all good. We thank You and are not ungrateful to You, and we forsake and leave whoever disobeys You. O Allah, You alone we worship, to You we pray and prostrate, and toward You we strive and hasten. We hope for Your mercy and fear Your punishment; truly Your punishment will overtake the disbelievers.",
-          "source": "Muṣannaf Ibn Abī Shaybah 6965, Sunan al-Bayhaqī al-Kubrā 2/210 (reported of ʿUmar ibn al-Khaṭṭāb; standard Qunūt in the Ḥanafī school)",
+          "source": "Muṣannaf Ibn Abī Shaybah, chapter on the qunūt of Fajr (no. 7027 in the al-Rushd edition; numbering differs by edition), Sunan al-Bayhaqī al-Kubrā 2/210–211. Reported of ʿUmar ibn al-Khaṭṭāb in his Fajr qunūt; the Ḥanafī school recites it as the Witr Qunūt",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in nastaʿīnuka, ʿalayk, naʿbudu, and nasʿā." },
             { "letter": "خ", "name": "khāʾ", "hint": "Soft rasp at the back of the mouth in al-khayr, nakhlaʿu, and nakhshā." },
@@ -800,7 +800,7 @@
           "pronunciation_tip": "Take your time—break it into short phrases, and keep the 'dh' in ʿadhābaka soft between your teeth.",
           "delivery": "say_quietly",
           "etiquette": {
-            "when": "In the 3rd rakʿah of Witr prayer (after reciting al-Fātiḥah and a sūrah, before rukūʿ in the Ḥanafī school).",
+            "when": "In the 3rd rakʿah of Witr prayer (after reciting al-Fātiḥah and a sūrah, before rukūʿ in the Ḥanafī school). Other schools differ: Ḥanbalīs recite Qunūt after rukūʿ every night, Shāfiʿīs after rukūʿ in the second half of Ramadan, and Mālikīs have no Qunūt in Witr (Fiqh us-Sunnah 2:16–21).",
             "how": "Raise your hands with takbīr, fold them again, recite calmly, then bow into rukūʿ."
           },
           "gender_variants": null,
@@ -812,7 +812,7 @@
           "arabic": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَىٰ عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
           "transliteration": "Allāhumma-hdinī fīman hadayt, wa ʿāfinī fīman ʿāfayt, wa tawallanī fīman tawallayt, wa bārik lī fīmā aʿṭayt, wa qinī sharra mā qaḍayt, fa-innaka taqḍī wa lā yuqḍā ʿalayk, wa innahu lā yadhillu man wālayt, wa lā yaʿizzu man ʿādayt, tabārakta rabbanā wa taʿālayt",
           "meaning": "O Allah, guide me among those You have guided, pardon me among those You have pardoned, take care of me among those You have taken care of, bless me in what You have given, and protect me from the evil of what You have decreed. Surely You decree and none can decree over You; he whom You befriend is never humiliated, and he whom You oppose is never honored. Blessed are You, our Lord, and Exalted.",
-          "source": "Sunan Abī Dāwūd 1425, Jāmiʿ at-Tirmidhī 464, Sunan an-Nasāʾī 1745 (taught by the Prophet ﷺ to al-Ḥasan ibn ʿAlī)",
+          "source": "Sunan Abī Dāwūd 1425, Jāmiʿ at-Tirmidhī 464 (ḥasan), Sunan an-Nasāʾī 1745 (taught by the Prophet ﷺ to al-Ḥasan ibn ʿAlī). The line 'wa lā yaʿizzu man ʿādayt' is in Abū Dāwūd and al-Bayhaqī but not at-Tirmidhī",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in ʿāfinī, aʿṭayt, ʿalayk, yaʿizzu, and taʿālayt." },
             { "letter": "ض", "name": "ḍād", "hint": "Heavy d in qaḍayt, taqḍī, and yuqḍā." },
@@ -821,7 +821,7 @@
           "pronunciation_tip": "Keep the rhythm steady across the rhyming endings (-ayt), and make the 'ḍ' in qaḍayt and taqḍī full and heavy.",
           "delivery": "say_quietly",
           "etiquette": {
-            "when": "In the final rakʿah of Witr prayer (recited before or after rukūʿ depending on your school, or alongside the other Qunūt du'āʾ).",
+            "when": "In the final rakʿah of Witr prayer (recited before or after rukūʿ depending on your school, or alongside the other Qunūt du'āʾ). Ḥanafī: before rukūʿ. Ḥanbalī: after rukūʿ. Shāfiʿī: after rukūʿ in the second half of Ramadan. Fiqh us-Sunnah: either is fine, all year round (2:16–21).",
             "how": "Recite calmly with humility and presence of heart."
           },
           "gender_variants": null,

@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { Phrase } from "@/lib/types";
 import { DELIVERY_LABELS } from "@/lib/packs";
 import { getSavedVoice, playPhrase, saveVoice, type Speed, type VoiceChoice } from "@/lib/audio";
+
+const subscribeNoop = () => () => {};
 
 interface Props {
   phrase: Phrase;
@@ -17,16 +19,15 @@ interface Props {
 export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVariantChange, mastered }: Props) {
   const [playing, setPlaying] = useState<Speed | null>(null);
   const [voiceNote, setVoiceNote] = useState<string | null>(null);
-  const [voice, setVoice] = useState<VoiceChoice>("muslim");
+  // Read the saved voice from localStorage without a hydration mismatch (server renders "muslim").
+  const savedVoice = useSyncExternalStore(subscribeNoop, getSavedVoice, () => "muslim" as VoiceChoice);
+  const [chosenVoice, setChosenVoice] = useState<VoiceChoice | null>(null);
+  const voice = chosenVoice ?? savedVoice;
   const delivery = DELIVERY_LABELS[phrase.delivery];
   const variant = phrase.gender_variants?.options.find((o) => o.key === variantKey);
 
-  useEffect(() => {
-    setVoice(getSavedVoice());
-  }, []);
-
   const selectVoice = (next: VoiceChoice) => {
-    setVoice(next);
+    setChosenVoice(next);
     saveVoice(next);
   };
 
@@ -41,12 +42,12 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
   };
 
   return (
-    <article className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-stone-200" data-testid="phrase-card">
+    <article className="rounded-3xl bg-card p-5 shadow-sm ring-1 ring-gold/30" data-testid="phrase-card">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="text-base font-semibold text-stone-800">{phrase.title}</h2>
+        <h2 className="text-base font-semibold text-ink">{phrase.title}</h2>
         <div className="flex items-center gap-2">
           {mastered && (
-            <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">✓ Mastered</span>
+            <span className="rounded-full bg-forest-mist px-2.5 py-1 text-xs font-bold text-forest">✓ Mastered</span>
           )}
           <span
             data-testid="delivery-badge"
@@ -59,11 +60,11 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
 
       {phrase.gender_variants && (
         <div className="mt-4">
-          <p className="mb-1.5 text-xs font-medium text-stone-500">{phrase.gender_variants.prompt}</p>
+          <p className="mb-1.5 text-xs font-medium text-espresso/80">{phrase.gender_variants.prompt}</p>
           <div
             role="radiogroup"
             aria-label={phrase.gender_variants.prompt}
-            className="inline-flex rounded-xl bg-stone-100 p-1"
+            className="inline-flex rounded-xl bg-sand p-1"
             data-testid="gender-toggle"
           >
             {phrase.gender_variants.options.map((o) => (
@@ -74,14 +75,14 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
                 aria-checked={o.key === variantKey}
                 onClick={() => onVariantChange(o.key)}
                 className={`rounded-lg px-3 py-1.5 text-sm font-semibold transition ${
-                  o.key === variantKey ? "bg-white text-emerald-900 shadow" : "text-stone-600"
+                  o.key === variantKey ? "bg-white text-forest shadow" : "text-espresso/90"
                 }`}
               >
                 {o.label}
               </button>
             ))}
           </div>
-          {variant && <p className="mt-1 text-xs text-stone-500">{variant.audience}</p>}
+          {variant && <p className="mt-1 text-xs text-espresso/80">{variant.audience}</p>}
         </div>
       )}
 
@@ -89,21 +90,21 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
         dir="rtl"
         lang="ar"
         data-testid="arabic-text"
-        className="font-arabic mt-4 text-center text-3xl text-emerald-950 sm:text-4xl"
+        className="font-arabic mt-4 text-center text-3xl text-forest sm:text-4xl"
       >
         {arabic}
       </p>
-      <p className="mt-3 text-center text-lg italic text-stone-700" data-testid="transliteration">
+      <p className="mt-3 text-center text-lg italic text-ink" data-testid="transliteration">
         {transliteration}
       </p>
-      <p className="mt-2 text-center text-sm text-stone-600">“{phrase.meaning}”</p>
+      <p className="mt-2 text-center text-sm text-espresso/90">“{phrase.meaning}”</p>
 
       <div className="mt-5 flex items-center justify-between gap-2">
-        <span className="text-xs font-medium text-stone-500">Voice</span>
+        <span className="text-xs font-medium text-espresso/80">Voice</span>
         <div
           role="radiogroup"
           aria-label="Voice"
-          className="inline-flex rounded-xl bg-stone-100 p-1"
+          className="inline-flex rounded-xl bg-sand p-1"
           data-testid="voice-toggle"
         >
           {([
@@ -117,7 +118,7 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
               aria-checked={v.key === voice}
               onClick={() => selectVoice(v.key)}
               className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
-                v.key === voice ? "bg-white text-emerald-900 shadow" : "text-stone-600"
+                v.key === voice ? "bg-white text-forest shadow" : "text-espresso/90"
               }`}
             >
               {v.label}
@@ -133,36 +134,36 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
             type="button"
             onClick={() => play(rate)}
             disabled={playing !== null}
-            className="flex items-center justify-center gap-2 rounded-xl bg-amber-100 py-3 text-sm font-semibold text-amber-950 ring-1 ring-amber-300 transition hover:bg-amber-200 disabled:opacity-60"
+            className="flex items-center justify-center gap-2 rounded-xl bg-sand py-3 text-sm font-semibold text-espresso ring-1 ring-gold transition hover:bg-sand-deep disabled:opacity-60"
           >
             <span aria-hidden>{rate === 0.75 ? "🐢" : "▶️"}</span>
             {playing === rate ? "Playing…" : rate === 0.75 ? "0.75x Slow" : "1.0x Normal"}
           </button>
         ))}
       </div>
-      {voiceNote && <p className="mt-2 text-xs text-amber-800">{voiceNote}</p>}
+      {voiceNote && <p className="mt-2 text-xs text-gold-ink">{voiceNote}</p>}
 
-      <details className="group mt-5 rounded-2xl bg-emerald-50 p-4 ring-1 ring-emerald-100">
-        <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-semibold text-emerald-900">
+      <details className="group mt-5 rounded-2xl bg-sand/60 p-4 ring-1 ring-gold/40">
+        <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-semibold text-forest">
           When &amp; How to Say It
           <span aria-hidden className="transition group-open:rotate-180">⌄</span>
         </summary>
-        <dl className="mt-3 space-y-3 text-sm text-stone-700">
+        <dl className="mt-3 space-y-3 text-sm text-ink">
           <div>
-            <dt className="font-semibold text-emerald-900">When</dt>
+            <dt className="font-semibold text-forest">When</dt>
             <dd>{phrase.etiquette.when}</dd>
           </div>
           <div>
-            <dt className="font-semibold text-emerald-900">How</dt>
+            <dt className="font-semibold text-forest">How</dt>
             <dd>{phrase.etiquette.how}</dd>
           </div>
           <div>
-            <dt className="font-semibold text-emerald-900">Letters to listen for</dt>
+            <dt className="font-semibold text-forest">Letters to listen for</dt>
             <dd>
               <ul className="mt-1 space-y-1">
                 {phrase.key_letters.map((k) => (
                   <li key={k.letter + k.name} className="flex gap-2">
-                    <span className="font-arabic w-6 shrink-0 text-center text-xl leading-none text-emerald-900" lang="ar">
+                    <span className="font-arabic w-6 shrink-0 text-center text-xl leading-none text-forest" lang="ar">
                       {k.letter}
                     </span>
                     <span>
@@ -174,7 +175,7 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
             </dd>
           </div>
           <div>
-            <dt className="font-semibold text-emerald-900">Source</dt>
+            <dt className="font-semibold text-forest">Source</dt>
             <dd>{phrase.source}</dd>
           </div>
         </dl>

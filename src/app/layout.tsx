@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0f4c3a",
+  themeColor: "#1a3324",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -53,18 +53,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
           <SadaqahBanner />
         </main>
-        <footer className="mx-auto w-full max-w-2xl space-y-1 px-4 pb-8 text-center text-xs text-stone-500">
+        <footer className="mx-auto w-full max-w-2xl space-y-1 px-4 pb-8 text-center text-xs text-espresso/80">
+          <div className="gold-rule mb-4" aria-hidden />
           <p>Sources are listed on each card. Please review with a trusted teacher.</p>
           <p>
             <a
               href="https://www.thegivingwell.ca"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium text-emerald-800 underline underline-offset-2 hover:text-emerald-950"
+              className="font-medium text-forest underline underline-offset-2 hover:text-forest-deep"
             >
               www.thegivingwell.ca
             </a>
           </p>
+          <p className="pt-1 font-brand text-[11px] tracking-wide text-espresso/80">Powered by Barakah Social Enterprise Inc.</p>
         </footer>
       </body>
     </html>
