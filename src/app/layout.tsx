@@ -20,8 +20,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full flex flex-col">
         <Header />
         <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-16 pt-4">{children}</main>
-        <footer className="mx-auto w-full max-w-2xl px-4 pb-8 text-center text-xs text-stone-500">
-          Sources are listed on each card. Please review with a trusted teacher.
+        <footer className="mx-auto w-full max-w-2xl space-y-1 px-4 pb-8 text-center text-xs text-stone-500">
+          <p>Sources are listed on each card. Please review with a trusted teacher.</p>
+          <p>
+            <a
+              href="https://www.thegivingwell.ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-emerald-800 underline underline-offset-2 hover:text-emerald-950"
+            >
+              www.thegivingwell.ca
+            </a>
+          </p>
         </footer>
       </body>
     </html>
