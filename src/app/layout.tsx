@@ -1,6 +1,32 @@
 import type { Metadata, Viewport } from "next";
+import { Amiri, Cinzel, Montserrat, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  variable: "--font-montserrat",
+  display: "swap",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const cinzel = Cinzel({
+  subsets: ["latin"],
+  variable: "--font-cinzel",
+  display: "swap",
+});
+
+const amiri = Amiri({
+  subsets: ["arabic", "latin"],
+  weight: ["400", "700"],
+  variable: "--font-amiri",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "The Giving Well Du'a & Greetings Coach",
@@ -16,8 +42,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">
+    <html
+      lang="en"
+      className={`h-full antialiased ${montserrat.variable} ${playfair.variable} ${cinzel.variable} ${amiri.variable}`}
+    >
+      <body className="min-h-full flex flex-col font-sans">
         <Header />
         <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-16 pt-4">{children}</main>
         <footer className="mx-auto w-full max-w-2xl space-y-1 px-4 pb-8 text-center text-xs text-stone-500">
