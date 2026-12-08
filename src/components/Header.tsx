@@ -10,9 +10,9 @@ export function Header() {
       <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-4 py-3">
         <Link href="/" className="flex min-w-0 items-center gap-2">
           <img
-            src="/giving-well-medallion.png"
+            src="/giving-well-favicon.png"
             alt=""
-            className="h-8 w-8 shrink-0 rounded-full bg-stone-50 object-contain p-0.5 shadow-sm"
+            className="h-9 w-9 shrink-0 rounded-lg object-cover ring-1 ring-amber-300/40 shadow-sm"
           />
           <span className="truncate text-base font-semibold leading-tight sm:text-lg"><span className="sm:hidden">Du&apos;a Coach</span><span className="hidden sm:inline">The Giving Well Du&apos;a &amp; Greetings Coach</span></span>
         </Link>

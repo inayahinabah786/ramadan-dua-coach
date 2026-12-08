@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 export const metadata: Metadata = {
   title: "The Giving Well Du'a & Greetings Coach",
   description: "Practice Ramadan du'as and community greetings out loud, with gentle pronunciation coaching.",
+  icons: { icon: "/giving-well-favicon.png" },
 };
 
 export const viewport: Viewport = {
