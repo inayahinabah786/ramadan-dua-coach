@@ -150,8 +150,8 @@
             "prompt": "Who are you replying to?",
             "default": "m",
             "options": [
-              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "بَارَكَ اللَّهُ فِيكَ", "transliteration": "Bārak Allāhu fīk(a)" },
-              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "بَارَكَ اللَّهُ فِيكِ", "transliteration": "Bārak Allāhu fīki" },
+              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "بَارَكَ اللَّهُ فِيكَ", "transliteration": "Bārak Allāhu fīk" },
+              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "بَارَكَ اللَّهُ فِيكِ", "transliteration": "Bārak Allāhu fīk" },
               { "key": "pl", "label": "-kum", "audience": "To a group", "arabic": "بَارَكَ اللَّهُ فِيكُمْ", "transliteration": "Bārak Allāhu fīkum" }
             ]
           },
@@ -206,8 +206,8 @@
             "prompt": "Who are you replying to?",
             "default": "pl",
             "options": [
-              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكَ", "transliteration": "Taqabbal Allāhu minnā wa minka" },
-              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكِ", "transliteration": "Taqabbal Allāhu minnā wa minki" },
+              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكَ", "transliteration": "Taqabbal Allāhu minnā wa mink" },
+              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكِ", "transliteration": "Taqabbal Allāhu minnā wa mink" },
               { "key": "pl", "label": "-kum", "audience": "To a group", "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ", "transliteration": "Taqabbal Allāhu minnā wa minkum" }
             ]
           },
@@ -293,15 +293,15 @@
             "prompt": "Who are you replying to?",
             "default": "m",
             "options": [
-              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "وَإِيَّاكَ", "transliteration": "Wa iyyāk(a)" },
-              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "وَإِيَّاكِ", "transliteration": "Wa iyyāki" },
+              { "key": "m", "label": "-ka", "audience": "To a brother", "arabic": "وَإِيَّاكَ", "transliteration": "Wa iyyāk" },
+              { "key": "f", "label": "-ki", "audience": "To a sister", "arabic": "وَإِيَّاكِ", "transliteration": "Wa iyyāk" },
               { "key": "pl", "label": "-kum", "audience": "To a group", "arabic": "وَإِيَّاكُمْ", "transliteration": "Wa iyyākum" }
             ]
           },
           "call_prompt": {
-            "text": "Jazāk Allāhu khayran!",
+            "text": "Jazāk Allāhu khayrā!",
             "arabic": "جَزَاكَ اللَّهُ خَيْرًا",
-            "transliteration": "Jazāk Allāhu khayran"
+            "transliteration": "Jazāk Allāhu khayrā"
           }
         }
       ]
@@ -467,14 +467,14 @@
           "id": "hq_radiya_allahu_anhu",
           "title": "When mentioning a Companion",
           "arabic": "رَضِيَ اللَّهُ عَنْهُ",
-          "transliteration": "Raḍiya-llāhu ʿanhu",
+          "transliteration": "Raḍiya-llāhu ʿanh",
           "meaning": "May Allah be pleased with him.",
           "source": "Qur'an 9:100 & 98:8; established Islamic honorific for the Companions",
           "key_letters": [
             { "letter": "ض", "name": "ḍād", "hint": "A heavy d produced against the side of the upper molars." },
-            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿanhu." }
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿanh." }
           ],
-          "pronunciation_tip": "Make the ḍ in Raḍiya heavy and full, and keep the n-h in ʿanhu distinct.",
+          "pronunciation_tip": "Make the ḍ in Raḍiya heavy and full, and keep the n-h in ʿanh distinct.",
           "delivery": "say_out_loud",
           "etiquette": {
             "when": "Whenever you mention one or more of the Prophet's Companions (Ṣaḥābah).",
@@ -484,7 +484,7 @@
             "prompt": "Who are you mentioning?",
             "default": "m",
             "options": [
-              { "key": "m", "label": "-hu", "audience": "Male Companion", "arabic": "رَضِيَ اللَّهُ عَنْهُ", "transliteration": "Raḍiya-llāhu ʿanhu" },
+              { "key": "m", "label": "-hu", "audience": "Male Companion", "arabic": "رَضِيَ اللَّهُ عَنْهُ", "transliteration": "Raḍiya-llāhu ʿanh" },
               { "key": "f", "label": "-hā", "audience": "Female Companion", "arabic": "رَضِيَ اللَّهُ عَنْهَا", "transliteration": "Raḍiya-llāhu ʿanhā" },
               { "key": "pl", "label": "-hum", "audience": "Multiple Companions", "arabic": "رَضِيَ اللَّهُ عَنْهُمْ", "transliteration": "Raḍiya-llāhu ʿanhum" }
             ]
