@@ -48,6 +48,7 @@ interface RawCampaign {
   location: string | null;
   imageUrl: string | null;
   organization: { id: string; name: string } | null;
+  creatorName?: string | null;
 }
 
 /** What the app shows. Amounts are in major units (dollars, not cents). */
@@ -122,7 +123,7 @@ function shape(c: RawCampaign): Campaign {
     name: c.name,
     url: c.url,
     imageUrl: c.imageUrl,
-    organization: c.organization?.name ?? null,
+    organization: c.organization?.name ?? c.creatorName ?? null,
     location: c.location,
     raised: toMajor(c.raised),
     goal: c.goal ? toMajor(c.goal) : null,
