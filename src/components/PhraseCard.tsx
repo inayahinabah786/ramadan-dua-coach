@@ -5,6 +5,7 @@ import type { Phrase } from "@/lib/types";
 import { DELIVERY_LABELS } from "@/lib/packs";
 import { SLOW, getSavedVoice, playPhrase, saveVoice, stopAllAudio, type Speed, type VoiceChoice } from "@/lib/audio";
 import { loadRecitation, type Recitation } from "@/lib/recitations";
+import { FavouriteButton } from "./FavouriteButton";
 
 const subscribeNoop = () => () => {};
 
@@ -110,6 +111,7 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-base font-semibold text-ink">{phrase.title}</h2>
         <div className="flex items-center gap-2">
+          <FavouriteButton phraseId={phrase.id} title={phrase.title} />
           {mastered && (
             <span className="rounded-full bg-forest-mist px-2.5 py-1 text-xs font-bold text-forest">✓ Mastered</span>
           )}

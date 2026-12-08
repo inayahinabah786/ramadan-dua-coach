@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PackPicker } from "@/components/PackPicker";
 
 export default function Home() {
@@ -17,6 +18,34 @@ export default function Home() {
           heart drawing closer to Allah ﷻ.
         </p>
       </section>
+      <Link
+        href="/start"
+        data-testid="start-here-link"
+        className="flex items-center gap-3 rounded-2xl bg-gold-pale p-4 ring-1 ring-gold transition hover:shadow-md"
+      >
+        <span aria-hidden className="text-3xl">🌱</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-serif font-semibold text-forest">New Muslim? Start here</span>
+          <span className="block text-sm text-espresso/90">The essentials in a gentle order, starting with the prayer.</span>
+        </span>
+        <span aria-hidden className="text-forest">→</span>
+      </Link>
+      <div className="grid grid-cols-2 gap-3 text-sm font-semibold">
+        <Link
+          href="/review"
+          data-testid="review-link"
+          className="rounded-2xl bg-card p-3 text-center text-forest ring-1 ring-gold/40 hover:ring-gold"
+        >
+          ★ Favourites &amp; revision
+        </Link>
+        <Link
+          href="/faq"
+          data-testid="faq-link"
+          className="rounded-2xl bg-card p-3 text-center text-forest ring-1 ring-gold/40 hover:ring-gold"
+        >
+          ? Questions &amp; answers
+        </Link>
+      </div>
       <PackPicker />
     </div>
   );

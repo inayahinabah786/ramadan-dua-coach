@@ -33,3 +33,7 @@ export function splitArabicWords(arabic: string): string[] {
     .split(/\s+/)
     .filter(Boolean);
 }
+
+export function getPackForPhrase(id: string): Pack | undefined {
+  return packs.find((p) => p.phrases.some((ph) => ph.id === id));
+}
