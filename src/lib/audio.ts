@@ -1,14 +1,17 @@
 "use client";
 
 export type Speed = 0.75 | 1;
-export type VoiceChoice = "muslim" | "muslimah";
+/** "qari" = real Qur'an recitation (only offered on phrases that have a `recitation` ref). */
+export type VoiceChoice = "muslim" | "muslimah" | "qari";
 
 const VOICE_STORAGE_KEY = "rdc_voice_choice";
 const audioFileCache = new Map<string, boolean>();
 
-export function getSavedVoice(): VoiceChoice {
-  if (typeof window === "undefined") return "muslim";
-  return window.localStorage.getItem(VOICE_STORAGE_KEY) === "muslimah" ? "muslimah" : "muslim";
+/** The saved choice, or null if the learner has never picked one. */
+export function getSavedVoice(): VoiceChoice | null {
+  if (typeof window === "undefined") return null;
+  const saved = window.localStorage.getItem(VOICE_STORAGE_KEY);
+  return saved === "muslim" || saved === "muslimah" || saved === "qari" ? saved : null;
 }
 
 export function saveVoice(voice: VoiceChoice) {
@@ -51,8 +54,11 @@ async function exists(src: string): Promise<boolean> {
 }
 
 let currentAudio: HTMLAudioElement | null = null;
+/** Bumped on every stop so an ayah-by-ayah sequence knows to quit. */
+let playToken = 0;
 
 export function stopAllAudio() {
+  playToken++;
   if (currentAudio) {
     currentAudio.pause();
     currentAudio = null;
@@ -102,6 +108,31 @@ export async function speakArabic(text: string, rate: Speed = 1): Promise<"spoke
   });
 }
 
+/** Plays one URL to the end. Resolves false if it could not start (offline, CDN error). */
+function playUrl(src: string, rate: Speed): Promise<boolean> {
+  const audio = new Audio(src);
+  audio.playbackRate = rate;
+  currentAudio = audio;
+  return new Promise((resolve) => {
+    let started = false;
+    audio.onplaying = () => (started = true);
+    audio.onended = () => resolve(true);
+    audio.onerror = () => resolve(started);
+    audio.play().catch(() => resolve(false));
+  });
+}
+
+/** Plays a qārī's ayahs back to back. Returns false if the first ayah could not load. */
+async function playRecitation(urls: string[], rate: Speed): Promise<boolean> {
+  const token = playToken;
+  for (let i = 0; i < urls.length; i++) {
+    if (token !== playToken) return true; // stopped by the learner
+    const ok = await playUrl(urls[i], rate);
+    if (!ok && i === 0) return false;
+  }
+  return true;
+}
+
 /** Plays a preloaded file if present, otherwise falls back to SpeechSynthesis. */
 export async function playPhrase(opts: {
   phraseId: string;
@@ -109,9 +140,15 @@ export async function playPhrase(opts: {
   arabic: string;
   rate: Speed;
   voice?: VoiceChoice;
-}): Promise<"file" | "spoken" | "no-voice" | "unsupported"> {
+  /** Qur'an recitation URLs, used when voice is "qari". */
+  recitationUrls?: string[];
+}): Promise<"recitation" | "file" | "spoken" | "no-voice" | "unsupported"> {
   stopAllAudio();
-  for (const src of audioPathsFor(opts.phraseId, opts.variantKey, opts.voice, opts.rate)) {
+  if (opts.voice === "qari" && opts.recitationUrls?.length) {
+    if (await playRecitation(opts.recitationUrls, opts.rate)) return "recitation";
+  }
+  const fileVoice = opts.voice === "muslimah" ? "muslimah" : "muslim";
+  for (const src of audioPathsFor(opts.phraseId, opts.variantKey, fileVoice, opts.rate)) {
     if (await exists(src)) {
       const audio = new Audio(src);
       audio.playbackRate = src.endsWith("-slow.mp3") ? 1 : opts.rate;
