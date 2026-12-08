@@ -11,8 +11,8 @@ export default function Home() {
         </p>
         <h1 className="mt-1 text-2xl font-bold">Say it out loud, with confidence.</h1>
         <p className="mt-2 text-sm text-emerald-100">
-          Listen, repeat, and get one gentle tip at a time. Built for new Muslims or anyone wanting to engage with the
-          Ummah with confidence this Ramadan.
+          Listen, repeat, and get one gentle tip at a time. Built for new Muslims who want to engage with the Ummah with
+          confidence this Ramadan.
         </p>
       </section>
       <PackPicker />
