@@ -26,6 +26,8 @@ export const START_STAGES: StartStage[] = [
     intro: "Phrases you will hear and say from your very first day with other Muslims.",
     steps: [
       { id: "rs_salam_reply", note: "You will hear “as-salāmu ʿalaykum” everywhere. The Qur'an asks us to return a greeting with a better one or the same (4:86)." },
+      { id: "ee_alhamdulillah", note: "You will say this many times a day: when things go well, and when someone asks how you are." },
+      { id: "ee_in_sha_allah", note: "Said whenever you speak about something you plan to do." },
       { id: "hq_basmalah", note: "Said before eating, before reading Qur'an, and before beginning good things." },
       { id: "hq_salla_allahu_alayhi_wa_sallam", note: "Said whenever the Prophet ﷺ is mentioned. You will hear it often." },
       { id: "dp_after_wudu", note: "Said after wuḍūʾ, the washing before prayer." },

@@ -417,6 +417,119 @@
       ]
     },
     {
+      "id": "everyday_expressions",
+      "title": "Everyday Expressions",
+      "subtitle": "Words you'll hear and say every day, with real-life examples",
+      "emoji": "🌿",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "ee_in_sha_allah",
+          "title": "Speaking about the future",
+          "arabic": "إِنْ شَاءَ اللَّهُ",
+          "transliteration": "In shāʾ Allāh",
+          "meaning": "If Allah wills.",
+          "source": "Qur'an 18:23–24 (see Tafsīr al-Saʿdī)",
+          "key_letters": [
+            { "letter": "ش", "name": "shīn", "hint": "Like English 'sh'." },
+            { "letter": "ء", "name": "hamza", "hint": "A tiny catch in the throat before the a in shāʾa." },
+            { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "After a or u, the l in Allāh is full and deep." }
+          ],
+          "pronunciation_tip": "Hold the long ā in shāʾa for two counts, then a tiny catch before the a.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Whenever you talk about something you plan to do: 'See you at the masjid tomorrow, in shāʾ Allāh.' 'I'll call you after work, in shāʾ Allāh.'",
+            "how": "Say it and mean it: you intend to do it, and you know it happens only if Allah wills. It isn't a polite way to say no."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ee_alhamdulillah",
+          "title": "Thanking Allah",
+          "arabic": "الْحَمْدُ لِلَّهِ",
+          "transliteration": "Alḥamdulillāh",
+          "meaning": "All praise is for Allah.",
+          "source": "Qur'an 1:2; saying it after sneezing: al-Bukhārī 6224",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "A clean, breathy h made by gently squeezing the middle of the throat." },
+            { "letter": "ل", "name": "lām (light in lillāh / billāh)", "hint": "After i, the l in Allāh stays light, like the l in 'leaf'." }
+          ],
+          "pronunciation_tip": "Keep the ḥ breathy, not a k or a plain h, and keep the l in lillāh light.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "When something good happens, when someone asks 'How are you?' ('Good, alḥamdulillāh'), after a meal, and after you sneeze.",
+            "how": "If someone sneezes and says alḥamdulillāh, you reply 'Yarḥamuk Allāh' (may Allah have mercy on you), and they answer 'Yahdīkumu-llāh wa yuṣliḥ bālakum' (al-Bukhārī 6224)."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ee_astaghfirullah",
+          "title": "After a mistake",
+          "arabic": "أَسْتَغْفِرُ اللَّهَ",
+          "transliteration": "Astaghfirullāh",
+          "meaning": "I seek Allah's forgiveness.",
+          "source": "Al-Bukhārī 6307: the Prophet ﷺ asked Allah's forgiveness more than seventy times a day",
+          "key_letters": [
+            { "letter": "غ", "name": "ghayn", "hint": "A soft gargle at the top of the throat, like a French r." },
+            { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "After a or u, the l in Allāh is full and deep." }
+          ],
+          "pronunciation_tip": "Make the gh a soft gargle, and let the u in -firu flow into a full, deep Allāh.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "When you slip up: you lose your temper, say something unkind, or miss a prayer. Many people also say it often through the day, even without a particular mistake.",
+            "how": "Say it quietly and sincerely, with the intention not to repeat the mistake. It is between you and Allah."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ee_masha_allah",
+          "title": "When something of yours pleases you",
+          "arabic": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+          "transliteration": "Mā shāʾ Allāhu lā quwwata illā billāh",
+          "meaning": "What Allah has willed. There is no power except with Allah.",
+          "source": "Qur'an 18:39; Ibn ʿUthaymīn: say it when your own blessings please you",
+          "key_letters": [
+            { "letter": "ء", "name": "hamza", "hint": "A tiny catch in the throat before the a in shāʾa." },
+            { "letter": "ق", "name": "qāf", "hint": "A deep q from the very back of the tongue, pressed against the soft palate, deeper than k." },
+            { "letter": "و", "name": "wāw with shaddah", "hint": "Double the w in quwwata: round the lips and hold it a beat." },
+            { "letter": "ل", "name": "lām (light in lillāh / billāh)", "hint": "After i, the l in Allāh stays light, like the l in 'leaf'." }
+          ],
+          "pronunciation_tip": "Keep the q deep, double the ww in quwwata, and keep the l in billāh light.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "When something of your own impresses you: your new home, your child's first steps, a task that went well.",
+            "how": "It reminds you that the good came from Allah, not from your own power. For someone else's blessing, see 'Allāhumma bārik fīh' in this pack."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ee_allahumma_barik",
+          "title": "When you admire someone else's blessing",
+          "arabic": "اللَّهُمَّ بَارِكْ فِيهِ",
+          "transliteration": "Allāhumma bārik fīh",
+          "meaning": "O Allah, bless it (or him).",
+          "source": "Based on the Prophet ﷺ's words 'Why didn't you pray for blessing?' (Aḥmad, al-Nasāʾī; Ibn Ḥibbān graded it ṣaḥīḥ). This wording is a common way of doing so, not a fixed narration.",
+          "key_letters": [
+            { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "After a or u, the l in Allāh is full and deep." },
+            { "letter": "م", "name": "mīm with shaddah", "hint": "Hold the m in Allāhumma a beat longer, lips closed." },
+            { "letter": "ر", "name": "rāʾ", "hint": "A single light tap of the tongue, not rolled long." }
+          ],
+          "pronunciation_tip": "Make Allāhumma full and deep, hold the mm, and give the r in bārik a single light tap.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "When you admire something that belongs to someone else: a friend's new baby, their home, their beautiful recitation.",
+            "how": "Say it so they can hear, as a du'a for them. Ibn ʿUthaymīn advised asking for blessing for others ('bārak Allāhu ʿalayh') and keeping 'Mā shāʾ Allāh' for your own blessings."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
+    },
+    {
       "id": "honorifics_quran",
       "title": "Honorifics & Qur'an Etiquette",
       "subtitle": "Honoring Allah, the Prophet ﷺ, the Companions, and reciting Qur'an",

@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <h2>What stays on your device</h2>
       <p>
         Your progress is saved in your browser&apos;s local storage, not on our servers. That includes your practice
-        streak, the phrases you&apos;ve mastered, your chosen voice, whether you&apos;ve hidden the giving card, and a
+        streak, the phrases you&apos;ve mastered, your favourites and revision dates, your chosen voice, whether you&apos;ve hidden the giving card, and a
         backup made when you turn on Judge Demo mode. Clearing your browser&apos;s site data removes all of it.
       </p>
 
