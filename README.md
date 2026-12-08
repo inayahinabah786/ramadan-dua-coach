@@ -41,7 +41,9 @@ Every phrase lists its hadith or usage source. **Please have a qualified teacher
 
 ### Optional recorded audio
 
-Drop MP3s into `public/audio/` named `<phraseId>.mp3` or `<phraseId>-<variantKey>.mp3` (e.g. `rs_ramadan_mubarak-f.mp3`). They are used instead of the browser's text-to-speech when present, at 0.75x and 1.0x.
+Drop MP3s into `public/audio/` named `<phraseId>.mp3` or `<phraseId>-<variantKey>.mp3` (e.g. `rs_ramadan_mubarak-f.mp3`). They are used instead of the browser's text-to-speech when present, at 1.0x and at 0.6x for slow practice (the browser keeps the pitch natural).
+
+Recordings stop the way a reciter does (waqf): at the end and at each pause, the last letter takes a sukūn, so it's "Allāhu akbar", not "akbaru". Tāʾ marbūṭah is read as a soft h, and tanwīn fatḥah as a long ā ("khayrā"). `scripts/generate-audio.mjs` and the text-to-speech fallback apply this through `src/lib/waqf.js`. The Arabic shown on screen keeps its full vowels. Source: YOQ Tajweed Study Guide 06 (stopping mechanics).
 
 ### Qur'an recitation (Quran Foundation API)
 

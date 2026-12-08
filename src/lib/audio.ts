@@ -1,6 +1,10 @@
 "use client";
 
-export type Speed = 0.75 | 1;
+import { toWaqf } from "./waqf";
+
+/** 0.6 = slow practice speed (the browser keeps the pitch natural), 1 = normal. */
+export type Speed = 0.6 | 1;
+export const SLOW: Speed = 0.6;
 /** "qari" = real Qur'an recitation (only offered on phrases that have a `recitation` ref). */
 export type VoiceChoice = "muslim" | "muslimah" | "qari";
 
@@ -18,23 +22,17 @@ export function saveVoice(voice: VoiceChoice) {
   if (typeof window !== "undefined") window.localStorage.setItem(VOICE_STORAGE_KEY, voice);
 }
 
-/** Preloaded recordings live in public/audio/[voice/]<phraseId>[-variant][-slow].mp3 */
-export function audioPathsFor(
-  phraseId: string,
-  variantKey?: string | null,
-  voice: VoiceChoice = "muslim",
-  rate: Speed = 1,
-): string[] {
+/**
+ * Preloaded recordings live in public/audio/[voice/]<phraseId>[-variant].mp3.
+ * Slow playback uses the same file at a lower playbackRate: the old -slow.mp3 clips were only
+ * 0.75–0.95x as slow (ElevenLabs can't go below 0.7), so short phrases barely changed.
+ */
+export function audioPathsFor(phraseId: string, variantKey?: string | null, voice: VoiceChoice = "muslim"): string[] {
   const paths: string[] = [];
-  const slow = rate === 0.75;
   if (voice === "muslimah") {
-    if (slow && variantKey) paths.push(`/audio/muslimah/${phraseId}-${variantKey}-slow.mp3`);
-    if (slow) paths.push(`/audio/muslimah/${phraseId}-slow.mp3`);
     if (variantKey) paths.push(`/audio/muslimah/${phraseId}-${variantKey}.mp3`);
     paths.push(`/audio/muslimah/${phraseId}.mp3`);
   }
-  if (slow && variantKey) paths.push(`/audio/${phraseId}-${variantKey}-slow.mp3`);
-  if (slow) paths.push(`/audio/${phraseId}-slow.mp3`);
   if (variantKey) paths.push(`/audio/${phraseId}-${variantKey}.mp3`);
   paths.push(`/audio/${phraseId}.mp3`);
   return paths;
@@ -96,7 +94,8 @@ export async function speakArabic(text: string, rate: Speed = 1): Promise<"spoke
   synth.cancel();
   const voice = pickArabicVoice();
   return new Promise((resolve) => {
-    const u = new SpeechSynthesisUtterance(text);
+    // Stop on each pause with a sukūn (waqf), as a reciter would: "Allāhu akbar", not "akbaru".
+    const u = new SpeechSynthesisUtterance(toWaqf(text));
     u.lang = "ar-SA";
     if (voice) u.voice = voice;
     u.rate = rate;
@@ -112,6 +111,7 @@ export async function speakArabic(text: string, rate: Speed = 1): Promise<"spoke
 function playUrl(src: string, rate: Speed): Promise<boolean> {
   const audio = new Audio(src);
   audio.playbackRate = rate;
+  audio.preservesPitch = true;
   currentAudio = audio;
   return new Promise((resolve) => {
     let started = false;
@@ -126,18 +126,26 @@ function playUrl(src: string, rate: Speed): Promise<boolean> {
   });
 }
 
-/** Plays a qārī's ayahs back to back. Returns false if the first ayah could not load. */
-async function playRecitation(urls: string[], rate: Speed): Promise<boolean> {
+/** Plays a qārī's ayahs back to back from `start`. Returns false if the first ayah could not load. */
+async function playRecitation(
+  urls: string[],
+  rate: Speed,
+  start = 0,
+  onAyah?: (index: number, total: number) => void,
+): Promise<boolean> {
   const token = playToken;
-  for (let i = 0; i < urls.length; i++) {
+  for (let i = Math.max(0, Math.min(start, urls.length - 1)); i < urls.length; i++) {
     if (token !== playToken) return true; // stopped by the learner
+    onAyah?.(i, urls.length);
     const ok = await playUrl(urls[i], rate);
-    if (!ok && i === 0) return false;
+    if (!ok && i === start) return false;
   }
   return true;
 }
 
-/** Plays a preloaded file if present, otherwise falls back to SpeechSynthesis. */
+export type PlayResult = "recitation" | "file" | "spoken" | "no-voice" | "unsupported" | "stopped";
+
+/** Plays a preloaded file if present, otherwise falls back to SpeechSynthesis. Any new play or stopAllAudio() ends it. */
 export async function playPhrase(opts: {
   phraseId: string;
   variantKey?: string | null;
@@ -146,27 +154,38 @@ export async function playPhrase(opts: {
   voice?: VoiceChoice;
   /** Qur'an recitation URLs, used when voice is "qari". */
   recitationUrls?: string[];
-}): Promise<"recitation" | "file" | "spoken" | "no-voice" | "unsupported"> {
+  /** Ayah to start from (0-based), for the qārī voice. */
+  startAyah?: number;
+  /** Called as each qārī ayah starts. */
+  onAyah?: (index: number, total: number) => void;
+}): Promise<PlayResult> {
   stopAllAudio();
+  const token = playToken;
   if (opts.voice === "qari" && opts.recitationUrls?.length) {
-    const token = playToken;
-    if (await playRecitation(opts.recitationUrls, opts.rate)) return "recitation";
+    if (await playRecitation(opts.recitationUrls, opts.rate, opts.startAyah, opts.onAyah)) {
+      return token === playToken ? "recitation" : "stopped";
+    }
     // Stopped while the first ayah was loading: don't fall back to the recording.
-    if (token !== playToken) return "recitation";
+    if (token !== playToken) return "stopped";
   }
   const fileVoice = opts.voice === "muslimah" ? "muslimah" : "muslim";
-  for (const src of audioPathsFor(opts.phraseId, opts.variantKey, fileVoice, opts.rate)) {
+  for (const src of audioPathsFor(opts.phraseId, opts.variantKey, fileVoice)) {
     if (await exists(src)) {
+      if (token !== playToken) return "stopped";
       const audio = new Audio(src);
-      audio.playbackRate = src.endsWith("-slow.mp3") ? 1 : opts.rate;
+      audio.playbackRate = opts.rate;
+      audio.preservesPitch = true;
       currentAudio = audio;
       await new Promise<void>((resolve) => {
         audio.onended = () => resolve();
+        audio.onpause = () => resolve(); // stopped by the learner
         audio.onerror = () => resolve();
         audio.play().catch(() => resolve());
       });
-      return "file";
+      return token === playToken ? "file" : "stopped";
     }
   }
-  return speakArabic(opts.arabic, opts.rate);
+  if (token !== playToken) return "stopped";
+  const spoken = await speakArabic(opts.arabic, opts.rate);
+  return token === playToken ? spoken : "stopped";
 }

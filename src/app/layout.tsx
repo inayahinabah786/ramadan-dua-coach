@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Amiri, Cinzel, Montserrat, Playfair_Display } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { SadaqahBanner } from "@/components/SadaqahBanner";
@@ -67,6 +68,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </a>
           </p>
           <p className="pt-1 font-brand text-[11px] tracking-wide text-espresso/80">Powered by Barakah Social Enterprise Inc.</p>
+          <p className="space-x-3 pt-1">
+            <Link href="/privacy" className="underline underline-offset-2 hover:text-forest">
+              Privacy
+            </Link>
+            <Link href="/terms" className="underline underline-offset-2 hover:text-forest">
+              Terms
+            </Link>
+          </p>
         </footer>
       </body>
     </html>

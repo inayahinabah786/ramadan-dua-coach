@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
+import { toWaqf } from "../src/lib/waqf.js";
 
 const VOICE_ID = process.env.ELEVENLABS_VOICE_ID || "FOyke8LaC5kHLkRFE8oG";
 const MODEL_ID = process.env.ELEVENLABS_MODEL_ID || "eleven_multilingual_v2";
@@ -86,7 +87,8 @@ async function main() {
   console.log(`Generating ${jobs.length} MP3 files with voice ${VOICE_ID}...`);
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
-    await synthesize(apiKey, job.text, job.file);
+    // Voice each stopping point with a sukūn (waqf); the app still displays the fully voweled text.
+    await synthesize(apiKey, toWaqf(job.text), job.file);
     console.log(`[${i + 1}/${jobs.length}] ${path.basename(job.file)}`);
   }
   console.log("Done!");

@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { Phrase } from "@/lib/types";
 import { DELIVERY_LABELS } from "@/lib/packs";
-import { getSavedVoice, playPhrase, saveVoice, type Speed, type VoiceChoice } from "@/lib/audio";
+import { SLOW, getSavedVoice, playPhrase, saveVoice, stopAllAudio, type Speed, type VoiceChoice } from "@/lib/audio";
 import { loadRecitation, type Recitation } from "@/lib/recitations";
 
 const subscribeNoop = () => () => {};
@@ -44,28 +44,65 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
   // "qari" only applies to Qur'an phrases; elsewhere it falls back to the Muslim voice.
   const activeVoice: VoiceChoice = voice === "qari" && !hasQari ? "muslim" : voice;
 
-  const selectVoice = (next: VoiceChoice) => {
-    setChosenVoice(next);
-    saveVoice(next);
-  };
+  // Which ayah the qārī is on (null when not reciting), and a counter so only the latest play updates the card.
+  const [ayah, setAyah] = useState<{ index: number; total: number } | null>(null);
+  const playId = useRef(0);
 
-  const play = async (rate: Speed) => {
+  const play = async (rate: Speed, opts: { voice?: VoiceChoice; startAyah?: number } = {}) => {
+    const id = ++playId.current;
+    const playVoice = opts.voice ?? activeVoice;
     setPlaying(rate);
+    setAyah(null);
     setVoiceNote(null);
     const result = await playPhrase({
       phraseId: phrase.id,
       variantKey,
       arabic,
       rate,
-      voice: activeVoice,
+      voice: playVoice,
       recitationUrls: qariUrls,
+      startAyah: opts.startAyah,
+      onAyah: (index, total) => {
+        if (id === playId.current) setAyah({ index, total });
+      },
     });
+    if (id !== playId.current) return; // a newer play or the Stop button took over
+    if (result === "stopped") {
+      // Stopped from elsewhere (moving to another phrase, starting a recording).
+      setPlaying(null);
+      setAyah(null);
+      return;
+    }
     if (result === "no-voice")
       setVoiceNote("Your device has no Arabic voice installed, so playback may sound off. Add an Arabic voice in your system settings.");
-    if (activeVoice === "qari" && result !== "recitation" && result !== "unsupported")
+    if (playVoice === "qari" && result !== "recitation" && result !== "unsupported")
       setVoiceNote("The Qārī recording couldn't load, so the regular recording played instead.");
     if (result === "unsupported") setVoiceNote("Audio playback isn't supported in this browser.");
     setPlaying(null);
+    setAyah(null);
+  };
+
+  const stop = () => {
+    playId.current++;
+    stopAllAudio();
+    setPlaying(null);
+    setAyah(null);
+  };
+
+  // Stop playback when the learner leaves this phrase.
+  useEffect(() => () => stopAllAudio(), [phrase.id]);
+
+  const selectVoice = (next: VoiceChoice) => {
+    setChosenVoice(next);
+    saveVoice(next);
+    // Switching voice mid-play restarts the phrase in the new voice.
+    if (playing !== null) play(playing, { voice: next });
+  };
+
+  const jumpAyah = (delta: number) => {
+    if (playing === null || !ayah) return;
+    const next = Math.max(0, Math.min(ayah.total - 1, ayah.index + delta));
+    play(playing, { startAyah: next });
   };
 
   return (
@@ -166,19 +203,67 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
       )}
 
       <div className="mt-3 grid grid-cols-2 gap-3">
-        {([0.75, 1] as Speed[]).map((rate) => (
+        {([SLOW, 1] as Speed[]).map((rate) => (
           <button
             key={rate}
             type="button"
             onClick={() => play(rate)}
-            disabled={playing !== null}
-            className="flex items-center justify-center gap-2 rounded-xl bg-sand py-3 text-sm font-semibold text-espresso ring-1 ring-gold transition hover:bg-sand-deep disabled:opacity-60"
+            aria-pressed={playing === rate}
+            aria-label={`${playing === rate ? "Restart" : "Play"} at ${rate === SLOW ? "slow 0.6x" : "normal 1.0x"} speed`}
+            className={`flex min-h-12 items-center justify-center gap-2 rounded-xl py-3 text-sm font-semibold ring-1 ring-gold transition ${
+              playing === rate ? "bg-forest text-bone" : "bg-sand text-espresso hover:bg-sand-deep"
+            }`}
           >
-            <span aria-hidden>{rate === 0.75 ? "🐢" : "▶️"}</span>
-            {playing === rate ? "Playing…" : rate === 0.75 ? "0.75x Slow" : "1.0x Normal"}
+            <span aria-hidden>{playing === rate ? "↺" : rate === SLOW ? "🐢" : "▶️"}</span>
+            {playing === rate ? "Playing… tap to restart" : rate === SLOW ? "0.6x Slow" : "1.0x Normal"}
           </button>
         ))}
       </div>
+
+      {playing !== null && (
+        <div
+          role="group"
+          aria-label="Playback controls"
+          className="mt-3 flex items-center justify-center gap-2"
+          data-testid="playback-controls"
+        >
+          {ayah && (
+            <button
+              type="button"
+              onClick={() => jumpAyah(-1)}
+              disabled={ayah.index === 0}
+              aria-label="Previous ayah"
+              className="min-h-12 min-w-12 rounded-xl bg-sand px-3 text-lg text-forest ring-1 ring-gold/60 disabled:opacity-40"
+            >
+              ⏮
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={stop}
+            aria-label="Stop"
+            className="flex min-h-12 items-center gap-2 rounded-xl bg-forest px-5 text-sm font-semibold text-bone"
+          >
+            <span aria-hidden>■</span> Stop
+          </button>
+          {ayah && (
+            <button
+              type="button"
+              onClick={() => jumpAyah(1)}
+              disabled={ayah.index >= ayah.total - 1}
+              aria-label="Next ayah"
+              className="min-h-12 min-w-12 rounded-xl bg-sand px-3 text-lg text-forest ring-1 ring-gold/60 disabled:opacity-40"
+            >
+              ⏭
+            </button>
+          )}
+          {ayah && ayah.total > 1 && (
+            <span className="ml-1 text-xs text-espresso/80" aria-live="polite">
+              Ayah {ayah.index + 1} of {ayah.total}
+            </span>
+          )}
+        </div>
+      )}
       {voiceNote && <p className="mt-2 text-xs text-gold-ink">{voiceNote}</p>}
 
       <details className="group mt-5 rounded-2xl bg-sand/60 p-4 ring-1 ring-gold/40">
