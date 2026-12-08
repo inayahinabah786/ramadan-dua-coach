@@ -268,6 +268,23 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
       )}
       {voiceNote && <p className="mt-2 text-xs text-gold-ink">{voiceNote}</p>}
 
+      {(phrase.why_it_matters || phrase.reflection) && (
+        <div className="mt-5 space-y-2 rounded-2xl bg-gold-pale/60 p-4 text-sm ring-1 ring-gold/40" data-testid="why-it-matters">
+          {phrase.why_it_matters && (
+            <p>
+              <span className="font-semibold text-forest">Why it matters: </span>
+              {phrase.why_it_matters}
+            </p>
+          )}
+          {phrase.reflection && (
+            <p className="italic text-espresso/90">
+              <span aria-hidden>🌱 </span>
+              {phrase.reflection}
+            </p>
+          )}
+        </div>
+      )}
+
       <details className="group mt-5 rounded-2xl bg-sand/60 p-4 ring-1 ring-gold/40">
         <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-semibold text-forest">
           When &amp; How to Say It

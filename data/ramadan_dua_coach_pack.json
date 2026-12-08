@@ -16,6 +16,8 @@
           "arabic": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
           "transliteration": "Allāhumma ahillahu ʿalaynā bil-yumni wal-īmān, was-salāmati wal-islām, rabbī wa rabbuka-llāh",
           "meaning": "O Allah, bring this moon upon us with blessing and faith, with safety and Islam. My Lord and your Lord is Allah.",
+          "why_it_matters": "Each new month starts with a du'a. You ask for blessing, faith, safety and Islam before anything else happens in it.",
+          "reflection": "As this month begins, what would you most like it to bring you closer to?",
           "source": "Jāmiʿ at-Tirmidhī 3451 (graded ḥasan gharīb by at-Tirmidhī; his wording is ahlilhu); this wording (ahillahu) is in Musnad Aḥmad 1397. Both forms are narrated.",
           "key_letters": [
             { "letter": "ه", "name": "hāʾ", "hint": "A soft breathy 'h' from deep in the throat, like fogging a mirror." },
@@ -37,6 +39,8 @@
           "arabic": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ",
           "transliteration": "Innī ṣāʾim, innī ṣāʾim",
           "meaning": "I am fasting, I am fasting.",
+          "why_it_matters": "The fast is more than food and drink. This phrase lets you step away from an argument with dignity, as the Prophet ﷺ taught.",
+          "reflection": "Next time someone pushes your buttons, picture saying these words calmly and walking away lighter.",
           "source": "Ṣaḥīḥ Muslim 1151",
           "key_letters": [
             { "letter": "ص", "name": "ṣād", "hint": "A heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed." },
@@ -64,6 +68,8 @@
           "arabic": "ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
           "transliteration": "Dhahaba-ẓ-ẓamaʾu, wabtallati-l-ʿurūqu, wa thabata-l-ajru in shāʾ Allāh",
           "meaning": "The thirst is gone, the veins are moistened, and the reward is certain, if Allah wills.",
+          "why_it_matters": "It marks the moment your fast is complete, and it turns your thirst into gratitude and hope.",
+          "reflection": "Notice the first sip of water tonight. The tiredness has passed, and what you hope for is the reward.",
           "source": "Sunan Abī Dāwūd 2357",
           "key_letters": [
             { "letter": "ذ", "name": "dhāl", "hint": "Tongue tip lightly between the teeth, like 'th' in 'this'." },
@@ -85,6 +91,8 @@
           "arabic": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
           "transliteration": "Afṭara ʿindakumu-ṣ-ṣāʾimūn, wa akala ṭaʿāmakumu-l-abrār, wa ṣallat ʿalaykumu-l-malāʾikah",
           "meaning": "May fasting people break their fast with you, may the righteous eat your food, and may the angels send blessings upon you.",
+          "why_it_matters": "Your host fed you. With this du'a you give them something lasting in return.",
+          "reflection": "Think of someone who has opened their home to you. This du'a is a way to thank them that goes beyond words.",
           "source": "Sunan Abī Dāwūd 3854",
           "key_letters": [
             { "letter": "ط", "name": "ṭāʾ", "hint": "A heavy t: press the tongue tip up and raise the back of the tongue." },
@@ -106,6 +114,8 @@
           "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
           "transliteration": "Allāhumma innaka ʿafuwwun tuḥibbu-l-ʿafwa faʿfu ʿannī",
           "meaning": "O Allah, You are Most Forgiving and You love to forgive, so forgive me.",
+          "why_it_matters": "The Prophet ﷺ taught this to ʿĀʾishah for the night that is better than a thousand months. It asks for the one thing we all need: forgiveness.",
+          "reflection": "Allah loves to forgive. What would you like to put down and leave behind on these nights?",
           "source": "Jāmiʿ at-Tirmidhī 3513, Sunan Ibn Mājah 3850 (taught by the Prophet ﷺ to ʿĀʾishah). This wording matches Ibn Mājah; some printed editions of at-Tirmidhī add karīm.",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Appears four times: a gentle squeeze in the middle of the throat each time." },
@@ -135,6 +145,8 @@
           "arabic": "بَارَكَ اللَّهُ فِيكَ",
           "transliteration": "Bārak Allāhu fīk",
           "meaning": "May Allah bless you.",
+          "why_it_matters": "A greeting becomes a du'a. Instead of just “you too”, you ask Allah to bless the person in front of you.",
+          "reflection": "Every greeting this month is a chance to pray for someone. Who will you greet first today?",
           "source": "Common greeting reply; a du'a of blessing used widely among Muslims",
           "key_letters": [
             { "letter": "ب", "name": "bāʾ", "hint": "Close the lips fully for a crisp b." },
@@ -167,6 +179,8 @@
           "arabic": "اللَّهُ أَكْرَمُ",
           "transliteration": "Allāhu akram",
           "meaning": "Allah is more generous.",
+          "why_it_matters": "It's a custom, not a narration. It gently turns the praise back to Allah, the One who is truly generous.",
+          "reflection": "Ramadan is generous because Allah is generous. Where have you seen His generosity this week?",
           "source": "A cultural custom in Arabic-speaking communities, not a narration from the Prophet ﷺ",
           "key_letters": [
             { "letter": "ك", "name": "kāf", "hint": "A light, crisp k from the back of the tongue, a little forward of qāf." },
@@ -191,6 +205,8 @@
           "arabic": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
           "transliteration": "Taqabbal Allāhu minnā wa minkum",
           "meaning": "May Allah accept (good deeds) from us and from you.",
+          "why_it_matters": "The Companions greeted each other this way at Eid. After a month of effort, the greatest hope is that Allah accepts it.",
+          "reflection": "What deed from this Ramadan do you most hope Allah accepts?",
           "source": "Reported of the Companions by Jubayr ibn Nufayr; graded ḥasan by Ibn Ḥajar (Fatḥ al-Bārī)",
           "key_letters": [
             { "letter": "ق", "name": "qāf", "hint": "A deep q from the very back of the tongue, pressed against the soft palate, deeper than k." },
@@ -223,6 +239,8 @@
           "arabic": "وَأَنْتَ بِخَيْرٍ",
           "transliteration": "Wa anta bi-khayr",
           "meaning": "And you too, in goodness.",
+          "why_it_matters": "It's a warm reply that returns the good wishes, so the kindness goes both ways.",
+          "reflection": "A short reply can still carry real warmth. Say it as if you mean every year of goodness for them.",
           "source": "Common Eid and Ramadan greeting in Arabic-speaking communities. Permitted as a custom, though some scholars prefer the Companions' greeting 'Taqabbal Allāhu minnā wa minkum'",
           "key_letters": [
             { "letter": "خ", "name": "khāʾ", "hint": "A raspy sound from the top of the throat, just behind the mouth, like clearing your throat softly or the 'ch' in Scottish 'loch'." }
@@ -254,6 +272,8 @@
           "arabic": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
           "transliteration": "Wa ʿalaykumu-s-salāmu wa raḥmatu-llāhi wa barakātuh",
           "meaning": "And upon you be peace, and the mercy of Allah and His blessings.",
+          "why_it_matters": "The Qur'an asks us to return a greeting with a better one or the same (4:86). This full reply is the better one.",
+          "reflection": "Each time you say it, you are wishing peace, mercy and blessings on another person. That's a lot to give in one sentence.",
           "source": "Qur'an 4:86 (return a greeting with better); Jāmiʿ at-Tirmidhī 2689",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿalaykum." },
@@ -279,6 +299,8 @@
           "arabic": "وَإِيَّاكَ",
           "transliteration": "Wa iyyāk",
           "meaning": "And you as well.",
+          "why_it_matters": "When someone prays for you, this reply prays the same for them, so the good goes back and forth.",
+          "reflection": "Who has said “Jazāk Allāhu khayran” to you lately? Return their du'a today.",
           "source": "Common reply to 'Jazāk Allāhu khayran' (Jāmiʿ at-Tirmidhī 2035 for the original thanks)",
           "key_letters": [
             { "letter": "ي", "name": "yāʾ with shaddah", "hint": "Double the y in iyyāk: lean into it for a beat." }
@@ -319,6 +341,8 @@
           "arabic": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
           "transliteration": "Bismillāh, Allāhumma innī aʿūdhu bika mina-l-khubuthi wal-khabāʾith",
           "meaning": "In the name of Allah. O Allah, I seek refuge in You from the male and female evil beings.",
+          "why_it_matters": "Even an ordinary moment becomes a time to remember Allah and ask for His protection.",
+          "reflection": "Islam reaches into every part of the day, even this one. Nothing is too small to bring to Allah.",
           "source": "Ṣaḥīḥ al-Bukhārī 142, Ṣaḥīḥ Muslim 375; 'Bismillāh' from Jāmiʿ at-Tirmidhī 606 (at-Tirmidhī says its chain is not strong, though many scholars still say it)",
           "key_letters": [
             { "letter": "خ", "name": "khāʾ", "hint": "A soft rasp at the top of the throat, like 'loch'." },
@@ -340,6 +364,8 @@
           "arabic": "غُفْرَانَكَ",
           "transliteration": "Ghufrānak",
           "meaning": "(I ask) Your forgiveness.",
+          "why_it_matters": "One short word, Ghufrānak, asks for forgiveness as you return to your day.",
+          "reflection": "A single word can keep you connected to Allah. Where else could a one-word remembrance fit into your day?",
           "source": "Sunan Abī Dāwūd 30, Jāmiʿ at-Tirmidhī 7",
           "key_letters": [
             { "letter": "غ", "name": "ghayn", "hint": "A soft gargle at the top of the throat, like a French r." }
@@ -359,6 +385,8 @@
           "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
           "transliteration": "Ashhadu an lā ilāha illa-llāhu waḥdahu lā sharīka lah, wa ashhadu anna Muḥammadan ʿabduhu wa rasūluh",
           "meaning": "I bear witness that there is no god but Allah alone, with no partner, and I bear witness that Muhammad is His servant and Messenger.",
+          "why_it_matters": "Wuḍūʾ cleans the outside. This testimony renews the faith inside, right before you stand to pray.",
+          "reflection": "Say it slowly after your next wuḍūʾ, and feel that you are starting fresh.",
           "source": "Ṣaḥīḥ Muslim 234",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in waḥdahu and Muḥammad." },
@@ -380,6 +408,8 @@
           "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
           "transliteration": "Bismika-llāhumma amūtu wa aḥyā",
           "meaning": "In Your name, O Allah, I die and I live.",
+          "why_it_matters": "Sleep is a small reminder of death. This du'a puts your night, and your life, in Allah's hands.",
+          "reflection": "Before you close your eyes, hand your worries for today to Allah.",
           "source": "Ṣaḥīḥ al-Bukhārī 6324",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Breathy ḥ in aḥyā, from the middle of the throat." }
@@ -399,6 +429,8 @@
           "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
           "transliteration": "Al-ḥamdu lillāhi-lladhī aḥyānā baʿda mā amātanā wa ilayhi-n-nushūr",
           "meaning": "All praise is for Allah, who gave us life after He caused us to die, and to Him is the return.",
+          "why_it_matters": "Your first words of the day are thanks for being given life again.",
+          "reflection": "Every morning is a second chance. What will you do with today's?",
           "source": "Ṣaḥīḥ al-Bukhārī 6324",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in al-ḥamdu and aḥyānā." },
@@ -429,6 +461,8 @@
           "arabic": "إِنْ شَاءَ اللَّهُ",
           "transliteration": "In shāʾ Allāh",
           "meaning": "If Allah wills.",
+          "why_it_matters": "The Qur'an teaches us to say it about the future (18:23–24). It keeps your plans humble and connected to Allah.",
+          "reflection": "Make your plans, and do your best. The outcome belongs to Allah.",
           "source": "Qur'an 18:23–24 (see Tafsīr al-Saʿdī)",
           "key_letters": [
             { "letter": "ش", "name": "shīn", "hint": "Like English 'sh'." },
@@ -450,6 +484,8 @@
           "arabic": "الْحَمْدُ لِلَّهِ",
           "transliteration": "Alḥamdulillāh",
           "meaning": "All praise is for Allah.",
+          "why_it_matters": "It's the opening line of al-Fātiḥah, and the Prophet ﷺ taught it for everyday moments like sneezing. It's gratitude you can say all day.",
+          "reflection": "Try to catch three small things today that deserve an alḥamdulillāh.",
           "source": "Qur'an 1:2; saying it after sneezing: al-Bukhārī 6224",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "A clean, breathy h made by gently squeezing the middle of the throat." },
@@ -470,6 +506,8 @@
           "arabic": "أَسْتَغْفِرُ اللَّهَ",
           "transliteration": "Astaghfirullāh",
           "meaning": "I seek Allah's forgiveness.",
+          "why_it_matters": "The Prophet ﷺ asked for forgiveness more than seventy times a day. Saying it is a habit of the best of people, not a sign of failure.",
+          "reflection": "Mistakes are part of learning. Turning back to Allah is what matters.",
           "source": "Al-Bukhārī 6307: the Prophet ﷺ asked Allah's forgiveness more than seventy times a day",
           "key_letters": [
             { "letter": "غ", "name": "ghayn", "hint": "A soft gargle at the top of the throat, like a French r." },
@@ -490,6 +528,8 @@
           "arabic": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
           "transliteration": "Mā shāʾ Allāhu lā quwwata illā billāh",
           "meaning": "What Allah has willed. There is no power except with Allah.",
+          "why_it_matters": "It reminds you that what you have came from Allah, not from your own power (18:39).",
+          "reflection": "Think of something you're proud of. Who gave you the ability to do it?",
           "source": "Qur'an 18:39; Ibn ʿUthaymīn: say it when your own blessings please you",
           "key_letters": [
             { "letter": "ء", "name": "hamza", "hint": "A tiny catch in the throat before the a in shāʾa." },
@@ -512,6 +552,8 @@
           "arabic": "اللَّهُمَّ بَارِكْ فِيهِ",
           "transliteration": "Allāhumma bārik fīh",
           "meaning": "O Allah, bless it (or him).",
+          "why_it_matters": "Instead of envy, admiration becomes a du'a for the other person, as the Prophet ﷺ encouraged.",
+          "reflection": "Next time you notice someone else's blessing, pray for it to grow.",
           "source": "Based on the Prophet ﷺ's words 'Why didn't you pray for blessing?' (Aḥmad, al-Nasāʾī; Ibn Ḥibbān graded it ṣaḥīḥ). This wording is a common way of doing so, not a fixed narration.",
           "key_letters": [
             { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "After a or u, the l in Allāh is full and deep." },
@@ -542,6 +584,8 @@
           "arabic": "سُبْحَانَهُ وَتَعَالَىٰ",
           "transliteration": "Subḥānahu wa taʿālā",
           "meaning": "Glory be to Him, the Most High.",
+          "why_it_matters": "It's a way of honouring Allah whenever His name comes up in conversation.",
+          "reflection": "Saying it slows you down for a moment to remember who you are speaking about.",
           "source": "Established Islamic honorific (taʿẓīm); Qur'an 17:43 & 10:18",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "A clean, breathy h made by gently squeezing the middle of the throat." },
@@ -562,6 +606,8 @@
           "arabic": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
           "transliteration": "Ṣallā-llāhu ʿalayhi wa sallam",
           "meaning": "May Allah send peace and blessings upon him.",
+          "why_it_matters": "Allah and His angels send blessings on the Prophet ﷺ, and the Qur'an asks believers to do the same (33:56).",
+          "reflection": "Each time you hear his name, you have a chance to send peace on the one who brought you this message.",
           "source": "Qur'an 33:56; Jāmiʿ at-Tirmidhī 3546 (encouraged whenever his name is mentioned)",
           "key_letters": [
             { "letter": "ص", "name": "ṣād", "hint": "Heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed." },
@@ -582,6 +628,8 @@
           "arabic": "رَضِيَ اللَّهُ عَنْهُ",
           "transliteration": "Raḍiya-llāhu ʿanh",
           "meaning": "May Allah be pleased with him.",
+          "why_it_matters": "The Qur'an itself says Allah is pleased with the Companions (9:100). Saying it shows respect for those who carried Islam to us.",
+          "reflection": "Pick one Companion's story to learn this week, and say this each time you mention them.",
           "source": "Qur'an 9:100 & 98:8; established Islamic honorific for the Companions",
           "key_letters": [
             { "letter": "ض", "name": "ḍād", "hint": "A heavy d produced against the side of the upper molars." },
@@ -610,6 +658,8 @@
           "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
           "transliteration": "Aʿūdhu billāhi mina-sh-shayṭāni-r-rajīm",
           "meaning": "I seek refuge in Allah from the accursed Shayṭān.",
+          "why_it_matters": "The Qur'an tells us to seek refuge before reciting (16:98), so we approach Allah's words with a clear heart.",
+          "reflection": "Before you open the Qur'an, take a breath and set aside distractions.",
           "source": "Qur'an 16:98",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in aʿūdhu." },
@@ -631,6 +681,8 @@
           "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
           "transliteration": "Bismillāhi-r-Raḥmāni-r-Raḥīm",
           "meaning": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+          "why_it_matters": "Every sūrah but one begins with it. Beginning in Allah's name puts His mercy at the start of what you read.",
+          "reflection": "What else in your day could you begin with Bismillāh?",
           "source": "Opening of every sūrah except Sūrat at-Tawbah (9); Ṣaḥīḥ Muslim 400",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in ar-Raḥmān and ar-Raḥīm." },
@@ -652,6 +704,8 @@
           "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
           "transliteration": "Subḥānaka-llāhumma wa bi-ḥamdika, ashhadu an lā ilāha illā anta, astaghfiruka wa atūbu ilayk",
           "meaning": "Glory be to You, O Allah, and praise be to You. I bear witness that there is none worthy of worship except You; I seek Your forgiveness and turn to You in repentance.",
+          "why_it_matters": "The Prophet ﷺ closed gatherings, recitation and prayer with these words. It seals what you've done with praise and forgiveness.",
+          "reflection": "Before you close the muṣḥaf, ask: what one line will I carry with me today?",
           "source": "Sunan Abī Dāwūd 4859, Jāmiʿ at-Tirmidhī 3433; an-Nasāʾī, ʿAmal al-Yawm wal-Laylah (ʿĀʾishah: the Prophet ﷺ closed gatherings, Qur'an recitation and prayer with these words)",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
@@ -681,6 +735,8 @@
           "arabic": "اللَّهُ أَكْبَرُ",
           "transliteration": "Allāhu akbar",
           "meaning": "Allah is the Greatest.",
+          "why_it_matters": "These two words open every prayer. They remind you that Allah is greater than anything you leave behind to pray.",
+          "reflection": "As you raise your hands, picture putting the world behind you for a few minutes.",
           "source": "Ṣaḥīḥ al-Bukhārī 735, Ṣaḥīḥ Muslim 397; Sunan Abī Dāwūd 618",
           "key_letters": [
             { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "Full, deep l after the 'a' sound." },
@@ -701,6 +757,8 @@
           "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ",
           "transliteration": "Subḥānaka-llāhumma wa bi-ḥamdika, wa tabāraka-smuka, wa taʿālā jadduka, wa lā ilāha ghayruk",
           "meaning": "Glory be to You, O Allah, and praise be to You. Blessed is Your name, exalted is Your majesty, and there is no god besides You.",
+          "why_it_matters": "It opens the prayer with praise before you ask for anything. Most scholars act on it, as at-Tirmidhī reports.",
+          "reflection": "Before asking, praise. How might that change the way you make du'a?",
           "source": "Sunan Abī Dāwūd 775, Jāmiʿ at-Tirmidhī 243, Sunan an-Nasāʾī 899. Abū Dāwūd notes a weakness in its chain, but at-Tirmidhī reports that most scholars act on it",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
@@ -722,6 +780,8 @@
           "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، الرَّحْمَٰنِ الرَّحِيمِ، مَالِكِ يَوْمِ الدِّينِ، إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ، اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ، صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّآلِّينَ",
           "transliteration": "Bismillāhi-r-Raḥmāni-r-Raḥīm, al-ḥamdu lillāhi rabbi-l-ʿālamīn, ar-Raḥmāni-r-Raḥīm, māliki yawmi-d-dīn, iyyāka naʿbudu wa iyyāka nastaʿīn, ihdina-ṣ-ṣirāṭa-l-mustaqīm, ṣirāṭa-lladhīna anʿamta ʿalayhim ghayri-l-maghḍūbi ʿalayhim wa la-ḍ-ḍāllīn",
           "meaning": "In the name of Allah, the Most Compassionate, the Most Merciful. All praise is for Allah, Lord of all worlds—the Most Compassionate, the Most Merciful, Master of the Day of Judgment. You alone we worship and You alone we ask for help. Guide us along the Straight Path—the path of those You have blessed, not those who earned anger nor those who went astray.",
+          "why_it_matters": "It's recited in every rakʿah, and it holds praise, worship and the request for guidance all in seven verses.",
+          "reflection": "You ask for guidance at least seventeen times a day. Which step on the straight path are you asking for today?",
           "source": "Qur'an 1:1–7; Ṣaḥīḥ al-Bukhārī 756, Ṣaḥīḥ Muslim 394",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in al-ʿālamīn, naʿbudu, nastaʿīn, and anʿamta." },
@@ -744,6 +804,8 @@
           "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
           "transliteration": "Subḥāna rabbiya-l-ʿaẓīm",
           "meaning": "Glory be to my Lord, the Almighty.",
+          "why_it_matters": "In bowing, you glorify the Almighty with your body and your words together.",
+          "reflection": "Let your back be level and your mind be still, even for just three repetitions.",
           "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 871",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥāna." },
@@ -765,6 +827,8 @@
           "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الْحَمْدُ",
           "transliteration": "Samiʿa-llāhu liman ḥamidah, rabbanā wa laka-l-ḥamd",
           "meaning": "Allah hears whoever praises Him. Our Lord, to You belongs all praise.",
+          "why_it_matters": "You affirm that Allah hears whoever praises Him, then you praise Him.",
+          "reflection": "Allah is listening. What praise do you want Him to hear from you today?",
           "source": "Ṣaḥīḥ al-Bukhārī 789, Ṣaḥīḥ Muslim 392",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the end of Samiʿa." },
@@ -785,6 +849,8 @@
           "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَىٰ",
           "transliteration": "Subḥāna rabbiya-l-aʿlā",
           "meaning": "Glory be to my Lord, the Most High.",
+          "why_it_matters": "In sujūd you are at your lowest physically and closest to your Lord. These words glorify the Most High.",
+          "reflection": "In your next sujūd, slow down and remember how close you are to Allah.",
           "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 871",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥāna." },
@@ -805,6 +871,8 @@
           "arabic": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
           "transliteration": "Rabbi-ghfir lī, rabbi-ghfir lī",
           "meaning": "My Lord, forgive me; my Lord, forgive me.",
+          "why_it_matters": "A short pause between prostrations becomes a request for forgiveness.",
+          "reflection": "Even in a moment that lasts a few seconds, there's room to ask Allah to forgive you.",
           "source": "Sunan Abī Dāwūd 874, Sunan Ibn Mājah 897",
           "key_letters": [
             { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the top of the throat in ghfir." },
@@ -825,6 +893,8 @@
           "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
           "transliteration": "At-taḥiyyātu lillāhi wa-ṣ-ṣalawātu wa-ṭ-ṭayyibāt, as-salāmu ʿalayka ayyuha-n-nabiyyu wa raḥmatu-llāhi wa barakātuh, as-salāmu ʿalaynā wa ʿalā ʿibādi-llāhi-ṣ-ṣāliḥīn, ashhadu an lā ilāha illa-llāhu wa ashhadu anna Muḥammadan ʿabduhu wa rasūluh",
           "meaning": "All greetings, prayers, and pure words belong to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god except Allah, and I bear witness that Muhammad is His servant and Messenger.",
+          "why_it_matters": "You send peace on the Prophet ﷺ, on yourself and on all the righteous, then renew your testimony of faith.",
+          "reflection": "In one sitting you greet the Prophet ﷺ and every righteous servant. You are part of something very large.",
           "source": "Ṣaḥīḥ al-Bukhārī 831, Ṣaḥīḥ Muslim 402",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in at-taḥiyyāt, raḥmatu, and Muḥammad." },
@@ -846,6 +916,8 @@
           "arabic": "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
           "transliteration": "Allāhumma ṣalli ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā ṣallayta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka Ḥamīdun Majīd. Allāhumma bārik ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka Ḥamīdun Majīd",
           "meaning": "O Allah, send prayers upon Muhammad and the family of Muhammad, as You sent prayers upon Ibrahim and the family of Ibrahim; indeed, You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim; indeed, You are Praiseworthy, Glorious.",
+          "why_it_matters": "The Companions asked how to send blessings on the Prophet ﷺ, and he taught them these words.",
+          "reflection": "You join a chain of prayer for the Prophet ﷺ and Ibrāhīm that goes back centuries.",
           "source": "Ṣaḥīḥ al-Bukhārī 3370, Ṣaḥīḥ Muslim 406",
           "key_letters": [
             { "letter": "ص", "name": "ṣād", "hint": "Heavy s in ṣalli and ṣallayta." },
@@ -866,6 +938,8 @@
           "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
           "transliteration": "Allāhumma innī aʿūdhu bika min ʿadhābi jahannam, wa min ʿadhābi-l-qabr, wa min fitnati-l-maḥyā wal-mamāt, wa min sharri fitnati-l-masīḥi-d-dajjāl",
           "meaning": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil trial of the False Messiah.",
+          "why_it_matters": "The Prophet ﷺ taught asking for protection from these four trials before ending the prayer.",
+          "reflection": "Your prayer is nearly done. Ask for protection for what lies ahead.",
           "source": "Ṣaḥīḥ al-Bukhārī 1377, Ṣaḥīḥ Muslim 588",
           "key_letters": [
             { "letter": "ذ", "name": "dhāl", "hint": "Tongue tip lightly between the teeth in aʿūdhu and ʿadhāb." },
@@ -886,6 +960,8 @@
           "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
           "transliteration": "As-salāmu ʿalaykum wa raḥmatu-llāh",
           "meaning": "Peace and the mercy of Allah be upon you.",
+          "why_it_matters": "The prayer ends with peace, to the right and to the left.",
+          "reflection": "You finish your prayer by wishing peace. Carry it with you into your next conversation.",
           "source": "Ṣaḥīḥ Muslim 582, Sunan Abī Dāwūd 996",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿalaykum." },
@@ -906,6 +982,8 @@
           "arabic": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ، وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ، وَنُثْنِي عَلَيْكَ الْخَيْرَ، نَشْكُرُكَ وَلَا نَكْفُرُكَ، وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ، اللَّهُمَّ إِيَّاكَ نَعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَىٰ وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ وَنَخْشَىٰ عَذَابَكَ، إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
           "transliteration": "Allāhumma innā nastaʿīnuka wa nastaghfiruk, wa nuʾminu bika wa natawakkalu ʿalayk, wa nuthnī ʿalayka-l-khayr, nashkuruka wa lā nakfuruk, wa nakhlaʿu wa natruku man yafjuruk. Allāhumma iyyāka naʿbudu, wa laka nuṣallī wa nasjud, wa ilayka nasʿā wa naḥfid, narjū raḥmataka wa nakhshā ʿadhābak, inna ʿadhābaka bil-kuffāri mulḥiq",
           "meaning": "O Allah, we seek Your help and Your forgiveness, we believe in You and rely upon You, and we praise You with all good. We thank You and are not ungrateful to You, and we forsake and leave whoever disobeys You. O Allah, You alone we worship, to You we pray and prostrate, and toward You we strive and hasten. We hope for Your mercy and fear Your punishment; truly Your punishment will overtake the disbelievers.",
+          "why_it_matters": "Reported from ʿUmar ibn al-Khaṭṭāb, it gathers asking for help, belief, thanks, hope and fear into one du'a.",
+          "reflection": "Which line of this du'a speaks most to where you are right now?",
           "source": "Muṣannaf Ibn Abī Shaybah, chapter on the qunūt of Fajr (no. 7027 in the al-Rushd edition; numbering differs by edition), Sunan al-Bayhaqī al-Kubrā 2/210–211. Reported of ʿUmar ibn al-Khaṭṭāb in his Fajr qunūt; the Ḥanafī school recites it as the Witr Qunūt",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in nastaʿīnuka, ʿalayk, naʿbudu, and nasʿā." },
@@ -927,6 +1005,8 @@
           "arabic": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَىٰ عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
           "transliteration": "Allāhumma-hdinī fīman hadayt, wa ʿāfinī fīman ʿāfayt, wa tawallanī fīman tawallayt, wa bārik lī fīmā aʿṭayt, wa qinī sharra mā qaḍayt, fa-innaka taqḍī wa lā yuqḍā ʿalayk, wa innahu lā yadhillu man wālayt, wa lā yaʿizzu man ʿādayt, tabārakta rabbanā wa taʿālayt",
           "meaning": "O Allah, guide me among those You have guided, pardon me among those You have pardoned, take care of me among those You have taken care of, bless me in what You have given, and protect me from the evil of what You have decreed. Surely You decree and none can decree over You; he whom You befriend is never humiliated, and he whom You oppose is never honored. Blessed are You, our Lord, and Exalted.",
+          "why_it_matters": "The Prophet ﷺ taught it to his grandson al-Ḥasan. It asks for guidance, well-being and protection in what Allah decrees.",
+          "reflection": "Whatever happens, you ask to be among those Allah guides and cares for. That's a request worth making every night.",
           "source": "Sunan Abī Dāwūd 1425, Jāmiʿ at-Tirmidhī 464 (ḥasan), Sunan an-Nasāʾī 1745 (taught by the Prophet ﷺ to al-Ḥasan ibn ʿAlī). The line 'wa lā yaʿizzu man ʿādayt' is in Abū Dāwūd and al-Bayhaqī but not at-Tirmidhī",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in ʿāfinī, aʿṭayt, ʿalayk, yaʿizzu, and taʿālayt." },

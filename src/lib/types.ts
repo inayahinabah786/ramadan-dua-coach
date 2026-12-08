@@ -46,6 +46,10 @@ export interface Phrase {
   arabic: string;
   transliteration: string;
   meaning: string;
+  /** One line on why this phrase matters (English, for teacher review). */
+  why_it_matters?: string;
+  /** A short reflection prompt for the learner. */
+  reflection?: string;
   source: string;
   key_letters: KeyLetter[];
   pronunciation_tip: string;
