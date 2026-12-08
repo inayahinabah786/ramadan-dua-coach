@@ -659,7 +659,7 @@
           "delivery": "say_quietly",
           "etiquette": {
             "when": "As you rise from bowing until you stand completely upright.",
-            "how": "The imam or a person praying alone says both lines. Behind an imam, the Ḥanafī, Mālikī and Ḥanbalī schools say only 'Rabbanā wa laka-l-ḥamd', while the Shāfiʿī school says both. Follow the school you learned from."
+            "how": "The imam or a person praying alone says both lines. Behind an imam, the Ḥanafī, Mālikī and Ḥanbalī schools say only 'Rabbanā wa laka-l-ḥamd', while the Shāfiʿī school says both. Fiqh us-Sunnah (1/161–162) prefers saying both, even behind an imam. Follow the school you learned from."
           },
           "gender_variants": null,
           "call_prompt": null
@@ -720,7 +720,7 @@
           "delivery": "say_quietly",
           "etiquette": {
             "when": "While sitting after every two rakʿāt and in the final sitting.",
-            "how": "Sit calmly and recite it quietly; raise your index finger during the testimony of faith as taught in your school."
+            "how": "Sit calmly and recite it quietly; point your right index finger, slightly bent, until the salām, with your eyes on it (Fiqh us-Sunnah 1/169–170). Shāfiʿī: point once at 'illa-llāh'. Ḥanafī: raise it at 'lā ilāha' and lower it at 'illa-llāh'. Mālikī: move it side to side until the end. Ḥanbalī: point at each mention of Allah, without moving it."
           },
           "gender_variants": null,
           "call_prompt": null
