@@ -35,8 +35,9 @@ export function GiveButtons({ compact = false }: { compact?: boolean }) {
 export function GivingNote() {
   return (
     <p className="text-xs text-espresso/90">
-      100% goes to Muslim Hands Canada&apos;s well project, after payment fees. We keep $0. The Giving Well is a social
-      enterprise, not a registered charity, so gifts don&apos;t get a tax receipt.{" "}
+      100% goes to The Giving Well&apos;s Community Deep Water Well, built through Muslim Hands Canada, a registered
+      charity, after payment fees. We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
+      so gifts don&apos;t get a tax receipt.{" "}
       <a
         href={LEDGER_URL}
         target="_blank"
@@ -64,20 +65,21 @@ export function SadaqahBanner() {
       <h2 id="sadaqah-heading" className="mt-1 text-base font-bold text-forest">
         {isPracticePage
           ? "“Which charity is best?” The Prophet ﷺ replied, “Water.”"
-          : "Help build our Collective Du'a Community Well"}
+          : "Help us dig a Community Deep Water Well"}
       </h2>
       <p className="mt-1 text-sm text-ink">
         {isPracticePage ? (
           <>
             When Sa&apos;d ibn &apos;Ubadah (may Allah be pleased with him) asked which charity is best, the Prophet ﷺ
-            answered, &ldquo;Water&rdquo; (Sunan Abī Dāwūd 1679). If this free app is helping you, a share in the well
-            keeps giving long after Ramadan.
+            answered, &ldquo;Water&rdquo; (Sunan Abī Dāwūd 1679). If this free app is helping you, every share flows into
+            The Giving Well&apos;s Community Deep Water Well. It&apos;s built through Muslim Hands Canada, a registered
+            charity, so clean water reaches a whole community, and the reward keeps flowing.
           </>
         ) : (
           <>
-            This du&apos;a coach is free for everyone, always. If it&apos;s helping you practise with confidence, a share
-            in The Giving Well&apos;s community well with Muslim Hands Canada is ongoing charity: clean water for drinking
-            and wudu, and a standing du&apos;a for all the believers, living and passed.
+            This du&apos;a coach is free for everyone, always. Every share flows into The Giving Well&apos;s Community
+            Deep Water Well. It&apos;s built through Muslim Hands Canada, a registered charity, so clean water reaches
+            a whole community, and the reward keeps flowing.
           </>
         )}
       </p>

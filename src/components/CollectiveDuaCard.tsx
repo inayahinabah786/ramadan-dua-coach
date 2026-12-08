@@ -15,7 +15,7 @@ export function CollectiveDuaCard() {
         O Allah, forgive the believing men and women, the living among them and those who have passed.
       </p>
       <p className="mt-2 text-xs text-espresso/90">
-        Every share of the well carries this du&apos;a for all the believers. A widely used du&apos;a, not a fixed
+        Every share of the Community Deep Water Well carries this du&apos;a for all the believers. A widely used du&apos;a, not a fixed
         Prophetic wording: reported from al-Shaʿbī, and al-Ṭabarānī narrates that the Prophet ﷺ sought forgiveness for
         the believing men and women (
         <a

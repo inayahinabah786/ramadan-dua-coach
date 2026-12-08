@@ -34,7 +34,7 @@ export function WellProgress() {
       <div
         className="h-2.5 w-full overflow-hidden rounded-full bg-bone ring-1 ring-gold/50"
         role="progressbar"
-        aria-label="Raised toward the community well"
+        aria-label="Raised toward The Giving Well's Community Deep Water Well"
         aria-valuemin={0}
         aria-valuemax={t.goal}
         aria-valuenow={t.raised}
@@ -51,7 +51,7 @@ export function WellProgress() {
           </>
         ) : (
           <>
-            Goal: <span className="font-semibold text-forest">{formatCad(t.goal)}</span> for one deep community well. Be
+            Goal: <span className="font-semibold text-forest">{formatCad(t.goal)}</span> for The Giving Well&apos;s Community Deep Water Well. Be
             among the first to give.
           </>
         )}

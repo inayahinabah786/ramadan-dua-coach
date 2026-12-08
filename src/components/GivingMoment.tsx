@@ -45,20 +45,20 @@ function pickMoment(
   if (justMastered === phrase.id && !packDone) {
     return {
       title: `MashaAllah, you've mastered "${phrase.title}"`,
-      body: "Let what you learn keep giving. A $10 ripple to the community well brings clean water for drinking and wudu, long after today.",
+      body: "Let what you learn keep giving. A $10 ripple to The Giving Well's Community Deep Water Well brings clean water for drinking and wudu, long after today.",
     };
   }
   if (packDone) {
     return {
       title: `You've learned every phrase in ${pack.title}`,
-      body: "Alhamdulillah. Turn what you've learned into ongoing charity: a share in the community well gives clean water for drinking and wudu for years to come.",
+      body: "Alhamdulillah. Turn what you've learned into ongoing charity: a share in The Giving Well's Community Deep Water Well gives clean water for drinking and wudu for years to come.",
       dua: true,
     };
   }
   if (phrase.id === "rf_laylat_qadr" || lastTen) {
     return {
       title: "Give in the last ten nights",
-      body: "Many hope to catch Laylat al-Qadr with charity as well as du'a. A share in the well is ongoing charity that keeps flowing after Ramadan ends.",
+      body: "Many hope to catch Laylat al-Qadr with charity as well as du'a. A share in The Giving Well's Community Deep Water Well is ongoing charity that keeps flowing after Ramadan ends.",
     };
   }
   if (phrase.id === "rf_iftar" || phrase.id === "rf_host_iftar") {
@@ -70,7 +70,7 @@ function pickMoment(
   if (pack.id === "ramadan_eid_socials" && phrase.id === "rs_eid_taqabbal") {
     return {
       title: "Celebrate Eid with ongoing charity",
-      body: "A share in the well is voluntary sadaqah. It is not Zakāt al-Fiṭr, which must still be paid separately before the Eid prayer.",
+      body: "A share in The Giving Well's Community Deep Water Well is voluntary sadaqah. It is not Zakāt al-Fiṭr, which must still be paid separately before the Eid prayer.",
     };
   }
   return null;
@@ -122,6 +122,10 @@ export function GivingMoment({ pack, phrase, mastered }: { pack: Pack; phrase: P
         </button>
       </div>
       <p className="text-sm text-ink">{moment.body}</p>
+      <p className="text-sm font-semibold text-forest" data-testid="well-headline">
+        Help us dig a Community Deep Water Well. The Giving Well raises it, and Muslim Hands Canada, a registered
+        charity, builds it. Your gift becomes water that keeps giving.
+      </p>
       {moment.dua && <CollectiveDuaCard />}
       <GiveButtons compact />
       <GivingNote />
