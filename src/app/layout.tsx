@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Amiri, Cinzel, Montserrat, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
+import { SadaqahBanner } from "@/components/SadaqahBanner";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -48,7 +49,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     >
       <body className="min-h-full flex flex-col font-sans">
         <Header />
-        <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-16 pt-4">{children}</main>
+        <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-10 pt-4">
+          {children}
+          <SadaqahBanner />
+        </main>
         <footer className="mx-auto w-full max-w-2xl space-y-1 px-4 pb-8 text-center text-xs text-stone-500">
           <p>Sources are listed on each card. Please review with a trusted teacher.</p>
           <p>

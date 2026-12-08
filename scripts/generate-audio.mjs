@@ -56,6 +56,7 @@ async function main() {
 
   const jobs = [];
   for (const group of pack.packs) {
+    if (process.env.PACK_ID && group.id !== process.env.PACK_ID) continue;
     for (const phrase of group.phrases) {
       if (process.env.CALL_ONLY === "true") {
         if (phrase.call_prompt?.arabic) {

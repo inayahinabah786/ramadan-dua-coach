@@ -415,6 +415,144 @@
           "call_prompt": null
         }
       ]
+    },
+    {
+      "id": "honorifics_quran",
+      "title": "Honorifics & Qur'an Etiquette",
+      "subtitle": "Honoring Allah, the Prophet ﷺ, the Companions, and reciting Qur'an",
+      "emoji": "📖",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "hq_subhanahu_wa_taala",
+          "title": "When mentioning Allah's name",
+          "arabic": "سُبْحَانَهُ وَتَعَالَىٰ",
+          "transliteration": "Subḥānahu wa taʿālā",
+          "meaning": "Glory be to Him, the Most High.",
+          "source": "Established Islamic honorific (taʿẓīm); Qur'an 17:43 & 10:18",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "A clean breathy h from the middle of the throat, like fogging glass." },
+            { "letter": "ع", "name": "ʿayn", "hint": "A gentle squeeze in the middle of the throat for taʿālā." }
+          ],
+          "pronunciation_tip": "Keep the ḥ in Subḥānahu clean and breathy, and give the long ā in taʿālā two full counts.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Whenever you mention Allah's name in speech, study, or reflection.",
+            "how": "Say it calmly right after saying 'Allah'—for example, 'Allah, subḥānahu wa taʿālā'."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "hq_salla_allahu_alayhi_wa_sallam",
+          "title": "When mentioning the Prophet ﷺ",
+          "arabic": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+          "transliteration": "Ṣallā-llāhu ʿalayhi wa sallam",
+          "meaning": "May Allah send peace and blessings upon him.",
+          "source": "Qur'an 33:56; Jāmiʿ at-Tirmidhī 3546 (encouraged whenever his name is mentioned)",
+          "key_letters": [
+            { "letter": "ص", "name": "ṣād", "hint": "Heavy s: raise the back of the tongue and round the mouth slightly." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿalayhi." }
+          ],
+          "pronunciation_tip": "Start with a heavy ṣ in Ṣallā, then flow smoothly into the deep l in Allāhu.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Whenever the name of the Prophet Muhammad ﷺ is mentioned or heard.",
+            "how": "Saying it aloud or softly when you hear his name is a sign of love and respect."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "hq_radiya_allahu_anhu",
+          "title": "When mentioning a Companion",
+          "arabic": "رَضِيَ اللَّهُ عَنْهُ",
+          "transliteration": "Raḍiya-llāhu ʿanhu",
+          "meaning": "May Allah be pleased with him.",
+          "source": "Qur'an 9:100 & 98:8; established Islamic honorific for the Companions",
+          "key_letters": [
+            { "letter": "ض", "name": "ḍād", "hint": "A heavy d produced against the side of the upper molars." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿanhu." }
+          ],
+          "pronunciation_tip": "Make the ḍ in Raḍiya heavy and full, and keep the n-h in ʿanhu distinct.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Whenever you mention one or more of the Prophet's Companions (Ṣaḥābah).",
+            "how": "Choose the ending to match whether you are speaking about a male Companion, a female Companion, or a group."
+          },
+          "gender_variants": {
+            "prompt": "Who are you mentioning?",
+            "default": "m",
+            "options": [
+              { "key": "m", "label": "-hu", "audience": "Male Companion", "arabic": "رَضِيَ اللَّهُ عَنْهُ", "transliteration": "Raḍiya-llāhu ʿanhu" },
+              { "key": "f", "label": "-hā", "audience": "Female Companion", "arabic": "رَضِيَ اللَّهُ عَنْهَا", "transliteration": "Raḍiya-llāhu ʿanhā" },
+              { "key": "pl", "label": "-hum", "audience": "Multiple Companions", "arabic": "رَضِيَ اللَّهُ عَنْهُمْ", "transliteration": "Raḍiya-llāhu ʿanhum" }
+            ]
+          },
+          "call_prompt": null
+        },
+        {
+          "id": "hq_istiadhah",
+          "title": "Before reciting the Qur'an",
+          "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+          "transliteration": "Aʿūdhu billāhi mina-sh-shayṭāni-r-rajīm",
+          "meaning": "I seek refuge in Allah from the accursed Shayṭān.",
+          "source": "Qur'an 16:98",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in aʿūdhu." },
+            { "letter": "ذ", "name": "dhāl", "hint": "Tongue lightly between the teeth, like 'th' in 'this'." },
+            { "letter": "ط", "name": "ṭāʾ", "hint": "Heavy t in ash-shayṭān." }
+          ],
+          "pronunciation_tip": "Let your tongue peek between your teeth for dh in aʿūdhu, and keep the l in billāhi light because it follows an i.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Right before you begin reading or reciting any portion of the Qur'an.",
+            "how": "Say it with presence of heart to ask Allah to protect your focus and sincerity."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "hq_basmalah",
+          "title": "Beginning a sūrah",
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "transliteration": "Bismillāhi-r-Raḥmāni-r-Raḥīm",
+          "meaning": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+          "source": "Opening of every sūrah except Sūrat at-Tawbah (9); Ṣaḥīḥ Muslim 400",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in ar-Raḥmān and ar-Raḥīm." },
+            { "letter": "ر", "name": "rāʾ", "hint": "Lightly tapped r, heavy after a." }
+          ],
+          "pronunciation_tip": "Keep the l in Bismillāh light (after i), and breathe a smooth ḥ in both ar-Raḥmān and ar-Raḥīm.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "At the start of a sūrah after seeking refuge (except Sūrat at-Tawbah, Sūrah 9).",
+            "how": "Say it calmly before beginning the opening verses."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "hq_after_quran",
+          "title": "After finishing Qur'an reading",
+          "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+          "transliteration": "Subḥānaka-llāhumma wa bi-ḥamdika, ashhadu an lā ilāha illā anta, astaghfiruka wa atūbu ilayk",
+          "meaning": "Glory be to You, O Allah, and praise be to You. I bear witness that there is none worthy of worship except You; I seek Your forgiveness and turn to You in repentance.",
+          "source": "Sunan Abī Dāwūd 4859, Jāmiʿ at-Tirmidhī 3433; Sunan an-Nasāʾī al-Kubrā 10067 (closing gatherings & Qur'an recitation)",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
+            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in astaghfiruka." }
+          ],
+          "pronunciation_tip": "Keep the ḥ in Subḥānaka and bi-ḥamdika clean and breathy, and pronounce the gh in astaghfiruka softly at the back of the mouth.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "When concluding a Qur'an reading session or a gathering of remembrance.",
+            "how": "Say it calmly at the end of your reading. Many Muslims also say 'Ṣadaqa-llāhu-l-ʿaẓīm' ('Allah the Almighty has spoken the truth'), though scholars note this Prophetic closing du'a is the established Sunnah."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
     }
   ]
 }
