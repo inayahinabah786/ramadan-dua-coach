@@ -20,14 +20,15 @@ interface Campaign {
 }
 
 const subscribeNoop = () => () => {};
-const CAMPAIGNS_URL = "/api/launchgood/campaigns?categories=food-water&sort=almost_funded&limit=6";
+const WELL_URL = "/api/launchgood/well";
 
 const money = (n: number, currency: string) =>
   new Intl.NumberFormat("en", { style: "currency", currency, maximumFractionDigits: 0 }).format(n);
 
 /**
- * Option A: during the last ten nights of Ramadan (or in Judge Demo mode), suggest one LaunchGood
- * water or food campaign that is close to its goal. Hidden if LaunchGood isn't set up or can't be reached.
+ * During the last ten nights of Ramadan (or in Judge Demo mode), invite people to give to The Giving Well's
+ * own LaunchGood campaign for the Collective Du'a Community Well. Gifts there count toward the same well
+ * as the Shopify shares. Hidden until LAUNCHGOOD_WELL_CAMPAIGN_ID is set, or if LaunchGood can't be reached.
  */
 export function GiveTonightCard() {
   const lastTen = useSyncExternalStore(subscribeNoop, () => isLastTenNights(), () => false);
@@ -38,10 +39,10 @@ export function GiveTonightCard() {
   useEffect(() => {
     if (!show) return;
     let live = true;
-    fetch(CAMPAIGNS_URL)
-      .then((r) => (r.ok ? (r.json() as Promise<{ campaigns: Campaign[] }>) : { campaigns: [] }))
-      .then(({ campaigns }) => {
-        if (live) setCampaign(campaigns.find((c) => c.goal) ?? campaigns[0] ?? null);
+    fetch(WELL_URL)
+      .then((r) => (r.ok ? (r.json() as Promise<{ campaign: Campaign | null }>) : { campaign: null }))
+      .then(({ campaign: c }) => {
+        if (live) setCampaign(c);
       })
       .catch(() => {});
     return () => {
@@ -68,8 +69,8 @@ export function GiveTonightCard() {
           🌙 {lastTen ? "The last ten nights" : "Last ten nights preview"} · Give tonight
         </p>
         <p className="mt-1 text-sm text-ink">
-          Laylat al-Qadr is better than a thousand months (Sūrat al-Qadr 97:3). Here is one water and food campaign on
-          LaunchGood that is close to its goal.
+          Laylat al-Qadr is better than a thousand months (Sūrat al-Qadr 97:3). You can also give to our Collective
+          Du&apos;a Community Well through LaunchGood. It counts toward the same well.
         </p>
         <h3 id="give-tonight-heading" className="mt-3 text-base font-semibold text-forest">
           {campaign.name}
@@ -111,7 +112,8 @@ export function GiveTonightCard() {
           Give on LaunchGood →
         </a>
         <p className="mt-2 text-[11px] text-espresso/80">
-          Campaign from LaunchGood. Gifts go to the campaign&apos;s organizer through LaunchGood, not to The Giving Well.
+          The Giving Well&apos;s own campaign on LaunchGood, for the same Muslim Hands Canada well as the shares in our
+          shop. LaunchGood&apos;s own fees may apply.
         </p>
       </div>
     </aside>

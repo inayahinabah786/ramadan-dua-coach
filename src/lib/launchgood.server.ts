@@ -164,3 +164,18 @@ export async function getCampaign(id: string): Promise<Campaign | null> {
     return null;
   }
 }
+
+/**
+ * The Giving Well's own LaunchGood campaign for the Collective Du'a Community Well, if one is set
+ * (LAUNCHGOOD_WELL_CAMPAIGN_ID, the number in the campaign's admin URL or from the API).
+ */
+export function wellCampaignId(): string | null {
+  const id = process.env.LAUNCHGOOD_WELL_CAMPAIGN_ID?.trim();
+  return id && /^[1-9][0-9]{0,9}$/.test(id) ? id : null;
+}
+
+export async function getWellCampaign(): Promise<Campaign | null> {
+  const id = wellCampaignId();
+  if (!id || !isLaunchGoodConfigured()) return null;
+  return getCampaign(id);
+}

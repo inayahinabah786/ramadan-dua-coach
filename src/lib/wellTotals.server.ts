@@ -1,9 +1,12 @@
 import data from "../../data/giving.json";
+import { getWellCampaign } from "./launchgood.server";
 
 export interface WellTotals {
   raised: number;
   goal: number;
   giftsFromApp: number | null;
+  /** Part of raised that came through The Giving Well's LaunchGood campaign (CAD), if one is set. */
+  launchgood?: number;
   live: boolean;
   updated: string;
 }
@@ -107,7 +110,7 @@ async function getAccessToken(domain: string): Promise<string | null> {
 }
 
 /** Live total for the well from Shopify orders, plus other_cad. Falls back to data/giving.json. */
-export async function getWellTotals(): Promise<WellTotals> {
+async function getShopifyTotals(): Promise<WellTotals> {
   const rawDomain = process.env.SHOPIFY_STORE_DOMAIN;
   if (!rawDomain) return fallbackTotals();
   const domain = normalizeDomain(rawDomain);
@@ -153,4 +156,26 @@ export async function getWellTotals(): Promise<WellTotals> {
     console.error("well totals:", err);
     return fallbackTotals();
   }
+}
+
+/** LaunchGood gifts to our own well campaign, counted only when the campaign is in CAD. */
+async function getLaunchGoodCad(): Promise<number> {
+  try {
+    const c = await getWellCampaign();
+    if (!c) return 0;
+    if (c.currency !== "CAD") {
+      console.error(`well totals: LaunchGood well campaign is in ${c.currency}, not CAD; not added`);
+      return 0;
+    }
+    return c.raised;
+  } catch {
+    return 0;
+  }
+}
+
+/** Shopify (or the giving.json fallback) plus The Giving Well's LaunchGood campaign, toward the one well. */
+export async function getWellTotals(): Promise<WellTotals> {
+  const [shop, lg] = await Promise.all([getShopifyTotals(), getLaunchGoodCad()]);
+  if (!lg) return shop;
+  return { ...shop, raised: Math.round(shop.raised + lg), launchgood: Math.round(lg) };
 }
