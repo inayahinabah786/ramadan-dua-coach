@@ -39,7 +39,7 @@
           "meaning": "I am fasting, I am fasting.",
           "source": "Ṣaḥīḥ Muslim 1151",
           "key_letters": [
-            { "letter": "ص", "name": "ṣād", "hint": "A heavy s: raise the back of the tongue and round the mouth slightly." },
+            { "letter": "ص", "name": "ṣād", "hint": "A heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed." },
             { "letter": "ء", "name": "hamza", "hint": "A tiny catch in the throat between ṣā and im." }
           ],
           "pronunciation_tip": "Make the ṣ in ṣāʾim heavy, as if saying 'saw' with your tongue pressed low, not a thin 'see'.",
@@ -111,7 +111,7 @@
             { "letter": "ع", "name": "ʿayn", "hint": "Appears four times: a gentle squeeze in the middle of the throat each time." },
             { "letter": "ح", "name": "ḥāʾ", "hint": "A breathy, clean h from the middle of the throat, like a whispered sigh. Not a k sound." }
           ],
-          "pronunciation_tip": "For tuḥibbu, breathe out a clean, warm ḥ from the middle of your throat, as if fogging glass, with no scratch.",
+          "pronunciation_tip": "For tuḥibbu, breathe out a clean ḥ by gently squeezing the middle of your throat, with no scratch.",
           "delivery": "say_quietly",
           "etiquette": {
             "when": "During the last ten nights of Ramadan, especially the odd nights, when Laylat al-Qadr is hoped for.",
@@ -140,7 +140,7 @@
             { "letter": "ب", "name": "bāʾ", "hint": "Close the lips fully for a crisp b." },
             { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "After a, the l in Allāh is full and deep." }
           ],
-          "pronunciation_tip": "Stretch the first a in Bārak for two counts, then keep Allāhu deep and round.",
+          "pronunciation_tip": "Stretch the first a in Bārak for two counts, then keep Allāhu deep and full.",
           "delivery": "say_in_reply",
           "etiquette": {
             "when": "When someone wishes you 'Ramadan Mubārak' (a blessed Ramadan).",
@@ -169,7 +169,7 @@
           "meaning": "Allah is more generous.",
           "source": "A cultural custom in Arabic-speaking communities, not a narration from the Prophet ﷺ",
           "key_letters": [
-            { "letter": "ك", "name": "kāf", "hint": "A light, crisp k from the back of the mouth, not heavy like qāf." },
+            { "letter": "ك", "name": "kāf", "hint": "A light, crisp k from the back of the tongue, a little forward of qāf." },
             { "letter": "ر", "name": "rāʾ", "hint": "A single light tap of the tongue, not rolled long." }
           ],
           "pronunciation_tip": "Keep the k in akram light and crisp, and give the r just one quick tap.",
@@ -193,10 +193,10 @@
           "meaning": "May Allah accept (good deeds) from us and from you.",
           "source": "Reported of the Companions by Jubayr ibn Nufayr; graded ḥasan by Ibn Ḥajar (Fatḥ al-Bārī)",
           "key_letters": [
-            { "letter": "ق", "name": "qāf", "hint": "A deep q from the very back of the throat, deeper than k." },
+            { "letter": "ق", "name": "qāf", "hint": "A deep q from the very back of the tongue, pressed against the soft palate, deeper than k." },
             { "letter": "ب", "name": "bāʾ with shaddah", "hint": "Double the b in taqabbal: hold the lips closed a beat longer." }
           ],
-          "pronunciation_tip": "Start taqabbal with a deep q from the back of your throat, then hold the doubled b for a beat.",
+          "pronunciation_tip": "Start taqabbal with a firm q from the very back of your tongue, then hold the doubled b for a beat.",
           "delivery": "say_in_reply",
           "etiquette": {
             "when": "On the day of Eid, after the Eid prayer, when greeting other Muslims.",
@@ -225,9 +225,9 @@
           "meaning": "And you too, in goodness.",
           "source": "Common Eid and Ramadan greeting in Arabic-speaking communities. Permitted as a custom, though some scholars prefer the Companions' greeting 'Taqabbal Allāhu minnā wa minkum'",
           "key_letters": [
-            { "letter": "خ", "name": "khāʾ", "hint": "A raspy sound from the back of the mouth, like clearing your throat softly or the 'ch' in Scottish 'loch'." }
+            { "letter": "خ", "name": "khāʾ", "hint": "A raspy sound from the top of the throat, just behind the mouth, like clearing your throat softly or the 'ch' in Scottish 'loch'." }
           ],
-          "pronunciation_tip": "For khayr, let air rasp gently at the back of your mouth, like the 'ch' in 'loch', not a plain k.",
+          "pronunciation_tip": "For khayr, let air rasp gently at the top of your throat, like the 'ch' in 'loch', not a plain k.",
           "delivery": "say_in_reply",
           "etiquette": {
             "when": "When someone says 'Kull ʿām wa antum bi-khayr' (may you be well every year) at Eid or the start of Ramadan.",
@@ -321,7 +321,7 @@
           "meaning": "In the name of Allah. O Allah, I seek refuge in You from the male and female evil beings.",
           "source": "Ṣaḥīḥ al-Bukhārī 142, Ṣaḥīḥ Muslim 375; 'Bismillāh' from Jāmiʿ at-Tirmidhī 606 (at-Tirmidhī says its chain is not strong, though many scholars still say it)",
           "key_letters": [
-            { "letter": "خ", "name": "khāʾ", "hint": "A soft rasp at the back of the mouth, like 'loch'." },
+            { "letter": "خ", "name": "khāʾ", "hint": "A soft rasp at the top of the throat, like 'loch'." },
             { "letter": "ث", "name": "thāʾ", "hint": "Tongue between the teeth, like 'th' in 'think'." },
             { "letter": "ذ", "name": "dhāl", "hint": "Tongue between the teeth, like 'th' in 'this'." }
           ],
@@ -342,9 +342,9 @@
           "meaning": "(I ask) Your forgiveness.",
           "source": "Sunan Abī Dāwūd 30, Jāmiʿ at-Tirmidhī 7",
           "key_letters": [
-            { "letter": "غ", "name": "ghayn", "hint": "A soft gargle at the back of the mouth, like a French r." }
+            { "letter": "غ", "name": "ghayn", "hint": "A soft gargle at the top of the throat, like a French r." }
           ],
-          "pronunciation_tip": "Start with a soft gargle at the back of your mouth for gh, like a French 'r', then a clear u.",
+          "pronunciation_tip": "Start with a soft gargle at the top of your throat for gh, like a French 'r', then a clear u.",
           "delivery": "after_stepping_out",
           "etiquette": {
             "when": "Right after you leave the washroom.",
@@ -431,7 +431,7 @@
           "meaning": "Glory be to Him, the Most High.",
           "source": "Established Islamic honorific (taʿẓīm); Qur'an 17:43 & 10:18",
           "key_letters": [
-            { "letter": "ح", "name": "ḥāʾ", "hint": "A clean breathy h from the middle of the throat, like fogging glass." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "A clean, breathy h made by gently squeezing the middle of the throat." },
             { "letter": "ع", "name": "ʿayn", "hint": "A gentle squeeze in the middle of the throat for taʿālā." }
           ],
           "pronunciation_tip": "Keep the ḥ in Subḥānahu clean and breathy, and give the long ā in taʿālā two full counts.",
@@ -451,7 +451,7 @@
           "meaning": "May Allah send peace and blessings upon him.",
           "source": "Qur'an 33:56; Jāmiʿ at-Tirmidhī 3546 (encouraged whenever his name is mentioned)",
           "key_letters": [
-            { "letter": "ص", "name": "ṣād", "hint": "Heavy s: raise the back of the tongue and round the mouth slightly." },
+            { "letter": "ص", "name": "ṣād", "hint": "Heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed." },
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿalayhi." }
           ],
           "pronunciation_tip": "Start with a heavy ṣ in Ṣallā, then flow smoothly into the deep l in Allāhu.",
@@ -542,9 +542,9 @@
           "source": "Sunan Abī Dāwūd 4859, Jāmiʿ at-Tirmidhī 3433; an-Nasāʾī, ʿAmal al-Yawm wal-Laylah (ʿĀʾishah: the Prophet ﷺ closed gatherings, Qur'an recitation and prayer with these words)",
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
-            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in astaghfiruka." }
+            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the top of the throat in astaghfiruka." }
           ],
-          "pronunciation_tip": "Keep the ḥ in Subḥānaka and bi-ḥamdika clean and breathy, and pronounce the gh in astaghfiruka softly at the back of the mouth.",
+          "pronunciation_tip": "Keep the ḥ in Subḥānaka and bi-ḥamdika clean and breathy, and pronounce the gh in astaghfiruka softly at the top of the throat.",
           "delivery": "say_quietly",
           "etiquette": {
             "when": "When concluding a Qur'an reading session or a gathering of remembrance.",
@@ -592,7 +592,7 @@
           "key_letters": [
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in taʿālā." },
-            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in ghayruk." }
+            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the top of the throat in ghayruk." }
           ],
           "pronunciation_tip": "Join 'tabāraka-smuka' smoothly without adding a separate 'i' sound before the s.",
           "delivery": "say_quietly",
@@ -615,7 +615,7 @@
             { "letter": "ص", "name": "ṣād", "hint": "Heavy s in aṣ-ṣirāṭ." },
             { "letter": "ض", "name": "ḍād", "hint": "Heavy d against the side of the upper molars in al-maghḍūbi and aḍ-ḍāllīn." }
           ],
-          "pronunciation_tip": "Pause briefly at the end of each verse, and hold the long 'ā' in aḍ-ḍāllīn before the doubled 'l'.",
+          "pronunciation_tip": "Pause briefly at the end of each verse, and hold the long 'ā' in aḍ-ḍāllīn for 6 counts before the doubled 'l'.",
           "delivery": "say_quietly",
           "etiquette": {
             "when": "While standing in every rakʿah of prayer.",
@@ -694,7 +694,7 @@
           "meaning": "My Lord, forgive me; my Lord, forgive me.",
           "source": "Sunan Abī Dāwūd 874, Sunan Ibn Mājah 897",
           "key_letters": [
-            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in ghfir." },
+            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the top of the throat in ghfir." },
             { "letter": "ر", "name": "rāʾ", "hint": "Lightly tapped r at the end of ghfir." }
           ],
           "pronunciation_tip": "Join 'Rabbi-ghfir' smoothly so the 'i' flows straight into the soft 'gh' sound.",
@@ -758,7 +758,7 @@
             { "letter": "ذ", "name": "dhāl", "hint": "Tongue tip lightly between the teeth in aʿūdhu and ʿadhāb." },
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in al-maḥyā and al-masīḥ." }
           ],
-          "pronunciation_tip": "Keep the 'dh' in aʿūdhu and ʿadhābi soft between the teeth, and roll a crisp 'q' from the back of the throat in al-qabr.",
+          "pronunciation_tip": "Keep the 'dh' in aʿūdhu and ʿadhābi soft between the teeth, and make a firm 'q' from the very back of the tongue in al-qabr.",
           "delivery": "say_quietly",
           "etiquette": {
             "when": "In the final sitting after Durūd Ibrāhīm, right before turning to say salām.",
@@ -796,7 +796,7 @@
           "source": "Muṣannaf Ibn Abī Shaybah, chapter on the qunūt of Fajr (no. 7027 in the al-Rushd edition; numbering differs by edition), Sunan al-Bayhaqī al-Kubrā 2/210–211. Reported of ʿUmar ibn al-Khaṭṭāb in his Fajr qunūt; the Ḥanafī school recites it as the Witr Qunūt",
           "key_letters": [
             { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in nastaʿīnuka, ʿalayk, naʿbudu, and nasʿā." },
-            { "letter": "خ", "name": "khāʾ", "hint": "Soft rasp at the back of the mouth in al-khayr, nakhlaʿu, and nakhshā." },
+            { "letter": "خ", "name": "khāʾ", "hint": "Soft rasp at the top of the throat in al-khayr, nakhlaʿu, and nakhshā." },
             { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in naḥfid, raḥmataka, and mulḥiq." }
           ],
           "pronunciation_tip": "Take your time—break it into short phrases, and keep the 'dh' in ʿadhābaka soft between your teeth.",
