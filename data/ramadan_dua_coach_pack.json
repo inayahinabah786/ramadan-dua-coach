@@ -553,6 +553,281 @@
           "call_prompt": null
         }
       ]
+    },
+    {
+      "id": "perfecting_salah",
+      "title": "Perfecting Ṣalāh",
+      "subtitle": "Every spoken step of prayer in order, including Witr Qunūt",
+      "emoji": "🕌",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "ps_takbir",
+          "title": "1. Opening Takbīr (Takbīrat al-Iḥrām)",
+          "arabic": "اللَّهُ أَكْبَرُ",
+          "transliteration": "Allāhu akbar",
+          "meaning": "Allah is the Greatest.",
+          "source": "Ṣaḥīḥ al-Bukhārī 735, Ṣaḥīḥ Muslim 397; Sunan Abī Dāwūd 618",
+          "key_letters": [
+            { "letter": "ل", "name": "lām (heavy in Allāh)", "hint": "Full, deep l after the 'a' sound." },
+            { "letter": "ك", "name": "kāf", "hint": "Crisp, light k—keep it distinct from qāf." }
+          ],
+          "pronunciation_tip": "Keep the 'l' in Allāhu deep and full, and avoid stretching the 'a' in akbar into 'akbār'.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "At the very start of prayer, and when moving between positions.",
+            "how": "Stand facing the qiblah, raise your hands, and say it clearly to enter the prayer."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_thana",
+          "title": "2. Opening Supplication (Thanāʾ)",
+          "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ",
+          "transliteration": "Subḥānaka-llāhumma wa bi-ḥamdika, wa tabāraka-smuka, wa taʿālā jadduka, wa lā ilāha ghayruk",
+          "meaning": "Glory be to You, O Allah, and praise be to You. Blessed is Your name, exalted is Your majesty, and there is no god besides You.",
+          "source": "Sunan Abī Dāwūd 775, Jāmiʿ at-Tirmidhī 243, Sunan an-Nasāʾī 899",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥānaka and bi-ḥamdika." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in taʿālā." },
+            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in ghayruk." }
+          ],
+          "pronunciation_tip": "Join 'tabāraka-smuka' smoothly without adding a separate 'i' sound before the s.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "In the first rakʿah right after the opening takbīr, before reciting al-Fātiḥah.",
+            "how": "Say it quietly to yourself as you begin standing."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_fatihah",
+          "title": "3. Sūrat al-Fātiḥah (The Opening)",
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، الرَّحْمَٰنِ الرَّحِيمِ، مَالِكِ يَوْمِ الدِّينِ، إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ، اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ، صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+          "transliteration": "Bismillāhi-r-Raḥmāni-r-Raḥīm, al-ḥamdu lillāhi rabbi-l-ʿālamīn, ar-Raḥmāni-r-Raḥīm, māliki yawmi-d-dīn, iyyāka naʿbudu wa iyyāka nastaʿīn, ihdina-ṣ-ṣirāṭa-l-mustaqīm, ṣirāṭa-lladhīna anʿamta ʿalayhim ghayri-l-maghḍūbi ʿalayhim wa la-ḍ-ḍāllīn",
+          "meaning": "In the name of Allah, the Most Compassionate, the Most Merciful. All praise is for Allah, Lord of all worlds—the Most Compassionate, the Most Merciful, Master of the Day of Judgment. You alone we worship and You alone we ask for help. Guide us along the Straight Path—the path of those You have blessed, not those who earned anger nor those who went astray.",
+          "source": "Qur'an 1:1–7; Ṣaḥīḥ al-Bukhārī 756, Ṣaḥīḥ Muslim 394",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in al-ʿālamīn, naʿbudu, nastaʿīn, and anʿamta." },
+            { "letter": "ص", "name": "ṣād", "hint": "Heavy s in aṣ-ṣirāṭ." },
+            { "letter": "ض", "name": "ḍād", "hint": "Heavy d against the side of the upper molars in al-maghḍūbi and aḍ-ḍāllīn." }
+          ],
+          "pronunciation_tip": "Pause briefly at the end of each verse, and hold the long 'ā' in aḍ-ḍāllīn before the doubled 'l'.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "While standing in every rakʿah of prayer.",
+            "how": "Recite slowly and clearly; follow it with a short sūrah or verses in the first two rakʿāt."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_ruku",
+          "title": "4. In Bowing (Rukūʿ)",
+          "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+          "transliteration": "Subḥāna rabbiya-l-ʿaẓīm",
+          "meaning": "Glory be to my Lord, the Almighty.",
+          "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 870",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥāna." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze at the start of al-ʿaẓīm." },
+            { "letter": "ظ", "name": "ẓāʾ", "hint": "Heavy 'th' (tongue tip between teeth) in al-ʿaẓīm." }
+          ],
+          "pronunciation_tip": "Keep the ẓ in al-ʿaẓīm heavy with your tongue lightly between your teeth—not a plain 'z'.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "While bowing with your back level and hands on your knees.",
+            "how": "Say it calmly three times (or more in odd numbers) without rushing."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_standing_from_ruku",
+          "title": "5. Rising from Bowing (Qawmah)",
+          "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الْحَمْدُ",
+          "transliteration": "Samiʿa-llāhu liman ḥamidah, rabbanā wa laka-l-ḥamd",
+          "meaning": "Allah hears whoever praises Him. Our Lord, to You belongs all praise.",
+          "source": "Ṣaḥīḥ al-Bukhārī 789, Ṣaḥīḥ Muslim 392",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the end of Samiʿa." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in ḥamidah and al-ḥamd." }
+          ],
+          "pronunciation_tip": "Say 'Samiʿa-llāhu liman ḥamidah' as you rise up, and 'Rabbanā wa laka-l-ḥamd' once standing straight.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "As you rise from bowing until you stand completely upright.",
+            "how": "If praying behind an imam, you say 'Rabbanā wa laka-l-ḥamd' once upright."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_sujud",
+          "title": "6. In Prostration (Sujūd)",
+          "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَىٰ",
+          "transliteration": "Subḥāna rabbiya-l-aʿlā",
+          "meaning": "Glory be to my Lord, the Most High.",
+          "source": "Ṣaḥīḥ Muslim 772, Sunan Abī Dāwūd 870",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Subḥāna." },
+            { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in the middle of al-aʿlā." }
+          ],
+          "pronunciation_tip": "Give the ʿayn in al-aʿlā a gentle squeeze in the throat before releasing the final 'lā'.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "In each of the two prostrations per rakʿah.",
+            "how": "Say it calmly three times; the Prophet ﷺ encouraged making personal du'āʾ in sujūd as well."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_between_sujud",
+          "title": "7. Sitting Between Prostrations (Jalsah)",
+          "arabic": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+          "transliteration": "Rabbi-ghfir lī, rabbi-ghfir lī",
+          "meaning": "My Lord, forgive me; my Lord, forgive me.",
+          "source": "Sunan Abī Dāwūd 874, Sunan Ibn Mājah 897",
+          "key_letters": [
+            { "letter": "غ", "name": "ghayn", "hint": "Soft gargle at the back of the mouth in ghfir." },
+            { "letter": "ر", "name": "rāʾ", "hint": "Lightly tapped r at the end of ghfir." }
+          ],
+          "pronunciation_tip": "Join 'Rabbi-ghfir' smoothly so the 'i' flows straight into the soft 'gh' sound.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "Sitting upright briefly between the first and second sujūd.",
+            "how": "Pause calmly until your posture settles, say it twice (or more), then go into the second sujūd."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_tashahhud",
+          "title": "8. Tashahhud (At-Taḥiyyāt)",
+          "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "transliteration": "At-taḥiyyātu lillāhi wa-ṣ-ṣalawātu wa-ṭ-ṭayyibāt, as-salāmu ʿalayka ayyuha-n-nabiyyu wa raḥmatu-llāhi wa barakātuh, as-salāmu ʿalaynā wa ʿalā ʿibādi-llāhi-ṣ-ṣāliḥīn, ashhadu an lā ilāha illa-llāhu wa ashhadu anna Muḥammadan ʿabduhu wa rasūluh",
+          "meaning": "All greetings, prayers, and pure words belong to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god except Allah, and I bear witness that Muhammad is His servant and Messenger.",
+          "source": "Ṣaḥīḥ al-Bukhārī 831, Ṣaḥīḥ Muslim 402",
+          "key_letters": [
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in at-taḥiyyāt, raḥmatu, and Muḥammad." },
+            { "letter": "ص", "name": "ṣād", "hint": "Heavy s in wa-ṣ-ṣalawāt and aṣ-ṣāliḥīn." },
+            { "letter": "ط", "name": "ṭāʾ", "hint": "Heavy t in wa-ṭ-ṭayyibāt." }
+          ],
+          "pronunciation_tip": "Take a steady breath between each sentence, and keep the 'l' in lillāh light because it starts with 'i'.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "While sitting after every two rakʿāt and in the final sitting.",
+            "how": "Sit calmly and recite it quietly; raise your index finger during the testimony of faith as taught in your school."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_salawat",
+          "title": "9. Ṣalawāt upon the Prophet ﷺ (Durūd Ibrāhīm)",
+          "arabic": "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+          "transliteration": "Allāhumma ṣalli ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā ṣallayta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka Ḥamīdun Majīd. Allāhumma bārik ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka Ḥamīdun Majīd",
+          "meaning": "O Allah, send prayers upon Muhammad and the family of Muhammad, as You sent prayers upon Ibrahim and the family of Ibrahim; indeed, You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim; indeed, You are Praiseworthy, Glorious.",
+          "source": "Ṣaḥīḥ al-Bukhārī 3370, Ṣaḥīḥ Muslim 406",
+          "key_letters": [
+            { "letter": "ص", "name": "ṣād", "hint": "Heavy s in ṣalli and ṣallayta." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in Muḥammad and Ḥamīd." }
+          ],
+          "pronunciation_tip": "Stretch the 'ā' in āli ('family of') for two counts so it doesn't blend into the short 'a' of 'ʿalā'.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "In the final sitting of prayer, right after At-Taḥiyyāt.",
+            "how": "Recite both halves calmly before making final du'āʾ."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_dua_before_salam",
+          "title": "10. Du'āʾ before Ending Prayer",
+          "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+          "transliteration": "Allāhumma innī aʿūdhu bika min ʿadhābi jahannam, wa min ʿadhābi-l-qabr, wa min fitnati-l-maḥyā wal-mamāt, wa min sharri fitnati-l-masīḥi-d-dajjāl",
+          "meaning": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil trial of the False Messiah.",
+          "source": "Ṣaḥīḥ al-Bukhārī 1377, Ṣaḥīḥ Muslim 588",
+          "key_letters": [
+            { "letter": "ذ", "name": "dhāl", "hint": "Tongue tip lightly between the teeth in aʿūdhu and ʿadhāb." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in al-maḥyā and al-masīḥ." }
+          ],
+          "pronunciation_tip": "Keep the 'dh' in aʿūdhu and ʿadhābi soft between the teeth, and roll a crisp 'q' from the back of the throat in al-qabr.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "In the final sitting after Durūd Ibrāhīm, right before turning to say salām.",
+            "how": "Recite this Prophetic refuge du'āʾ quietly, along with any short Qur'anic or Sunnah du'āʾ you wish."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_taslim",
+          "title": "11. Ending the Prayer (Taslīm)",
+          "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+          "transliteration": "As-salāmu ʿalaykum wa raḥmatu-llāh",
+          "meaning": "Peace and the mercy of Allah be upon you.",
+          "source": "Ṣaḥīḥ Muslim 582, Sunan Abī Dāwūd 996",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze at the start of ʿalaykum." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in raḥmatu-llāh." }
+          ],
+          "pronunciation_tip": "Turn your head gently to the right as you say it the first time, then to the left as you repeat it.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "At the very end of every prayer.",
+            "how": "Turn your face to the right shoulder saying it once, then to the left shoulder saying it again."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_witr_qunut_hanafi",
+          "title": "12. Witr Du'āʾ al-Qunūt (Allāhumma innā nastaʿīnuka)",
+          "arabic": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ، وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ، وَنُثْنِي عَلَيْكَ الْخَيْرَ، نَشْكُرُكَ وَلَا نَكْفُرُكَ، وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ، اللَّهُمَّ إِيَّاكَ نَعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَىٰ وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ وَنَخْشَىٰ عَذَابَكَ، إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+          "transliteration": "Allāhumma innā nastaʿīnuka wa nastaghfiruk, wa nuʾminu bika wa natawakkalu ʿalayk, wa nuthnī ʿalayka-l-khayr, nashkuruka wa lā nakfuruk, wa nakhlaʿu wa natruku man yafjuruk. Allāhumma iyyāka naʿbudu, wa laka nuṣallī wa nasjud, wa ilayka nasʿā wa naḥfid, narjū raḥmataka wa nakhshā ʿadhābak, inna ʿadhābaka bil-kuffāri mulḥiq",
+          "meaning": "O Allah, we seek Your help and Your forgiveness, we believe in You and rely upon You, and we praise You with all good. We thank You and are not ungrateful to You, and we forsake and leave whoever disobeys You. O Allah, You alone we worship, to You we pray and prostrate, and toward You we strive and hasten. We hope for Your mercy and fear Your punishment; truly Your punishment will overtake the disbelievers.",
+          "source": "Muṣannaf Ibn Abī Shaybah 6965, Sunan al-Bayhaqī al-Kubrā 2/210 (reported of ʿUmar ibn al-Khaṭṭāb; standard Qunūt in the Ḥanafī school)",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Gentle throat squeeze in nastaʿīnuka, ʿalayk, naʿbudu, and nasʿā." },
+            { "letter": "خ", "name": "khāʾ", "hint": "Soft rasp at the back of the mouth in al-khayr, nakhlaʿu, and nakhshā." },
+            { "letter": "ح", "name": "ḥāʾ", "hint": "Clean breathy ḥ in naḥfid, raḥmataka, and mulḥiq." }
+          ],
+          "pronunciation_tip": "Take your time—break it into short phrases, and keep the 'dh' in ʿadhābaka soft between your teeth.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "In the 3rd rakʿah of Witr prayer (after reciting al-Fātiḥah and a sūrah, before rukūʿ in the Ḥanafī school).",
+            "how": "Raise your hands with takbīr, fold them again, recite calmly, then bow into rukūʿ."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "ps_witr_qunut_hasan",
+          "title": "13. Witr Du'āʾ al-Qunūt (Allāhumma-hdinī fīman hadayt)",
+          "arabic": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَىٰ عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+          "transliteration": "Allāhumma-hdinī fīman hadayt, wa ʿāfinī fīman ʿāfayt, wa tawallanī fīman tawallayt, wa bārik lī fīmā aʿṭayt, wa qinī sharra mā qaḍayt, fa-innaka taqḍī wa lā yuqḍā ʿalayk, wa innahu lā yadhillu man wālayt, wa lā yaʿizzu man ʿādayt, tabārakta rabbanā wa taʿālayt",
+          "meaning": "O Allah, guide me among those You have guided, pardon me among those You have pardoned, take care of me among those You have taken care of, bless me in what You have given, and protect me from the evil of what You have decreed. Surely You decree and none can decree over You; he whom You befriend is never humiliated, and he whom You oppose is never honored. Blessed are You, our Lord, and Exalted.",
+          "source": "Sunan Abī Dāwūd 1425, Jāmiʿ at-Tirmidhī 464, Sunan an-Nasāʾī 1745 (taught by the Prophet ﷺ to al-Ḥasan ibn ʿAlī)",
+          "key_letters": [
+            { "letter": "ع", "name": "ʿayn", "hint": "Throat squeeze in ʿāfinī, aʿṭayt, ʿalayk, yaʿizzu, and taʿālayt." },
+            { "letter": "ض", "name": "ḍād", "hint": "Heavy d in qaḍayt, taqḍī, and yuqḍā." },
+            { "letter": "ذ", "name": "dhāl", "hint": "Tongue between teeth in yadhillu." }
+          ],
+          "pronunciation_tip": "Keep the rhythm steady across the rhyming endings (-ayt), and make the 'ḍ' in qaḍayt and taqḍī full and heavy.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "In the final rakʿah of Witr prayer (recited before or after rukūʿ depending on your school, or alongside the other Qunūt du'āʾ).",
+            "how": "Recite calmly with humility and presence of heart."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
     }
   ]
 }
