@@ -117,6 +117,10 @@ function playUrl(src: string, rate: Speed): Promise<boolean> {
     let started = false;
     audio.onplaying = () => (started = true);
     audio.onended = () => resolve(true);
+    // Stopped by the learner (another play, or leaving the card): settle so the sequence can quit.
+    audio.onpause = () => {
+      if (!audio.ended) resolve(true);
+    };
     audio.onerror = () => resolve(started);
     audio.play().catch(() => resolve(false));
   });
@@ -145,7 +149,10 @@ export async function playPhrase(opts: {
 }): Promise<"recitation" | "file" | "spoken" | "no-voice" | "unsupported"> {
   stopAllAudio();
   if (opts.voice === "qari" && opts.recitationUrls?.length) {
+    const token = playToken;
     if (await playRecitation(opts.recitationUrls, opts.rate)) return "recitation";
+    // Stopped while the first ayah was loading: don't fall back to the recording.
+    if (token !== playToken) return "recitation";
   }
   const fileVoice = opts.voice === "muslimah" ? "muslimah" : "muslim";
   for (const src of audioPathsFor(opts.phraseId, opts.variantKey, fileVoice, opts.rate)) {
