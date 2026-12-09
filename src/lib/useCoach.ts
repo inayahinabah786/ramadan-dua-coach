@@ -67,7 +67,8 @@ export function useCoach(phrase: Phrase, arabic: string, transliteration: string
       const json = (await res.json()) as EvaluateResponse & { error?: string };
       if (!res.ok || !json.feedback) throw new Error(json.error || "The coach didn't answer.");
       const wasMastered = progress.mastered.includes(phrase.id);
-      const nowMastered = isMastery(json.feedback);
+      // Mock feedback (no AI key set up) never listened to the recording, so it can't award mastery.
+      const nowMastered = json.mode !== "mock" && isMastery(json.feedback);
       recordPractice(phrase.id, nowMastered);
       setJustMastered(nowMastered && !wasMastered);
       setFeedback(json.feedback);

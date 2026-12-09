@@ -128,7 +128,12 @@ export function toPracticePack(duas: LibraryDua[]): { pack: Pack; readOnly: Libr
 
 /** True if this id is a practice card in the library pack right now (used to guard /api/evaluate). */
 export async function isLibraryPhrase(id: string): Promise<boolean> {
-  if (!id.startsWith("gw_")) return false;
+  return !!(await getLibraryPhrase(id));
+}
+
+/** The practice phrase for a library card id (gw_...), or undefined if there is none. */
+export async function getLibraryPhrase(id: string) {
+  if (!id.startsWith("gw_")) return undefined;
   const { duas } = await getLibrary();
-  return toPracticePack(duas).pack.phrases.some((p) => p.id === id);
+  return toPracticePack(duas).pack.phrases.find((p) => p.id === id);
 }

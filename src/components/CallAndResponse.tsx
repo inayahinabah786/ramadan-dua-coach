@@ -6,6 +6,7 @@ import { playPhrase } from "@/lib/audio";
 import { splitArabicWords } from "@/lib/packs";
 import { useCoach } from "@/lib/useCoach";
 import { MicButton } from "./MicButton";
+import { MicPrivacyNote } from "./MicPrivacyNote";
 import { Feedback } from "./Feedback";
 import { RecordPrompt } from "./RecordPrompt";
 
@@ -104,6 +105,7 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
         )}
       </div>
 
+      {!coach.feedback && <MicPrivacyNote />}
       {coach.error && <p className="rounded-xl bg-rose-50 p-3 text-sm text-rose-800">{coach.error}</p>}
       {coach.feedback && <Feedback feedback={coach.feedback} mode={coach.mode} justMastered={coach.justMastered} />}
     </section>
