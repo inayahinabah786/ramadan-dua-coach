@@ -10,9 +10,22 @@ export interface StartStage {
 
 export const START_STAGES: StartStage[] = [
   {
-    title: "Stage 1 · Your first prayer",
-    intro: "Ṣalāh comes first. These are the short pieces you say in every prayer.",
+    title: "Stage 1 · The call to prayer (athan)",
+    intro: "Five times a day you will hear the athan. Learn what each line means, how it sounds, and what to say back.",
     steps: [
+      { id: "at_takbir", note: "The athan opens with Allāhu akbar, four times. Listen for how the b in akbar stays short." },
+      { id: "at_shahadah", note: "The same words as your shahādah, now called out over the town." },
+      { id: "at_hayya_salah", note: "“Come to prayer”: the moment the call turns to you." },
+      { id: "aa_takbir", note: "When you hear the athan, you repeat after the mu'adhdhin. Start with Allāhu akbar." },
+      { id: "aa_hayya_salah", note: "At the two “Ḥayya” lines, you answer with Lā ḥawla wa lā quwwata illā billāh instead." },
+      { id: "aa_dua_after_athan", note: "When the athan ends, send ṣalawāt on the Prophet ﷺ, then say this du'a. The full athan is in the Understanding the Athan pack." },
+    ],
+  },
+  {
+    title: "Stage 2 · Your first prayer",
+    intro: "Now you know the call. These are the short pieces you say in every prayer, beginning with the du'a after wuḍūʾ.",
+    steps: [
+      { id: "dp_after_wudu", note: "Said after wuḍūʾ, the washing before prayer." },
       { id: "ps_takbir", note: "Every prayer begins with these two words. If you learn only one thing today, learn this." },
       { id: "ps_fatihah", note: "Al-Fātiḥah is recited in every unit (rakʿah) of every prayer. Take it one ayah at a time, using the Qārī and the slow speed." },
       { id: "ps_ruku", note: "A short phrase you say while bowing, in every rakʿah." },
@@ -22,7 +35,7 @@ export const START_STAGES: StartStage[] = [
     ],
   },
   {
-    title: "Stage 2 · Every day",
+    title: "Stage 3 · Every day",
     intro: "Phrases you will hear and say from your very first day with other Muslims.",
     steps: [
       { id: "rs_salam_reply", note: "You will hear “as-salāmu ʿalaykum” everywhere. The Qur'an asks us to return a greeting with a better one or the same (4:86)." },
@@ -30,21 +43,8 @@ export const START_STAGES: StartStage[] = [
       { id: "ee_in_sha_allah", note: "Said whenever you speak about something you plan to do." },
       { id: "hq_basmalah", note: "Said before eating, before reading Qur'an, and before beginning good things." },
       { id: "hq_salla_allahu_alayhi_wa_sallam", note: "Said whenever the Prophet ﷺ is mentioned. You will hear it often." },
-      { id: "dp_after_wudu", note: "Said after wuḍūʾ, the washing before prayer." },
       { id: "dp_before_sleep", note: "A short du'a to end your day." },
       { id: "dp_on_waking", note: "And its partner, to begin the next one." },
-    ],
-  },
-  {
-    title: "Stage 3 · The call to prayer (athan)",
-    intro: "Five times a day you will hear the athan. Learn what each line means, how it sounds, and what to say back.",
-    steps: [
-      { id: "at_takbir", note: "The athan opens with Allāhu akbar, four times. Listen for how the b in akbar stays short." },
-      { id: "at_shahadah", note: "The same words as your shahādah, now called out over the town." },
-      { id: "at_hayya_salah", note: "“Come to prayer”: the moment the call turns to you." },
-      { id: "aa_takbir", note: "When you hear the athan, you repeat after the mu'adhdhin. Start with Allāhu akbar." },
-      { id: "aa_hayya_salah", note: "At the two “Ḥayya” lines, you answer with Lā ḥawla wa lā quwwata illā billāh instead." },
-      { id: "aa_dua_after_athan", note: "When the athan ends, send ṣalawāt on the Prophet ﷺ, then say this du'a. The full athan is in the Understanding the Athan pack." },
     ],
   },
   {

@@ -29,7 +29,7 @@ export function StartHereView() {
         <h1 className="font-serif text-2xl font-bold text-bone">New Muslim: Start Here</h1>
         <p className="mt-2 text-sm text-sand">
           Welcome. You don&apos;t need to learn everything at once. Here are {ITEMS.length} essentials in a gentle order,
-          starting with the prayer. Go at your own pace, and come back any time.
+          starting with the call to prayer. Go at your own pace, and come back any time.
         </p>
         <p className="mt-2 text-sm text-sand">
           While you learn, you can always make du&apos;a to Allah in your own words and your own language.{" "}
