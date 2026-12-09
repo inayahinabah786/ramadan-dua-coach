@@ -56,6 +56,15 @@ Phrases that are Qur'an text have a `recitation` field (`{ surah, ayah_from, aya
 
 Set it up: create a project in the [Quran Foundation Developer Console](https://dev-console.quran.foundation/projects), then copy the production client ID and secret into `.env.local` and your Vercel project settings (see `.env.example`).
 
+### The Giving Well Du'a Library
+
+The `/library` page shows du'as from The Giving Well's own Du'a Library sheet (a tab published as CSV), alongside the practice packs, which stay exactly as they are.
+
+- Set the link in `data/dua_library.json` (`csv_url`) or the `DUA_LIBRARY_CSV_URL` environment variable.
+- The page re-reads the sheet at most once an hour, and `npm run build` refreshes `data/dua_library_snapshot.json` first. If the sheet can't be reached, the page shows the last snapshot.
+- Rules (in `src/lib/duaLibrary.mjs`): only `Verified?` exactly `Yes`; only types Du'a, Du'a (Qur'an) and Dhikr; rows with a missing Arabic, transliteration, translation or source are skipped, never filled in; a du'a already in the packs is linked to that phrase, not copied. Text is shown exactly as written in the sheet.
+- `npm run sync:duas` prints what was added, linked and skipped. `links` and `not_duplicates` in `data/dua_library.json` correct the duplicate matcher by hand.
+
 ## Judge Demo Mode
 
 The **Judge Demo** switch in the header backs up your real progress, then loads a 3-day streak and 4 mastered phrases. Switching it off restores your progress.
