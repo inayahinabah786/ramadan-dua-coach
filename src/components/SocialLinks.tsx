@@ -15,17 +15,12 @@ export const SOCIALS = [
     href: "https://www.youtube.com/@thegivingwellshop",
     path: "M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z",
   },
-  {
-    name: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61596352060598",
-    path: "M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z",
-  },
 ] as const;
 
 export function SocialLinks() {
   return (
     <nav aria-label="The Giving Well on social media" className="pt-2" data-testid="social-links">
-      <p className="text-xs text-espresso/90">Follow The Giving Well for reminders, reflections and updates on the well.</p>
+      <p className="text-xs text-espresso/90">Let your feed remind you of Allah. Follow The Giving Well for short du&apos;as and sacred knowledge, and fill your scroll with something that stays with you.</p>
       <ul className="mt-2 flex justify-center gap-3">
         {SOCIALS.map((s) => (
           <li key={s.name}>
