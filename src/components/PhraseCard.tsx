@@ -43,7 +43,10 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
   // Qur'an phrases default to the real recitation until the learner picks a voice.
   const voice: VoiceChoice = chosenVoice ?? savedVoice ?? (hasQari ? "qari" : "muslim");
   // "qari" only applies to Qur'an phrases; elsewhere it falls back to the Muslim voice.
-  const activeVoice: VoiceChoice = voice === "qari" && !hasQari ? "muslim" : voice;
+  // The athan is called by men, so those phrases only offer the Muslim voice.
+  const maleOnly = !!phrase.male_voice_only;
+  const activeVoice: VoiceChoice =
+    (voice === "qari" && !hasQari) || (voice === "muslimah" && maleOnly) ? "muslim" : voice;
 
   // Which ayah the qārī is on (null when not reciting), and a counter so only the latest play updates the card.
   const [ayah, setAyah] = useState<{ index: number; total: number } | null>(null);
@@ -189,7 +192,7 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
             [
               ...(hasQari ? [{ key: "qari", label: "Qārī" }] : []),
               { key: "muslim", label: "Muslim" },
-              { key: "muslimah", label: "Muslimah" },
+              ...(maleOnly ? [] : [{ key: "muslimah", label: "Muslimah" }]),
             ] as { key: VoiceChoice; label: string }[]
           ).map((v) => (
             <button

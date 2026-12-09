@@ -58,6 +58,8 @@ export interface Phrase {
   gender_variants: GenderVariants | null;
   call_prompt: CallPrompt | null;
   recitation?: RecitationRef | null;
+  /** Only the Muslim (male) voice is offered, e.g. for the athan itself, which is called by men. */
+  male_voice_only?: boolean;
   /** The Giving Well Du'a Library ID, for du'as that come from the library sheet. */
   dua_id?: string;
 }

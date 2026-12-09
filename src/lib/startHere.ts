@@ -36,7 +36,19 @@ export const START_STAGES: StartStage[] = [
     ],
   },
   {
-    title: "Stage 3 · Ramadan",
+    title: "Stage 3 · The call to prayer (athan)",
+    intro: "Five times a day you will hear the athan. Learn what each line means, how it sounds, and what to say back.",
+    steps: [
+      { id: "at_takbir", note: "The athan opens with Allāhu akbar, four times. Listen for how the b in akbar stays short." },
+      { id: "at_shahadah", note: "The same words as your shahādah, now called out over the town." },
+      { id: "at_hayya_salah", note: "“Come to prayer”: the moment the call turns to you." },
+      { id: "aa_takbir", note: "When you hear the athan, you repeat after the mu'adhdhin. Start with Allāhu akbar." },
+      { id: "aa_hayya_salah", note: "At the two “Ḥayya” lines, you answer with Lā ḥawla wa lā quwwata illā billāh instead." },
+      { id: "aa_dua_after_athan", note: "When the athan ends, send ṣalawāt on the Prophet ﷺ, then say this du'a. The full athan is in the Understanding the Athan pack." },
+    ],
+  },
+  {
+    title: "Stage 4 · Ramadan",
     intro: "For your fasts and the special nights.",
     steps: [
       { id: "rf_iftar", note: "Said when you break your fast at sunset." },
