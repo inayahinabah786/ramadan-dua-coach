@@ -29,6 +29,9 @@ export interface GenderVariants {
 
 export interface CallPrompt {
   text: string;
+  /** Optional wording for the practice box, e.g. for the athan instead of a greeting. */
+  intro?: string;
+  start_label?: string;
   arabic: string;
   transliteration: string;
 }

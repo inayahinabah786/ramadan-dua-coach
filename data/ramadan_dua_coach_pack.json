@@ -1318,6 +1318,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ",
             "transliteration": "Allāhu akbar, Allāhu akbar"
           }
@@ -1352,6 +1354,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
             "transliteration": "Ashhadu an lā ilāha illā Allāh"
           }
@@ -1386,6 +1390,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
             "transliteration": "Ashhadu anna Muḥammadan rasūlu Allāh"
           }
@@ -1420,6 +1426,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
             "transliteration": "Ashhadu anna Muḥammadan rasūlu Allāh"
           }
@@ -1454,6 +1462,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "حَيَّ عَلَى الصَّلَاةِ",
             "transliteration": "Ḥayya ʿalā aṣ-ṣalāh"
           }
@@ -1488,6 +1498,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "حَيَّ عَلَى الْفَلَاحِ",
             "transliteration": "Ḥayya ʿalā al-falāḥ"
           }
@@ -1522,6 +1534,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says (Fajr):",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
             "transliteration": "Aṣ-ṣalātu khayrun mina an-nawm"
           }
@@ -1551,6 +1565,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
             "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
             "transliteration": "Lā ilāha illā Allāh"
           }
@@ -1585,6 +1601,8 @@
           "gender_variants": null,
           "call_prompt": {
             "text": "The athan ends:",
+          "intro": "After the athan ends, say the du'a quietly.",
+          "start_label": "Play the athan line",
             "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
             "transliteration": "Lā ilāha illā Allāh"
           }
