@@ -113,7 +113,7 @@ export function GiveTonightCard() {
         </a>
         <p className="mt-2 text-[11px] text-espresso/80">
           The Giving Well&apos;s own campaign on LaunchGood, for the same Muslim Hands Canada well as the shares in our
-          shop. LaunchGood&apos;s own fees may apply.
+          shop. 100% of every gift goes to the well, after payment and platform fees. We keep $0.
         </p>
       </div>
     </aside>

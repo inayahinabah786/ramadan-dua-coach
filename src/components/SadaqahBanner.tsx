@@ -36,8 +36,8 @@ export function GiveButtons({ compact = false }: { compact?: boolean }) {
 export function GivingNote() {
   return (
     <p className="text-xs text-espresso/90">
-      100% goes to The Giving Well&apos;s Community Deep Water Well, built through Muslim Hands Canada, a registered
-      charity, after payment fees. We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
+      100% of every gift goes to The Giving Well&apos;s Community Deep Water Well, built through Muslim Hands Canada, a
+      registered charity, after payment and platform fees (Shopify, LaunchGood). We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
       so gifts don&apos;t get a tax receipt.{" "}
       <a
         href={LEDGER_URL}

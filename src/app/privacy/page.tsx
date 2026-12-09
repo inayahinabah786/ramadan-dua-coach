@@ -51,6 +51,14 @@ export default function PrivacyPage() {
           . The links include a tag (utm_source=dua-coach) so we can count gifts that came from the app. The app itself
           shows only the total raised, never who gave.
         </li>
+        <li>
+          <strong>LaunchGood</strong>: the app reads the public total of The Giving Well&apos;s LaunchGood campaign, and
+          the LaunchGood button opens that campaign on launchgood.com, under LaunchGood&apos;s own{" "}
+          <a href="https://www.launchgood.com/privacy" target="_blank" rel="noopener noreferrer">
+            privacy policy
+          </a>
+          . The app sends LaunchGood nothing about you.
+        </li>
       </ul>
 
       <h2>What we don&apos;t do</h2>

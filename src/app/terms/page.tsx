@@ -38,11 +38,12 @@ export default function TermsPage() {
       <ul>
         <li>
           Giving is always optional. The giving buttons open The Giving Well&apos;s store at thegivingwell.ca, where
-          payments are handled by Shopify under the store&apos;s own terms.
+          payments are handled by Shopify under the store&apos;s own terms. The LaunchGood button opens The Giving
+          Well&apos;s campaign on launchgood.com, under LaunchGood&apos;s own terms.
         </li>
         <li>
-          Gifts to the Community Deep Water Well go 100% to the well, built through Muslim Hands Canada. The Giving Well
-          keeps $0.
+          100% of every gift to the Community Deep Water Well goes to the well, built through Muslim Hands Canada, after
+          payment and platform fees (Shopify, LaunchGood). The Giving Well keeps $0.
         </li>
         <li>
           The Giving Well is not a registered charity, so gifts made through it don&apos;t come with a tax receipt.
