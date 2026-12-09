@@ -41,6 +41,12 @@ export function PracticeView({ pack }: { pack: Pack }) {
         <span aria-hidden>{pack.emoji}</span> {pack.title}
       </h1>
 
+      {pack.intro && (
+        <p data-testid="pack-intro" className="rounded-2xl bg-card p-3 text-sm text-espresso/90 ring-1 ring-gold/30">
+          {pack.intro}
+        </p>
+      )}
+
       <nav aria-label="Phrases in this pack" className="-mx-4 overflow-x-auto px-4">
         <ul className="flex gap-2 pb-1">
           {pack.phrases.map((ph, i) => {

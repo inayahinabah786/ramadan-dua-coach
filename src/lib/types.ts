@@ -73,6 +73,8 @@ export interface Pack {
   subtitle: string;
   emoji: string;
   practice_mode: PracticeMode;
+  /** Optional short note shown at the top of the pack page (e.g. who a practice is for). */
+  intro?: string;
   phrases: Phrase[];
 }
 
