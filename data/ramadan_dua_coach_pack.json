@@ -1025,6 +1025,215 @@
       ]
     },
     {
+      "id": "short_surahs",
+      "title": "Short Sūrahs for Prayer",
+      "subtitle": "Al-Kawthar and the three Quls: one to recite after al-Fātiḥah",
+      "emoji": "📖",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "gender_variants": null,
+          "call_prompt": null,
+          "delivery": "say_quietly",
+          "id": "qs_kawthar",
+          "title": "Sūrat al-Kawthar (108)",
+          "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ، فَصَلِّ لِرَبِّكَ وَانْحَرْ، إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+          "transliteration": "Innā aʿṭaynāka-l-kawthar, fa-ṣalli li-rabbika wa-nḥar, inna shāniʾaka huwa-l-abtar",
+          "meaning": "Indeed, We have granted you, [O Muḥammad], al-Kawthar. So pray to your Lord and offer sacrifice [to Him alone]. Indeed, your enemy is the one cut off.",
+          "why_it_matters": "The shortest sūrah in the Qur'an, just three verses, so it is often the first one a new Muslim learns to recite in prayer.",
+          "reflection": "Al-Kawthar is a gift, and the reply is prayer. What gift from Allah can you thank Him for in your next prayer?",
+          "source": "Qur'an 108:1–3 (Sahih International meaning, quran.com). Sūrah after al-Fātiḥah: Ṣaḥīḥ al-Bukhārī 759, Ṣaḥīḥ Muslim 451 (Abū Qatāda). Qaf: Ibn Qudāma, al-Mughnī 2/164 and al-Nawawī (quoted in Fatāwā al-Shabaka 11/6270): a sūrah after al-Fātiḥah in the first two rakʿahs is Sunnah, and the prayer is valid without it. Ḥanafī scholars class it as wājib, so ask your teacher what your school says.",
+          "key_letters": [
+            {
+              "letter": "ع",
+              "name": "ʿayn",
+              "hint": "Gentle throat squeeze in aʿṭaynāka."
+            },
+            {
+              "letter": "ط",
+              "name": "ṭāʾ",
+              "hint": "A heavy t: press the tongue tip up and raise the back of the tongue, in aʿṭaynāka."
+            },
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "A clean, breathy h made by gently squeezing the middle of the throat, in wa-nḥar."
+            }
+          ],
+          "pronunciation_tip": "Stop on a sukūn at the end of each verse: al-kawthar, wa-nḥar, al-abtar.",
+          "etiquette": {
+            "when": "While standing in the first two rakʿahs of any prayer, after al-Fātiḥah.",
+            "how": "Recite it slowly after al-Fātiḥah in the first and second rakʿah. Pause at the end of each verse."
+          },
+          "recitation": {
+            "surah": 108,
+            "ayah_from": 1,
+            "ayah_to": 3
+          }
+        },
+        {
+          "gender_variants": null,
+          "call_prompt": null,
+          "delivery": "say_quietly",
+          "id": "qs_ikhlas",
+          "title": "Sūrat al-Ikhlāṣ (112)",
+          "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ، اللَّهُ الصَّمَدُ، لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+          "transliteration": "Qul huwa-llāhu aḥad, Allāhu-ṣ-ṣamad, lam yalid wa lam yūlad, wa lam yakun lahū kufuwan aḥad",
+          "meaning": "Say, \"He is Allāh, [who is] One, Allāh, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.\"",
+          "why_it_matters": "Four verses that sum up tawḥīd, the oneness of Allah. The Prophet ﷺ said it is equal to a third of the Qur'an (al-Bukhārī 5013).",
+          "reflection": "These four verses describe who you worship. Which one do you want to hold in your heart as you pray?",
+          "source": "Qur'an 112:1–4 (Sahih International meaning, quran.com); Ṣaḥīḥ al-Bukhārī 5013 (Abū Saʿīd al-Khudrī). Sūrah after al-Fātiḥah: al-Bukhārī 759, Muslim 451. Qaf: Ibn Qudāma, al-Mughnī 2/164 and al-Nawawī (quoted in Fatāwā al-Shabaka 11/6270): a sūrah after al-Fātiḥah in the first two rakʿahs is Sunnah, and the prayer is valid without it. Ḥanafī scholars class it as wājib, so ask your teacher what your school says.",
+          "key_letters": [
+            {
+              "letter": "ق",
+              "name": "qāf",
+              "hint": "A deep q from the very back of the tongue, pressed against the soft palate, deeper than k."
+            },
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "A clean, breathy h made by gently squeezing the middle of the throat, in aḥad."
+            },
+            {
+              "letter": "ص",
+              "name": "ṣād",
+              "hint": "A heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed."
+            }
+          ],
+          "pronunciation_tip": "Make the ḥ in aḥad breathy, not a plain h, and keep the ṣ in aṣ-ṣamad heavy.",
+          "etiquette": {
+            "when": "While standing in the first two rakʿahs of any prayer, after al-Fātiḥah.",
+            "how": "Recite it slowly after al-Fātiḥah in the first and second rakʿah. Pause at the end of each verse."
+          },
+          "recitation": {
+            "surah": 112,
+            "ayah_from": 1,
+            "ayah_to": 4
+          }
+        },
+        {
+          "gender_variants": null,
+          "call_prompt": null,
+          "delivery": "say_quietly",
+          "id": "qs_asr",
+          "title": "Sūrat al-ʿAṣr (103)",
+          "arabic": "وَالْعَصْرِ، إِنَّ الْإِنسَانَ لَفِي خُسْرٍ، إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+          "transliteration": "Wal-ʿaṣr, inna-l-insāna lafī khusr, illa-lladhīna āmanū wa ʿamilu-ṣ-ṣāliḥāti wa tawāṣaw bil-ḥaqqi wa tawāṣaw biṣ-ṣabr",
+          "meaning": "By time, indeed, mankind is in loss, except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+          "why_it_matters": "Three short verses that hold a whole way of life: faith, good deeds, truth and patience.",
+          "reflection": "Who reminds you of truth and patience? Make du'a for them after you pray.",
+          "source": "Qur'an 103:1–3 (Sahih International meaning, quran.com). Sūrah after al-Fātiḥah: Ṣaḥīḥ al-Bukhārī 759, Ṣaḥīḥ Muslim 451 (Abū Qatāda). Qaf: Ibn Qudāma, al-Mughnī 2/164 and al-Nawawī (quoted in Fatāwā al-Shabaka 11/6270): a sūrah after al-Fātiḥah in the first two rakʿahs is Sunnah, and the prayer is valid without it. Ḥanafī scholars class it as wājib, so ask your teacher what your school says.",
+          "key_letters": [
+            {
+              "letter": "ع",
+              "name": "ʿayn",
+              "hint": "Gentle throat squeeze in al-ʿaṣr and ʿamilū."
+            },
+            {
+              "letter": "خ",
+              "name": "khāʾ",
+              "hint": "Soft rasp at the top of the throat, just behind the mouth, in khusr."
+            },
+            {
+              "letter": "ص",
+              "name": "ṣād",
+              "hint": "A heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed."
+            }
+          ],
+          "pronunciation_tip": "Keep ṣ heavy in al-ʿaṣr, aṣ-ṣāliḥāt and aṣ-ṣabr, and stop on a sukūn at each verse end.",
+          "etiquette": {
+            "when": "While standing in the first two rakʿahs of any prayer, after al-Fātiḥah.",
+            "how": "Recite it slowly after al-Fātiḥah in the first and second rakʿah. Pause at the end of each verse."
+          },
+          "recitation": {
+            "surah": 103,
+            "ayah_from": 1,
+            "ayah_to": 3
+          }
+        },
+        {
+          "gender_variants": null,
+          "call_prompt": null,
+          "delivery": "say_quietly",
+          "id": "qs_falaq",
+          "title": "Sūrat al-Falaq (113)",
+          "arabic": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ، مِن شَرِّ مَا خَلَقَ، وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ، وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ، وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+          "transliteration": "Qul aʿūdhu bi-rabbi-l-falaq, min sharri mā khalaq, wa min sharri ghāsiqin idhā waqab, wa min sharri-n-naffāthāti fi-l-ʿuqad, wa min sharri ḥāsidin idhā ḥasad",
+          "meaning": "Say, \"I seek refuge in the Lord of daybreak from the evil of that which He created, and from the evil of darkness when it settles, and from the evil of the blowers in knots, and from the evil of an envier when he envies.\"",
+          "why_it_matters": "The first of the two sūrahs of seeking refuge. Short verses, and a protection you can carry everywhere.",
+          "reflection": "What do you want Allah to protect you from today? Ask Him as you recite.",
+          "source": "Qur'an 113:1–5 (Sahih International meaning, quran.com). Sūrah after al-Fātiḥah: Ṣaḥīḥ al-Bukhārī 759, Ṣaḥīḥ Muslim 451 (Abū Qatāda). Qaf: Ibn Qudāma, al-Mughnī 2/164 and al-Nawawī (quoted in Fatāwā al-Shabaka 11/6270): a sūrah after al-Fātiḥah in the first two rakʿahs is Sunnah, and the prayer is valid without it. Ḥanafī scholars class it as wājib, so ask your teacher what your school says.",
+          "key_letters": [
+            {
+              "letter": "ق",
+              "name": "qāf",
+              "hint": "A deep q from the very back of the tongue, pressed against the soft palate, deeper than k, in falaq, khalaq and waqab."
+            },
+            {
+              "letter": "غ",
+              "name": "ghayn",
+              "hint": "Soft gargle at the top of the throat in ghāsiq."
+            },
+            {
+              "letter": "ث",
+              "name": "thāʾ",
+              "hint": "Tongue between the teeth, like 'th' in 'think', in an-naffāthāt."
+            }
+          ],
+          "pronunciation_tip": "Stop on a sukūn at each verse end (al-falaq, khalaq, waqab, al-ʿuqad, ḥasad) and keep the qāf deep.",
+          "etiquette": {
+            "when": "While standing in the first two rakʿahs of any prayer, after al-Fātiḥah.",
+            "how": "Recite it slowly after al-Fātiḥah in the first and second rakʿah. Pause at the end of each verse."
+          },
+          "recitation": {
+            "surah": 113,
+            "ayah_from": 1,
+            "ayah_to": 5
+          }
+        },
+        {
+          "gender_variants": null,
+          "call_prompt": null,
+          "delivery": "say_quietly",
+          "id": "qs_nas",
+          "title": "Sūrat an-Nās (114)",
+          "arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ، مَلِكِ النَّاسِ، إِلَٰهِ النَّاسِ، مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ، الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ، مِنَ الْجِنَّةِ وَالنَّاسِ",
+          "transliteration": "Qul aʿūdhu bi-rabbi-n-nās, maliki-n-nās, ilāhi-n-nās, min sharri-l-waswāsi-l-khannās, alladhī yuwaswisu fī ṣudūri-n-nās, mina-l-jinnati wa-n-nās",
+          "meaning": "Say, \"I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer, who whispers [evil] into the breasts of mankind, from among the jinn and mankind.\"",
+          "why_it_matters": "The last sūrah of the Qur'an. Every verse ends in an-nās, so it is easy to remember once you have the rhythm.",
+          "reflection": "When a doubt or a whisper comes in prayer, come back to these words and to Allah.",
+          "source": "Qur'an 114:1–6 (Sahih International meaning, quran.com). Sūrah after al-Fātiḥah: Ṣaḥīḥ al-Bukhārī 759, Ṣaḥīḥ Muslim 451 (Abū Qatāda). Qaf: Ibn Qudāma, al-Mughnī 2/164 and al-Nawawī (quoted in Fatāwā al-Shabaka 11/6270): a sūrah after al-Fātiḥah in the first two rakʿahs is Sunnah, and the prayer is valid without it. Ḥanafī scholars class it as wājib, so ask your teacher what your school says.",
+          "key_letters": [
+            {
+              "letter": "ن",
+              "name": "nūn with shaddah",
+              "hint": "Hold the doubled n in an-nās with a light nasal hum for two counts (ghunnah)."
+            },
+            {
+              "letter": "خ",
+              "name": "khāʾ",
+              "hint": "Soft rasp at the top of the throat, just behind the mouth, in al-khannās."
+            },
+            {
+              "letter": "ص",
+              "name": "ṣād",
+              "hint": "A heavy s: raise the back of the tongue toward the roof of the mouth; keep the lips relaxed, in ṣudūr."
+            }
+          ],
+          "pronunciation_tip": "Each verse ends in an-nās: stop on the s, and give the doubled n a short hum.",
+          "etiquette": {
+            "when": "While standing in the first two rakʿahs of any prayer, after al-Fātiḥah.",
+            "how": "Recite it slowly after al-Fātiḥah in the first and second rakʿah. Pause at the end of each verse."
+          },
+          "recitation": {
+            "surah": 114,
+            "ayah_from": 1,
+            "ayah_to": 6
+          }
+        }
+      ]
+    },
+    {
       "id": "understanding_athan",
       "title": "Understanding the Athan",
       "subtitle": "The call to prayer, phrase by phrase: what it means and how it sounds",

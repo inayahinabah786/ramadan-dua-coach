@@ -18,6 +18,7 @@ const SECTIONS: {
       "understanding_athan",
       "answering_athan",
       "perfecting_salah",
+      "short_surahs",
     ],
   },
   {
