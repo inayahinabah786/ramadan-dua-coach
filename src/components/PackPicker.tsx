@@ -24,7 +24,7 @@ const SECTIONS: {
   },
   {
     heading: "Everyday life",
-    packIds: ["everyday_expressions", "honorifics_quran"],
+    packIds: ["everyday_expressions", "jumuah", "honorifics_quran"],
   },
   {
     heading: "Ramadan & Eid",

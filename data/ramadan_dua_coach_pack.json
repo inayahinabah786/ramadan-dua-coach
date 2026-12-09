@@ -671,6 +671,196 @@
       ]
     },
     {
+      "id": "jumuah",
+      "title": "Jumu'ah (Friday)",
+      "subtitle": "What to say and do on the best day of the week",
+      "emoji": "🕌",
+      "practice_mode": "call_and_response",
+      "intro": "Jumu'ah prayer is required of adult Muslim men who are resident and able to attend. It isn't required of women, children, the sick or travellers, and scholars agree on this for women (Abū Dāwūd 1067; Fiqh al-Sunnah 1/302). Women prayed Jumu'ah with the Prophet ﷺ, and a sister who attends prays it in place of Ẓuhr (Fiqh al-Sunnah 1/303). Whether you go every week or now and then, these are the words for the day.",
+      "phrases": [
+        {
+          "id": "jm_reply_mubarak",
+          "title": "Replying to \"Jumu'ah Mubārak\"",
+          "arabic": "بَارَكَ اللَّهُ فِيكَ",
+          "transliteration": "Bārak Allāhu fīk",
+          "meaning": "May Allah bless you.",
+          "why_it_matters": "People will greet you this way on Friday. Your reply turns the greeting into a du'a for them.",
+          "reflection": "Friday is a weekly gift. Who could you make du'a for today?",
+          "source": "A greeting many Muslims use, not a narration from the Prophet ﷺ. Scholars differ on it: the Jordan Iftaa (fatwa 3554) permits it as a du'a, IslamQA (134741) says it isn't prescribed. Replying with a du'a is fine on every view.",
+          "key_letters": [
+            {
+              "letter": "ب",
+              "name": "bāʾ",
+              "hint": "Close the lips fully for a crisp b."
+            },
+            {
+              "letter": "ل",
+              "name": "lām (heavy in Allāh)",
+              "hint": "After a, the l in Allāh is full and deep."
+            }
+          ],
+          "pronunciation_tip": "Stretch the first a in Bārak for two counts, then keep Allāhu deep and full.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "When someone says 'Jumu'ah Mubārak' (a blessed Friday) to you, after the prayer or in a message.",
+            "how": "Reply with a du'a for them. If you'd rather not start the greeting yourself, that's fine; just reply kindly. Never greet anyone once the khuṭbah has started: save greetings for after the prayer (Fiqh al-Sunnah 1/313)."
+          },
+          "gender_variants": {
+            "prompt": "Who are you replying to?",
+            "default": "m",
+            "options": [
+              {
+                "key": "m",
+                "label": "-ka",
+                "audience": "To a brother",
+                "arabic": "بَارَكَ اللَّهُ فِيكَ",
+                "transliteration": "Bārak Allāhu fīk"
+              },
+              {
+                "key": "f",
+                "label": "-ki",
+                "audience": "To a sister",
+                "arabic": "بَارَكَ اللَّهُ فِيكِ",
+                "transliteration": "Bārak Allāhu fīk"
+              },
+              {
+                "key": "pl",
+                "label": "-kum",
+                "audience": "To a group",
+                "arabic": "بَارَكَ اللَّهُ فِيكُمْ",
+                "transliteration": "Bārak Allāhu fīkum"
+              }
+            ]
+          },
+          "call_prompt": {
+            "text": "Jumu'ah Mubārak!",
+            "arabic": "جُمُعَةٌ مُبَارَكَةٌ",
+            "transliteration": "Jumuʿatun mubārakah"
+          }
+        },
+        {
+          "id": "jm_salawat",
+          "title": "Sending ṣalawāt on Friday",
+          "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+          "transliteration": "Allāhumma ṣalli ʿalā Muḥammadin wa ʿalā āli Muḥammad",
+          "meaning": "O Allah, send Your blessings on Muḥammad and on the family of Muḥammad.",
+          "why_it_matters": "The Prophet ﷺ said: \"Among the best of your days is Friday… so send much ṣalāh on me on it, for your ṣalāh is shown to me.\"",
+          "reflection": "Send ṣalawāt between tasks today: on the way to work, while waiting, before you sleep.",
+          "source": "Sunan Abī Dāwūd 1047 (ṣaḥīḥ); Fiqh al-Sunnah 1/296–297. Wording: the opening of the ṣalawāt taught by the Prophet ﷺ (al-Bukhārī 3370). The full Durūd Ibrāhīm is in Perfecting Ṣalāh.",
+          "key_letters": [
+            {
+              "letter": "ص",
+              "name": "ṣād",
+              "hint": "A heavy s: tongue low, back of the tongue raised, mouth slightly rounded."
+            },
+            {
+              "letter": "م",
+              "name": "mīm with shaddah",
+              "hint": "Hold the doubled m in Muḥammad for a beat."
+            }
+          ],
+          "pronunciation_tip": "Make the ṣ in ṣalli heavy and full, and hold the doubled m in Muḥammad for a beat.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Many times from Thursday sunset (the night of Friday) through Friday, at home or at the masjid.",
+            "how": "There's no fixed number: say it as often as you can. Say it aloud or quietly, but keep silent while the khuṭbah is being given."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "jm_kahf_dua",
+          "title": "A du'a from Sūrat al-Kahf",
+          "arabic": "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+          "transliteration": "Rabbanā ātinā mil-ladunka raḥmatan wa hayyiʾ lanā min amrinā rashadā",
+          "meaning": "Our Lord, grant us mercy from Yourself, and make our affair right for us.",
+          "why_it_matters": "It's the du'a of the young men of the cave (18:10). The Prophet ﷺ encouraged reading Sūrat al-Kahf on Friday: \"light will shine for him till the next Friday.\"",
+          "reflection": "Read al-Kahf this Friday, and when you reach verse 10, make this du'a your own.",
+          "source": "Qur'an 18:10. Reading al-Kahf on Friday: al-Bayhaqī, Mishkāt al-Maṣābīḥ 2175 (graded ḥasan by al-Albānī); Fiqh al-Sunnah 1/297.",
+          "key_letters": [
+            {
+              "letter": "ن",
+              "name": "nūn into lām",
+              "hint": "In min ladunka the n merges into the l with no nasal sound (idghām without ghunnah): mil-ladunka."
+            },
+            {
+              "letter": "ء",
+              "name": "hamza with sukūn",
+              "hint": "A small catch in the throat at the end of hayyiʾ."
+            }
+          ],
+          "pronunciation_tip": "Say mil-ladunka: let the n of min disappear into the l, with no humming. Stop on rashadā with a long ā.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Any time on Friday or Thursday night, and especially when you read Sūrat al-Kahf.",
+            "how": "The reward mentioned is for reading the whole sūrah; this card helps you learn one du'a from it. If you read al-Kahf in the masjid, read quietly so you don't disturb others (Fiqh al-Sunnah 1/298)."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "jm_hour_dua",
+          "title": "A du'a for the hour of acceptance",
+          "arabic": "اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+          "transliteration": "Allāhumma rabbanā ātinā fi-d-dunyā ḥasanatan wa fi-l-ākhirati ḥasanatan wa qinā ʿadhāba-n-nār",
+          "meaning": "O Allah, our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+          "why_it_matters": "The Prophet ﷺ said there is an hour on Friday: a Muslim who meets it and asks Allah for something, Allah gives it. This was the du'a he made most often.",
+          "reflection": "Set a reminder for the last hour before Maghrib this Friday. What will you ask for?",
+          "source": "The hour: al-Bukhārī 935; \"seek it in the last hour after ʿAṣr\": Sunan Abī Dāwūd 1048 (ṣaḥīḥ); Fiqh al-Sunnah 1/296. The du'a: al-Bukhārī 6389.",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "A clean, breathy h from the middle of the throat in ḥasanatan."
+            },
+            {
+              "letter": "ق",
+              "name": "qāf",
+              "hint": "A deep q from the very back of the tongue against the soft palate, deeper than k."
+            }
+          ],
+          "pronunciation_tip": "Keep the ḥ in ḥasanatan breathy, and make the q in qinā from the very back of the tongue.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Through Friday, and especially in the last hour after ʿAṣr, before Maghrib. You can be at home, at work or at the masjid.",
+            "how": "Any du'a, in any language, is welcome. This one asks for all the good of both worlds, so it's a good one to know by heart."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "jm_enter_masjid",
+          "title": "Entering the masjid",
+          "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+          "transliteration": "Allāhumma-ftaḥ lī abwāba raḥmatik",
+          "meaning": "O Allah, open for me the doors of Your mercy.",
+          "why_it_matters": "The Prophet ﷺ taught this for stepping into the masjid. On Friday it's how you arrive for Jumu'ah.",
+          "reflection": "As you step in, leave the week's worries at the door and walk into His mercy.",
+          "source": "Ṣaḥīḥ Muslim 713. Friday etiquette: al-Bukhārī 880, 881 and 934; Muslim 443 and 875; Fiqh al-Sunnah 1/298–299, 1/313.",
+          "key_letters": [
+            {
+              "letter": "ف",
+              "name": "fāʾ",
+              "hint": "Top teeth lightly on the lower lip."
+            },
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "Breathy ḥ in iftaḥ and raḥmatik, from the middle of the throat."
+            }
+          ],
+          "pronunciation_tip": "Join Allāhumma straight into fta-ḥ (the i of iftaḥ drops), and keep both ḥ sounds breathy.",
+          "delivery": "before_stepping_in",
+          "etiquette": {
+            "when": "As you enter the masjid, right foot first. Come early: the earlier you arrive, the greater the reward. Ghusl, clean clothes and siwāk are sunnah for everyone who attends; perfume is for brothers, as sisters going to the masjid don't wear it.",
+            "how": "Pray two rak'ahs when you arrive, even if the khuṭbah has started. Once the khuṭbah starts, stay silent: even telling someone \"be quiet\" counts as idle talk."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
+    },
+    {
       "id": "honorifics_quran",
       "title": "Honorifics & Qur'an Etiquette",
       "subtitle": "Honoring Allah, the Prophet ﷺ, the Companions, and reciting Qur'an",
