@@ -2,7 +2,10 @@ import "server-only";
 import packData from "../../data/ramadan_dua_coach_pack.json";
 import config from "../../data/dua_library.json";
 import snapshot from "../../data/dua_library_snapshot.json";
+import practice from "../../data/dua_library_practice.json";
 import { buildLibrary } from "./duaLibrary.mjs";
+import { DUA_LIBRARY_NAME } from "./packs";
+import type { Delivery, KeyLetter, Pack, Phrase } from "./types";
 
 export interface LibraryDua {
   duaId: string;
@@ -65,4 +68,68 @@ export async function getLibrary(): Promise<Library> {
     console.warn(`[dua-library] Using snapshot: ${(err as Error).message}`);
     return fromSnapshot();
   }
+}
+
+interface PracticeNote {
+  title: string;
+  why_it_matters?: string;
+  key_letters: KeyLetter[];
+  pronunciation_tip: string;
+  delivery: Delivery;
+  etiquette: { when: string; how: string };
+}
+
+const notes = practice.notes as Record<string, PracticeNote>;
+
+export const LIBRARY_PACK_ID = "from_the_giving_well";
+export const libraryPhraseId = (duaId: string) => `gw_${duaId}`;
+
+/**
+ * Library du'as that have practice notes in data/dua_library_practice.json, as a practice pack.
+ * The Arabic, transliteration, translation and source are the sheet's, unchanged.
+ */
+export function toPracticePack(duas: LibraryDua[]): { pack: Pack; readOnly: LibraryDua[] } {
+  const phrases: Phrase[] = [];
+  const readOnly: LibraryDua[] = [];
+  for (const d of duas) {
+    const n = notes[d.duaId];
+    if (!n) {
+      readOnly.push(d);
+      continue;
+    }
+    phrases.push({
+      id: libraryPhraseId(d.duaId),
+      dua_id: d.duaId,
+      title: n.title,
+      arabic: d.arabic,
+      transliteration: d.transliteration,
+      meaning: d.translation,
+      source: d.source,
+      why_it_matters: n.why_it_matters,
+      key_letters: n.key_letters,
+      pronunciation_tip: n.pronunciation_tip,
+      delivery: n.delivery,
+      etiquette: n.etiquette,
+      gender_variants: null,
+      call_prompt: null,
+    });
+  }
+  return {
+    pack: {
+      id: LIBRARY_PACK_ID,
+      title: DUA_LIBRARY_NAME,
+      subtitle: "The du'as we share on Instagram, TikTok and YouTube Shorts.",
+      emoji: "💧",
+      practice_mode: "listen_and_repeat",
+      phrases,
+    },
+    readOnly,
+  };
+}
+
+/** True if this id is a practice card in the library pack right now (used to guard /api/evaluate). */
+export async function isLibraryPhrase(id: string): Promise<boolean> {
+  if (!id.startsWith("gw_")) return false;
+  const { duas } = await getLibrary();
+  return toPracticePack(duas).pack.phrases.some((p) => p.id === id);
 }

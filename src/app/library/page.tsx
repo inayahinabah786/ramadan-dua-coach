@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getLibrary } from "@/lib/duaLibrary.server";
+import { PracticeView } from "@/components/PracticeView";
+import { getLibrary, toPracticePack } from "@/lib/duaLibrary.server";
 import { DUA_LIBRARY_NAME, getPhrase } from "@/lib/packs";
 
 // Re-read The Giving Well's Du'a Library sheet at most once an hour (matches refresh_minutes in data/dua_library.json).
@@ -13,12 +14,16 @@ export const metadata: Metadata = {
 
 export default async function LibraryPage() {
   const { duas, links } = await getLibrary();
+  const { pack, readOnly } = toPracticePack(duas);
   const linked = links
     .map((l) => ({ ...l, phrase: getPhrase(l.phraseId) }))
     .filter((l) => l.phrase && l.packId);
 
   return (
     <div className="space-y-6" data-testid="dua-library">
+      {pack.phrases.length > 0 ? (
+        <PracticeView pack={pack} />
+      ) : (
       <section className="rounded-3xl bg-gradient-to-br from-forest-soft to-forest-deep p-6 text-bone shadow-lg ring-1 ring-gold/50">
         <h1 className="font-serif text-2xl font-bold text-bone">{DUA_LIBRARY_NAME}</h1>
         <p className="mt-2 text-sm text-sand">
@@ -26,14 +31,17 @@ export default async function LibraryPage() {
           come back to them whenever your heart needs them. Each one is checked against its source before it is added.
         </p>
       </section>
+      )}
 
-      {duas.length === 0 ? (
-        <p className="rounded-2xl bg-card p-4 text-sm text-espresso/90 ring-1 ring-gold/30">
-          New du&apos;as from our library will appear here soon, in shā&apos; Allāh.
-        </p>
+      {readOnly.length === 0 ? (
+        duas.length === 0 && (
+          <p className="rounded-2xl bg-card p-4 text-sm text-espresso/90 ring-1 ring-gold/30">
+            New du&apos;as from our library will appear here soon, in shā&apos; Allāh.
+          </p>
+        )
       ) : (
         <ul className="space-y-4">
-          {duas.map((d) => (
+          {readOnly.map((d) => (
             <li
               key={d.duaId}
               id={d.duaId}

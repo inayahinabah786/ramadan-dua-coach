@@ -63,6 +63,7 @@ The `/library` page shows du'as from The Giving Well's own Du'a Library sheet (a
 - Set the link in `data/dua_library.json` (`csv_url`) or the `DUA_LIBRARY_CSV_URL` environment variable.
 - The page re-reads the sheet at most once an hour, and `npm run build` refreshes `data/dua_library_snapshot.json` first. If the sheet can't be reached, the page shows the last snapshot.
 - Rules (in `src/lib/duaLibrary.mjs`): only `Verified?` exactly `Yes`; only types Du'a, Du'a (Qur'an) and Dhikr; rows with a missing Arabic, transliteration, translation or source are skipped, never filled in; a du'a already in the packs is linked to that phrase, not copied. Text is shown exactly as written in the sheet.
+- Du'as with notes in `data/dua_library_practice.json` (title, letters to listen for, tip, when and how, keyed by Du'a ID) become practice cards with the AI coach; the rest show as reading cards. Each tip lists its source there.
 - `npm run sync:duas` prints what was added, linked and skipped. `links` and `not_duplicates` in `data/dua_library.json` correct the duplicate matcher by hand.
 
 ## Judge Demo Mode
