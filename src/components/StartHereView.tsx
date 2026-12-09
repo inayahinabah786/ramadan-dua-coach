@@ -5,6 +5,7 @@ import { useState } from "react";
 import { getPackForPhrase, getPhrase } from "@/lib/packs";
 import { useProgress } from "@/lib/progress";
 import { START_STAGES } from "@/lib/startHere";
+import { PrayerAtAGlance } from "./PrayerAtAGlance";
 import { PhraseStepper, type StepItem } from "./PhraseStepper";
 
 const ITEMS: StepItem[] = START_STAGES.flatMap((stage) =>
@@ -29,7 +30,7 @@ export function StartHereView() {
         <h1 className="font-serif text-2xl font-bold text-bone">New Muslim: Start Here</h1>
         <p className="mt-2 text-sm text-sand">
           Welcome. You don&apos;t need to learn everything at once. Here are {ITEMS.length} essentials in a gentle order,
-          starting with the call to prayer. Go at your own pace, and come back any time.
+          starting with the shahādah. Go at your own pace, and come back any time.
         </p>
         <p className="mt-2 text-sm text-sand">
           While you learn, you can always make du&apos;a to Allah in your own words and your own language.{" "}
@@ -55,6 +56,7 @@ export function StartHereView() {
               <li key={stage.title} className="rounded-2xl bg-card p-4 ring-1 ring-gold/30">
                 <h2 className="font-serif text-base font-semibold text-forest">{stage.title}</h2>
                 <p className="text-sm text-espresso/90">{stage.intro}</p>
+                {stage.guide === "prayer" && <PrayerAtAGlance />}
                 <ul className="mt-2 space-y-1 text-sm">
                   {stage.steps.map(({ id }) => {
                     const phrase = getPhrase(id);

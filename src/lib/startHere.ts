@@ -5,10 +5,21 @@
 export interface StartStage {
   title: string;
   intro: string;
+  /** Optional extra card shown under the intro, e.g. "prayer" for the rakʿah counts and Fajr walk-through. */
+  guide?: "prayer";
   steps: { id: string; note: string }[];
 }
 
 export const START_STAGES: StartStage[] = [
+  {
+    title: "Stage 0 · The shahādah",
+    intro: "The testimony of faith, at the heart of Islam. Listen and learn how the words sound, one half at a time.",
+    steps: [
+      { id: "sh_first", note: "The first half: there is no god but Allah." },
+      { id: "sh_second", note: "The second half: Muhammad ﷺ is the Messenger of Allah." },
+      { id: "sh_full", note: "Both halves together. Saying them sincerely, believing them in your heart, is how a person becomes Muslim, whenever your heart is ready." },
+    ],
+  },
   {
     title: "Stage 1 · The call to prayer (athan)",
     intro: "Five times a day you will hear the athan. Learn what each line means, how it sounds, and what to say back.",
@@ -24,10 +35,12 @@ export const START_STAGES: StartStage[] = [
   {
     title: "Stage 2 · Your first prayer",
     intro: "Now you know the call. These are the short pieces you say in every prayer, beginning with the du'a after wuḍūʾ.",
+    guide: "prayer",
     steps: [
       { id: "dp_after_wudu", note: "Said after wuḍūʾ, the washing before prayer." },
       { id: "ps_takbir", note: "Every prayer begins with these two words. If you learn only one thing today, learn this." },
       { id: "ps_fatihah", note: "Al-Fātiḥah is recited in every unit (rakʿah) of every prayer. Take it one ayah at a time, using the Qārī and the slow speed." },
+      { id: "qs_kawthar", note: "After al-Fātiḥah, in the first two rakʿahs, recite a short sūrah. Al-Kawthar is the shortest. Al-Ikhlāṣ, al-Falaq and an-Nās are in the Short Sūrahs pack if you'd like another." },
       { id: "ps_ruku", note: "A short phrase you say while bowing, in every rakʿah." },
       { id: "ps_sujud", note: "Almost the same words as rukūʿ, with one word changed. You say it with your forehead on the ground." },
       { id: "ps_tashahhud", note: "Said while sitting near the end of the prayer. It is longer, so practise it in parts." },
