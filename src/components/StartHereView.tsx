@@ -5,6 +5,7 @@ import { useState } from "react";
 import { getPackForPhrase, getPhrase } from "@/lib/packs";
 import { useProgress } from "@/lib/progress";
 import { START_STAGES } from "@/lib/startHere";
+import { PrayerAtAGlance } from "./PrayerAtAGlance";
 import { PhraseStepper, type StepItem } from "./PhraseStepper";
 
 const ITEMS: StepItem[] = START_STAGES.flatMap((stage) =>
@@ -55,6 +56,7 @@ export function StartHereView() {
               <li key={stage.title} className="rounded-2xl bg-card p-4 ring-1 ring-gold/30">
                 <h2 className="font-serif text-base font-semibold text-forest">{stage.title}</h2>
                 <p className="text-sm text-espresso/90">{stage.intro}</p>
+                {stage.guide === "prayer" && <PrayerAtAGlance />}
                 <ul className="mt-2 space-y-1 text-sm">
                   {stage.steps.map(({ id }) => {
                     const phrase = getPhrase(id);

@@ -66,7 +66,7 @@ export function Feedback({
       )}
       {mode === "mock" && (
         <p className="text-[11px] text-espresso/70" data-testid="mock-note">
-          Practice coach (mock mode). Add an API key for real listening feedback.
+          Practice mode: this tip is general. Your recording wasn&apos;t checked, so it doesn&apos;t count toward mastery.
         </p>
       )}
     </div>
