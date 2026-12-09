@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/sync-dua-library.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "sync:duas": "node scripts/sync-dua-library.mjs"
   },
   "dependencies": {
     "next": "16.5.0",

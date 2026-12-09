@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { packs } from "@/lib/packs";
+import { DUA_LIBRARY_NAME, packs } from "@/lib/packs";
 import { useProgress } from "@/lib/progress";
 
 export function PackPicker() {
@@ -60,6 +60,21 @@ export function PackPicker() {
             </li>
           );
         })}
+        <li>
+          <Link
+            href="/library"
+            data-testid="pack-dua-library"
+            className="block rounded-2xl bg-card p-4 shadow-sm ring-1 ring-gold/30 transition hover:shadow-md hover:ring-gold focus-visible:outline-2 focus-visible:outline-gold"
+          >
+            <div className="flex items-start gap-3">
+              <span aria-hidden className="text-3xl">💧</span>
+              <div className="min-w-0 flex-1">
+                <h3 className="font-semibold">{DUA_LIBRARY_NAME}</h3>
+                <p className="text-sm text-espresso/90">The du&apos;as we share on Instagram, TikTok and YouTube Shorts.</p>
+              </div>
+            </div>
+          </Link>
+        </li>
       </ul>
       {(progress.mastered.length > 0 || progress.streak > 0) && !progress.demoMode && (
         <button type="button" onClick={resetProgress} className="text-xs text-espresso/80 underline">

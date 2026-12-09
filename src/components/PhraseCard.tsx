@@ -107,7 +107,11 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
   };
 
   return (
-    <article className="rounded-3xl bg-card p-5 shadow-sm ring-1 ring-gold/30" data-testid="phrase-card">
+    <article
+      className="rounded-3xl bg-card p-5 shadow-sm ring-1 ring-gold/30"
+      data-testid="phrase-card"
+      data-dua-id={phrase.dua_id}
+    >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-base font-semibold text-ink">{phrase.title}</h2>
         <div className="flex items-center gap-2">
@@ -164,6 +168,14 @@ export function PhraseCard({ phrase, arabic, transliteration, variantKey, onVari
         {transliteration}
       </p>
       <p className="mt-2 text-center text-sm text-espresso/90">“{phrase.meaning}”</p>
+      {phrase.dua_id && (
+        <div className="mt-2 text-center text-xs text-espresso/80" data-testid="library-source">
+          <p>
+            <span className="font-semibold">Source:</span> {phrase.source}
+          </p>
+          <p className="mt-0.5 text-[11px] text-espresso/70">As shared on The Giving Well</p>
+        </div>
+      )}
 
       <div className="mt-5 flex items-center justify-between gap-2">
         <span className="text-xs font-medium text-espresso/80">Voice</span>

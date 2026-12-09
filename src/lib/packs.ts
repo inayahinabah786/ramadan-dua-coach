@@ -16,6 +16,9 @@ export function getPhrase(id: string): Phrase | undefined {
   return undefined;
 }
 
+/** Name of the pack that shows The Giving Well Du'a Library (/library). */
+export const DUA_LIBRARY_NAME = "From The Giving Well";
+
 export const allPhraseIds = packs.flatMap((p) => p.phrases.map((ph) => ph.id));
 
 export const DELIVERY_LABELS: Record<Delivery, { label: string; icon: string; className: string }> = {

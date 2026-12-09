@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { coachMode, evaluateWithGemini, evaluateWithOpenAI, mockFeedback } from "@/lib/coach.server";
 import { getPhrase } from "@/lib/packs";
+import { isLibraryPhrase } from "@/lib/duaLibrary.server";
 import type { EvaluatePayload, EvaluateResponse } from "@/lib/types";
 
 export const runtime = "nodejs";
@@ -35,7 +36,11 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "'payload' is not valid JSON." }, { status: 400 });
   }
   // Only coach phrases that exist in the pack, so the endpoint can't be used as a general AI proxy.
-  if (!payload?.phraseId || !getPhrase(payload.phraseId) || typeof payload.arabic !== "string") {
+  if (
+    !payload?.phraseId ||
+    typeof payload.arabic !== "string" ||
+    !(getPhrase(payload.phraseId) || (await isLibraryPhrase(payload.phraseId)))
+  ) {
     return NextResponse.json({ error: "Unknown phrase." }, { status: 400 });
   }
 
