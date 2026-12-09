@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getPhrase } from "@/lib/packs";
+import { ShahadahListen } from "@/components/ShahadahListen";
 
 /** Homepage card: the shahādah, front and centre, for anyone exploring Islam or newly Muslim. */
 export function ShahadahCard() {
@@ -20,6 +21,7 @@ export function ShahadahCard() {
       </p>
       <p className="mt-2 text-sm italic text-espresso">{full.transliteration}</p>
       <p className="mt-1 text-sm text-espresso/90">{full.meaning}</p>
+      <ShahadahListen arabic={full.arabic} />
       <p className="mt-3 text-sm text-espresso/90">
         These are the words at the heart of Islam. Whether you are exploring Islam, preparing to say them, or have said
         them already, you&apos;re welcome to listen and learn how they sound, one word at a time.
@@ -35,7 +37,7 @@ export function ShahadahCard() {
         data-testid="shahadah-learn"
         className="mt-4 block w-full rounded-xl bg-forest py-3 text-center text-sm font-semibold text-bone ring-1 ring-gold/60 hover:bg-forest-deep"
       >
-        Listen and learn the words
+        Practise the shahādah, word by word
       </Link>
     </section>
   );

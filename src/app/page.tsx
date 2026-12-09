@@ -5,6 +5,7 @@ import { ShahadahCard } from "@/components/ShahadahCard";
 export default function Home() {
   return (
     <div className="space-y-6">
+      <ShahadahCard />
       <section className="rounded-3xl bg-gradient-to-br from-forest-soft to-forest-deep p-6 text-bone shadow-lg ring-1 ring-gold/50">
         <p className="font-arabic text-3xl text-gold" dir="rtl" lang="ar">
           رَمَضَانُ كَرِيمٌ
@@ -19,7 +20,6 @@ export default function Home() {
           heart drawing closer to Allah ﷻ.
         </p>
       </section>
-      <ShahadahCard />
       <Link
         href="/start"
         data-testid="start-here-link"
