@@ -1,8 +1,26 @@
-# Ramadan Du'a & Greetings Coach (MVP)
+# The Giving Well Du'a & Greetings Coach
 
 A mobile-first web app for reverts and solo Muslim learners to practice Ramadan du'as and community greetings **out loud**, with warm, one-tip-at-a-time pronunciation coaching.
 
 Built with Next.js (App Router), TypeScript and Tailwind CSS. No login: progress, mastered phrases and the daily streak live in `localStorage`.
+
+## Ramadan Buildathon 2026
+
+- **Live app:** https://ramadan-dua-coach.vercel.app
+- **Who it's for:** new Muslims, reverts and anyone learning alone who feels shy saying du'as and greetings out loud. They can listen to a native voice or a Qārī, slow it down, record themselves, and get one gentle tip at a time. Every phrase shows its source.
+- **Why:** many new Muslims learn from screenshots and transliteration, with no one to hear them. The app gives them a private, judgment-free place to practise, and every gift goes to a community water well (sadaqah jariyah).
+- **For judges:** there is no login. Turn on **Judge Demo** in the header to pre-fill progress and see the seasonal features (last ten nights, Eid, the giving cards) outside Ramadan. Recording needs microphone permission in the browser.
+- **Built during build week:** the first commit is 7 Dec 2026, 05:04 Pacific, after the 6 Dec 10 PM Pacific start.
+
+### Tools we used
+
+- **Claude Code** (Anthropic) to write and test the code, and to check sources
+- **Next.js, TypeScript, Tailwind CSS**, hosted on **Vercel**
+- **Google Gemini** (`gemini-2.5-flash`) listens to recordings and gives feedback; **OpenAI** (`gpt-4o-transcribe`, `gpt-4o-mini`) is the fallback
+- **ElevenLabs** (`eleven_multilingual_v2`) for the Muslim and Muslimah voices
+- **Quran Foundation Content API** for Mishari al-ʿAfāsī's recitation of Qur'an phrases
+- **Qaf** (qaf.ai) and quran.ai to check every Arabic text and source against classical books
+- **LaunchGood API** and **Shopify** for the Community Well giving links and totals
 
 ## Quick start
 
@@ -36,6 +54,10 @@ All packs and phrases live in [`data/ramadan_dua_coach_pack.json`](data/ramadan_
 - **Ramadan, Fasting & Night of Power** (5): new crescent, "Innī ṣāʾim", iftar du'a, thanking an iftar host, Laylat al-Qadr du'a
 - **Ramadan & Eid Socials** (6, call-and-response): Ramadan Mubārak / Karīm replies, Taqabbal Allāhu minnā wa minkum, Kull ʿām wa antum bi-khayr, full salām reply, "wa iyyāk"
 - **Daily Purity & Sleep** (5): entering/leaving the washroom, after wuḍūʾ, before sleep, on waking
+- **Everyday Expressions** (5): In shāʾ Allāh, Alḥamdulillāh, Astaghfirullāh, Mā shāʾ Allāh, Allāhumma bārik
+- **Honorifics & Qur'an Etiquette** (6) and **Perfecting Ṣalāh** (13), step by step
+
+Plus a **New Muslim: Start Here** path (`/start`), **Favourites & revision** with spaced review (`/review`), and an **FAQ** for new Muslims (`/faq`).
 
 Every phrase lists its hadith or usage source. **Please have a qualified teacher review the Arabic and sources before launch.**
 
