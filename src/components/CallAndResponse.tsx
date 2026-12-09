@@ -57,7 +57,7 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
         <h2 id="cr-h" className="font-semibold">
           Call &amp; response
         </h2>
-        <p className="text-sm text-espresso/90">Someone greets you. After the countdown, reply out loud.</p>
+        <p className="text-sm text-espresso/90">{call.intro ?? "Someone greets you. After the countdown, reply out loud."}</p>
       </div>
 
       <div
@@ -82,7 +82,7 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
             data-testid="start-call"
             className="rounded-2xl bg-forest px-6 py-4 text-base font-bold text-bone shadow-lg ring-1 ring-gold hover:bg-forest-deep"
           >
-            {stage === "ready" ? "▶ Start greeting" : "↻ Try again"}
+            {stage === "ready" ? `▶ ${call.start_label ?? "Start greeting"}` : "↻ Try again"}
           </button>
         ) : stage === "calling" ? (
           <p className="text-lg font-semibold text-gold-ink">🗣️ Listen…</p>

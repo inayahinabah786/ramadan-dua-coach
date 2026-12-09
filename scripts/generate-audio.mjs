@@ -59,6 +59,9 @@ async function main() {
   for (const group of pack.packs) {
     if (process.env.PACK_ID && group.id !== process.env.PACK_ID) continue;
     for (const phrase of group.phrases) {
+      if (process.env.PHRASE_PREFIX && !phrase.id.startsWith(process.env.PHRASE_PREFIX)) continue;
+      // The athan is called by men: no Muslimah recording for those phrases.
+      if (SUBDIR === "muslimah" && phrase.male_voice_only) continue;
       if (process.env.CALL_ONLY === "true") {
         if (phrase.call_prompt?.arabic) {
           jobs.push({

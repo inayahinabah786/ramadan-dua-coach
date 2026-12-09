@@ -1023,6 +1023,591 @@
           "call_prompt": null
         }
       ]
+    },
+    {
+      "id": "understanding_athan",
+      "title": "Understanding the Athan",
+      "subtitle": "The call to prayer, phrase by phrase: what it means and how it sounds",
+      "emoji": "🕌",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "at_takbir",
+          "title": "1. Allāhu akbar (said 4 times)",
+          "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ",
+          "transliteration": "Allāhu akbar, Allāhu akbar",
+          "meaning": "Allah is the Greatest, Allah is the Greatest.",
+          "why_it_matters": "The athan opens by putting Allah above everything you are busy with right now: work, sleep, your phone.",
+          "reflection": "What are you in the middle of when you hear this? Allah is greater than it.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ل",
+              "name": "lām (heavy in Allāh)",
+              "hint": "After a or u, the l in Allāh is full and deep."
+            },
+            {
+              "letter": "ب",
+              "name": "bāʾ in akbar",
+              "hint": "Short and crisp. Never stretch it into “akbār”."
+            }
+          ],
+          "pronunciation_tip": "Keep the b in akbar short. Stretching it to “akbār” changes the word, so the classical books warn mu'adhdhins about it. Don't stretch the first A of Allāh into “Āllāh” either.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "The athan begins with this pair, said twice (four times in all).",
+            "how": "The mu'adhdhin says it in two pairs, unhurried, with a short pause between them (Fiqh al-Sunnah 1/117). Listen once, then say one pair with the slow speed."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_shahadah",
+          "title": "2. The testimony of tawḥīd (said twice)",
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+          "transliteration": "Ashhadu an lā ilāha illā Allāh",
+          "meaning": "I bear witness that there is no god but Allah.",
+          "why_it_matters": "The same words a new Muslim says to enter Islam. Five times a day, the athan repeats them over the whole town.",
+          "reflection": "These are the words of your shahādah. Hear them as a reminder of the day you said them.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ش",
+              "name": "shīn",
+              "hint": "A soft sh, like in “shop”."
+            },
+            {
+              "letter": "ه",
+              "name": "hāʾ in ilāha",
+              "hint": "A light breathy h. Don't stop on it."
+            }
+          ],
+          "pronunciation_tip": "Don't stretch the A at the start of Ashhadu: a long “Āshhadu” turns it into a question. Say “lā ilāha illā Allāh” in one breath, without stopping after ilāha.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Second in the athan, said twice.",
+            "how": "Say it as one flowing statement. If you need a breath, take it before you start, not after “lā ilāha”."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_risalah",
+          "title": "3. The testimony of the Messenger (said twice)",
+          "arabic": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+          "transliteration": "Ashhadu anna Muḥammadan rasūlu Allāh",
+          "meaning": "I bear witness that Muhammad is the Messenger of Allah.",
+          "why_it_matters": "The second half of the shahādah: you follow Allah's guidance as the Prophet ﷺ brought it.",
+          "reflection": "Send a quiet ṣalawāt on the Prophet ﷺ each time you hear his name.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "A clean breathy ḥ from the middle of the throat in Muḥammad."
+            },
+            {
+              "letter": "ر",
+              "name": "rāʾ",
+              "hint": "A single light tap of the tongue."
+            }
+          ],
+          "pronunciation_tip": "The n sound at the end of Muḥammadan blends into the r: say “Muḥammadar-rasūl”, not “Muḥammadan rasūl”. The books on the athan point this out.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Third in the athan, said twice.",
+            "how": "Hold the double m in Muḥammad for a moment, then glide into rasūlu Allāh."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_hayya_salah",
+          "title": "4. Come to prayer (said twice)",
+          "arabic": "حَيَّ عَلَى الصَّلَاةِ",
+          "transliteration": "Ḥayya ʿalā aṣ-ṣalāh",
+          "meaning": "Come to the prayer.",
+          "why_it_matters": "Now the call turns to you: it is an invitation by name to stop and pray.",
+          "reflection": "Where will you pray this time? Picture getting up as soon as you hear this.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "Breathy ḥ from the throat, not an English h."
+            },
+            {
+              "letter": "ص",
+              "name": "ṣād",
+              "hint": "Heavy s with the back of the tongue raised."
+            }
+          ],
+          "pronunciation_tip": "Say the final h of aṣ-ṣalāh clearly. Without it the word changes meaning, so the classical books warn against dropping it. Keep the yy in Ḥayya doubled but short.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "After the two testimonies, said twice. The mu'adhdhin turns his head to the right for it (Fiqh al-Sunnah 1/117).",
+            "how": "Stop on aṣ-ṣalāh with a soft h at the end."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_hayya_falah",
+          "title": "5. Come to success (said twice)",
+          "arabic": "حَيَّ عَلَى الْفَلَاحِ",
+          "transliteration": "Ḥayya ʿalā al-falāḥ",
+          "meaning": "Come to success.",
+          "why_it_matters": "The prayer is called success (falāḥ): what you gain from it lasts beyond this world.",
+          "reflection": "What does success mean to you today? The athan offers a definition five times a day.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ع",
+              "name": "ʿayn",
+              "hint": "A tight sound from the middle of the throat in ʿalā."
+            },
+            {
+              "letter": "ح",
+              "name": "ḥāʾ (final)",
+              "hint": "End on a clear breathy ḥ."
+            }
+          ],
+          "pronunciation_tip": "End al-falāḥ on a clear ḥ. Dropping it changes the word, as the classical books note. Keep the ʿayn in ʿalā light but present.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "After “Come to prayer”, said twice. The mu'adhdhin turns his head to the left for it (Fiqh al-Sunnah 1/117).",
+            "how": "Let the ā in falāḥ be a steady two counts, then finish with the ḥ."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_fajr",
+          "title": "6. Prayer is better than sleep (Fajr only, twice)",
+          "arabic": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
+          "transliteration": "Aṣ-ṣalātu khayrun mina an-nawm",
+          "meaning": "Prayer is better than sleep.",
+          "why_it_matters": "Added only in the dawn (Fajr) athan, when getting out of bed is the hardest part.",
+          "reflection": "Next Fajr, let this sentence be what gets you up.",
+          "source": "Sunan Abī Dāwūd 500 (Abū Maḥdhūrah; ṣaḥīḥ per al-Albānī), Sunan an-Nasāʾī 647; Fiqh al-Sunnah 1/113: said after the two Ḥayya lines, and only in the Fajr athan",
+          "key_letters": [
+            {
+              "letter": "خ",
+              "name": "khāʾ",
+              "hint": "A rough kh like clearing the throat gently."
+            },
+            {
+              "letter": "ن",
+              "name": "nūn",
+              "hint": "The nūn of khayrun merges into the m of mina."
+            }
+          ],
+          "pronunciation_tip": "Say khayrun mina as “khayrum-mina”: the n blends into the m. Keep the kh rough and the ṣ heavy.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "In the Fajr athan only, after “Come to success”.",
+            "how": "Said twice, then the athan continues with the closing takbīr."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_closing_takbir",
+          "title": "7. Allāhu akbar (twice, near the end)",
+          "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ",
+          "transliteration": "Allāhu akbar, Allāhu akbar",
+          "meaning": "Allah is the Greatest, Allah is the Greatest.",
+          "why_it_matters": "The athan closes the way it opened, with Allah's greatness.",
+          "reflection": "Begin and end your own day the same way.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ل",
+              "name": "lām (heavy in Allāh)",
+              "hint": "After a or u, the l in Allāh is full and deep."
+            },
+            {
+              "letter": "ب",
+              "name": "bāʾ in akbar",
+              "hint": "Short and crisp, never “akbār”."
+            }
+          ],
+          "pronunciation_tip": "Same as the opening: keep the b of akbar short and the l of Allāh deep.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Near the end of the athan, one pair (twice).",
+            "how": "Said once as a pair, without the opening's repetition."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        },
+        {
+          "id": "at_tahlil",
+          "title": "8. Lā ilāha illā Allāh (once, to close)",
+          "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+          "transliteration": "Lā ilāha illā Allāh",
+          "meaning": "There is no god but Allah.",
+          "why_it_matters": "The last words of the athan are the heart of Islam, said once.",
+          "reflection": "If these were the last words you heard today, would they be enough? They are the best words.",
+          "source": "Sunan Abī Dāwūd 499 (ʿAbdullāh ibn Zayd; ḥasan ṣaḥīḥ), Jāmiʿ at-Tirmidhī 189; Fiqh al-Sunnah (Sayyid Sābiq) 1/111–117; Pronunciation: al-Ḥaṭṭāb, Mawāhib al-Jalīl 1/438, citing al-Qarāfī (qaf.ai/passages/9be1d23f-2a52-5b69-bf4c-fe660f40f283)",
+          "key_letters": [
+            {
+              "letter": "ل",
+              "name": "lām",
+              "hint": "Light l in lā and illā, heavy in Allāh."
+            },
+            {
+              "letter": "ه",
+              "name": "hāʾ",
+              "hint": "End on a soft h in Allāh."
+            }
+          ],
+          "pronunciation_tip": "Say it in one breath, without stopping after lā ilāha. You may stretch the ā of Allāh a little at the very end, because this is where the athan stops.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "The very last line of the athan, said once.",
+            "how": "Finish calmly. This is where the listener's du'a after the athan begins."
+          },
+          "gender_variants": null,
+          "call_prompt": null,
+          "male_voice_only": true
+        }
+      ]
+    },
+    {
+      "id": "answering_athan",
+      "title": "Answering the Athan",
+      "subtitle": "What to say when you hear the call, and the du'a after it",
+      "emoji": "🤲",
+      "practice_mode": "call_and_response",
+      "phrases": [
+        {
+          "id": "aa_takbir",
+          "title": "When you hear “Allāhu akbar”",
+          "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ",
+          "transliteration": "Allāhu akbar, Allāhu akbar",
+          "meaning": "Allah is the Greatest, Allah is the Greatest.",
+          "why_it_matters": "The Prophet ﷺ taught: “When you hear the mu'adhdhin, say what he says.” You simply repeat after him.",
+          "reflection": "Answering the athan turns listening into worship. You don't need to be in a mosque.",
+          "source": "Ṣaḥīḥ al-Bukhārī 611, Ṣaḥīḥ Muslim 383 and 385; Fiqh al-Sunnah 1/114",
+          "key_letters": [
+            {
+              "letter": "ل",
+              "name": "lām (heavy in Allāh)",
+              "hint": "After a or u, the l in Allāh is full and deep."
+            },
+            {
+              "letter": "ب",
+              "name": "bāʾ in akbar",
+              "hint": "Short and crisp."
+            }
+          ],
+          "pronunciation_tip": "Repeat it calmly after the mu'adhdhin finishes each pair. Keep the b in akbar short.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "Each time the mu'adhdhin says Allāhu akbar, at the start and near the end.",
+            "how": "Say it after him. Fiqh al-Sunnah, quoting an-Nawawī, says this is for everyone who hears the athan, even someone without wuḍūʾ or a woman on her period. If you are praying, say it when you finish."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ",
+            "transliteration": "Allāhu akbar, Allāhu akbar"
+          }
+        },
+        {
+          "id": "aa_shahadah",
+          "title": "When you hear “Ashhadu an lā ilāha illā Allāh”",
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+          "transliteration": "Ashhadu an lā ilāha illā Allāh",
+          "meaning": "I bear witness that there is no god but Allah.",
+          "why_it_matters": "You repeat the testimony after him, renewing your own shahādah.",
+          "reflection": "Say it as if for the first time.",
+          "source": "Ṣaḥīḥ Muslim 385 (ʿUmar ibn al-Khaṭṭāb); Fiqh al-Sunnah 1/114",
+          "key_letters": [
+            {
+              "letter": "ش",
+              "name": "shīn",
+              "hint": "Soft sh."
+            },
+            {
+              "letter": "ه",
+              "name": "hāʾ",
+              "hint": "Light h in ilāha, don't stop on it."
+            }
+          ],
+          "pronunciation_tip": "Say it in one breath, without stopping after lā ilāha.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "After each time the mu'adhdhin says it.",
+            "how": "Repeat the same words after him."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+            "transliteration": "Ashhadu an lā ilāha illā Allāh"
+          }
+        },
+        {
+          "id": "aa_risalah",
+          "title": "When you hear “Ashhadu anna Muḥammadan rasūlu Allāh”",
+          "arabic": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+          "transliteration": "Ashhadu anna Muḥammadan rasūlu Allāh",
+          "meaning": "I bear witness that Muhammad is the Messenger of Allah.",
+          "why_it_matters": "You repeat the second testimony after him.",
+          "reflection": "You are one of millions answering at the same moment around the world.",
+          "source": "Ṣaḥīḥ Muslim 385 (ʿUmar ibn al-Khaṭṭāb); Fiqh al-Sunnah 1/114",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "Breathy ḥ in Muḥammad."
+            },
+            {
+              "letter": "ر",
+              "name": "rāʾ",
+              "hint": "Light tap."
+            }
+          ],
+          "pronunciation_tip": "Blend the n of Muḥammadan into the r: “Muḥammadar-rasūl”.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "After each time the mu'adhdhin says it.",
+            "how": "Repeat the same words after him."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+            "transliteration": "Ashhadu anna Muḥammadan rasūlu Allāh"
+          }
+        },
+        {
+          "id": "aa_raditu",
+          "title": "After the two testimonies: “Raḍītu billāhi rabbā”",
+          "arabic": "وَأَنَا أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالْإِسْلَامِ دِينًا",
+          "transliteration": "Wa ana ashhadu an lā ilāha illā Allāhu waḥdahu lā sharīka lah, wa anna Muḥammadan ʿabduhu wa rasūluh, raḍītu billāhi rabbā, wa bi-Muḥammadin rasūlā, wa bil-islāmi dīnā",
+          "meaning": "And I too bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and Messenger. I am pleased with Allah as my Lord, with Muhammad as Messenger, and with Islam as my religion.",
+          "why_it_matters": "The Prophet ﷺ said whoever says this on hearing the mu'adhdhin has their sins forgiven.",
+          "reflection": "“I am pleased with Islam as my religion.” For a new Muslim, these words can carry a lot. Mean them.",
+          "source": "Ṣaḥīḥ Muslim 386 (Saʿd ibn Abī Waqqāṣ)",
+          "key_letters": [
+            {
+              "letter": "ض",
+              "name": "ḍād",
+              "hint": "Heavy ḍ in raḍītu: the side of the tongue presses the upper molars."
+            },
+            {
+              "letter": "ع",
+              "name": "ʿayn",
+              "hint": "Tight throat sound in ʿabduhu."
+            }
+          ],
+          "pronunciation_tip": "Take it in three parts, pausing at each comma. The rabbā, rasūlā and dīnā endings are a long ā when you stop.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "After the mu'adhdhin finishes the two testimonies (Ashhadu…).",
+            "how": "Say it quietly while the athan continues, or right after you repeat the testimonies."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+            "transliteration": "Ashhadu anna Muḥammadan rasūlu Allāh"
+          }
+        },
+        {
+          "id": "aa_hayya_salah",
+          "title": "When you hear “Ḥayya ʿalā aṣ-ṣalāh”",
+          "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+          "transliteration": "Lā ḥawla wa lā quwwata illā billāh",
+          "meaning": "There is no might and no power except with Allah.",
+          "why_it_matters": "Here you don't repeat. “Come to prayer” is the mu'adhdhin's call to make, so you answer by handing the matter to Allah: you can only come with His help (an-Nawawī, quoted in Fiqh al-Sunnah).",
+          "reflection": "What makes it hard to get up and pray? Hand that over to Allah with these words.",
+          "source": "Ṣaḥīḥ Muslim 385 (ʿUmar ibn al-Khaṭṭāb), Ṣaḥīḥ al-Bukhārī 613 (Muʿāwiyah); Fiqh al-Sunnah 1/114",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "Breathy ḥ in ḥawla."
+            },
+            {
+              "letter": "ق",
+              "name": "qāf",
+              "hint": "Deep q from the back of the throat in quwwata."
+            }
+          ],
+          "pronunciation_tip": "Double the w in quwwata, and make the q deep, not a k.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "Each time the mu'adhdhin says Ḥayya ʿalā aṣ-ṣalāh.",
+            "how": "Say it instead of repeating his words. This is the one place (with the next) where your reply is different."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "حَيَّ عَلَى الصَّلَاةِ",
+            "transliteration": "Ḥayya ʿalā aṣ-ṣalāh"
+          }
+        },
+        {
+          "id": "aa_hayya_falah",
+          "title": "When you hear “Ḥayya ʿalā al-falāḥ”",
+          "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+          "transliteration": "Lā ḥawla wa lā quwwata illā billāh",
+          "meaning": "There is no might and no power except with Allah.",
+          "why_it_matters": "The same answer again: success comes only with Allah's help.",
+          "reflection": "Success is from Allah. Say it and mean it.",
+          "source": "Ṣaḥīḥ Muslim 385 (ʿUmar ibn al-Khaṭṭāb), Ṣaḥīḥ al-Bukhārī 613 (Muʿāwiyah); Fiqh al-Sunnah 1/114",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "Breathy ḥ in ḥawla."
+            },
+            {
+              "letter": "ق",
+              "name": "qāf",
+              "hint": "Deep q in quwwata."
+            }
+          ],
+          "pronunciation_tip": "Same as before: double the w in quwwata and keep the q deep.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "Each time the mu'adhdhin says Ḥayya ʿalā al-falāḥ.",
+            "how": "Say it instead of repeating his words."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "حَيَّ عَلَى الْفَلَاحِ",
+            "transliteration": "Ḥayya ʿalā al-falāḥ"
+          }
+        },
+        {
+          "id": "aa_fajr",
+          "title": "At Fajr: “Aṣ-ṣalātu khayrun mina an-nawm”",
+          "arabic": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
+          "transliteration": "Aṣ-ṣalātu khayrun mina an-nawm",
+          "meaning": "Prayer is better than sleep.",
+          "why_it_matters": "Fiqh al-Sunnah gives the rule: say what the mu'adhdhin says, except at the two “Ḥayya” lines. This line is not one of them, so you repeat it.",
+          "reflection": "Say it to yourself as you get out of bed.",
+          "source": "Ṣaḥīḥ al-Bukhārī 611; Fiqh al-Sunnah 1/114 (qaf.ai/passages/7fb62ba1-3bde-5668-a3f1-53cbb22aba7c)",
+          "key_letters": [
+            {
+              "letter": "خ",
+              "name": "khāʾ",
+              "hint": "Rough kh."
+            },
+            {
+              "letter": "ن",
+              "name": "nūn",
+              "hint": "Blend into the m: khayrum-mina."
+            }
+          ],
+          "pronunciation_tip": "Say khayrun mina as “khayrum-mina”.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "In the Fajr athan only.",
+            "how": "Repeat his words, the same as for every line except the two “Ḥayya” lines."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says (Fajr):",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
+            "transliteration": "Aṣ-ṣalātu khayrun mina an-nawm"
+          }
+        },
+        {
+          "id": "aa_tahlil",
+          "title": "When you hear the last “Lā ilāha illā Allāh”",
+          "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+          "transliteration": "Lā ilāha illā Allāh",
+          "meaning": "There is no god but Allah.",
+          "why_it_matters": "In the same hadith, the Prophet ﷺ said whoever answers the whole athan this way, sincerely from the heart, will enter Paradise.",
+          "reflection": "“From his heart.” The reward is tied to meaning it, not only saying it.",
+          "source": "Ṣaḥīḥ Muslim 385 (ʿUmar ibn al-Khaṭṭāb); Fiqh al-Sunnah 1/114",
+          "key_letters": [
+            {
+              "letter": "ل",
+              "name": "lām",
+              "hint": "Light in lā and illā, heavy in Allāh."
+            }
+          ],
+          "pronunciation_tip": "One breath, no stop after lā ilāha.",
+          "delivery": "say_in_reply",
+          "etiquette": {
+            "when": "At the very end of the athan.",
+            "how": "Repeat it after him. Then send ṣalawāt on the Prophet ﷺ and say the du'a after the athan."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The mu'adhdhin says:",
+          "intro": "Listen to the mu'adhdhin. After the countdown, give your reply.",
+          "start_label": "Play the athan line",
+            "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+            "transliteration": "Lā ilāha illā Allāh"
+          }
+        },
+        {
+          "id": "aa_dua_after_athan",
+          "title": "The du'a after the athan",
+          "arabic": "اللَّهُمَّ رَبَّ هَٰذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+          "transliteration": "Allāhumma rabba hādhihi ad-daʿwati at-tāmmah, wa aṣ-ṣalāti al-qāʾimah, āti Muḥammadan al-wasīlata wa al-faḍīlah, wa ibʿathhu maqāman maḥmūdan alladhī waʿadtah",
+          "meaning": "O Allah, Lord of this perfect call and of the prayer about to be established, grant Muhammad al-Wasīlah (the highest place in Paradise) and excellence, and raise him to the praised station You promised him.",
+          "why_it_matters": "The Prophet ﷺ said whoever says this when they hear the call will have his intercession on the Day of Judgement.",
+          "reflection": "You ask for the Prophet ﷺ, and he promised to intercede for you. Then make your own du'a: du'a between the athan and the iqāmah is not turned away, and the Prophet ﷺ said to ask Allah for pardon and wellbeing (al-ʿafw wal-ʿāfiyah) in this life and the next.",
+          "source": "Ṣaḥīḥ al-Bukhārī 614 (Jābir ibn ʿAbdillāh); first send ṣalawāt, Ṣaḥīḥ Muslim 384; du'a until the iqāmah, Abū Dāwūd 521 and at-Tirmidhī (Anas); Fiqh al-Sunnah 1/115",
+          "key_letters": [
+            {
+              "letter": "ع",
+              "name": "ʿayn",
+              "hint": "Tight throat sound in daʿwati and ibʿathhu."
+            },
+            {
+              "letter": "ق",
+              "name": "qāf",
+              "hint": "Deep q in al-qāʾimah and maqāman."
+            }
+          ],
+          "pronunciation_tip": "Take it in four parts, pausing at each comma. The words that end in ة (at-tāmmah, al-qāʾimah, al-faḍīlah) end on a soft h when you pause.",
+          "delivery": "say_quietly",
+          "etiquette": {
+            "when": "Right after the athan ends.",
+            "how": "First send ṣalawāt on the Prophet ﷺ (the Ibrāhīmī ṣalawāt from the prayer is ideal), then say this du'a, then ask Allah for anything you need."
+          },
+          "gender_variants": null,
+          "call_prompt": {
+            "text": "The athan ends:",
+          "intro": "After the athan ends, say the du'a quietly.",
+          "start_label": "Play the athan line",
+            "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+            "transliteration": "Lā ilāha illā Allāh"
+          }
+        }
+      ]
     }
   ]
 }

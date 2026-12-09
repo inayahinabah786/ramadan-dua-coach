@@ -56,8 +56,10 @@ All packs and phrases live in [`data/ramadan_dua_coach_pack.json`](data/ramadan_
 - **Daily Purity & Sleep** (5): entering/leaving the washroom, after wuḍūʾ, before sleep, on waking
 - **Everyday Expressions** (5): In shāʾ Allāh, Alḥamdulillāh, Astaghfirullāh, Mā shāʾ Allāh, Allāhumma bārik
 - **Honorifics & Qur'an Etiquette** (6) and **Perfecting Ṣalāh** (13), step by step
+- **Understanding the Athan** (8): each line of the call to prayer, its meaning and how to pronounce it. Muslim voice only (`male_voice_only`), since the athan is called by men
+- **Answering the Athan** (9, call-and-response): repeat after the mu'adhdhin, *lā ḥawla wa lā quwwata illā billāh* at the two “Ḥayya” lines, *raḍītu billāhi rabbā*, and the du'a after the athan. Both voices
 
-Plus a **New Muslim: Start Here** path (`/start`), **Favourites & revision** with spaced review (`/review`), and an **FAQ** for new Muslims (`/faq`).
+Plus a **New Muslim: Start Here** path (`/start`, with a stage on the call to prayer), **Favourites & revision** with spaced review (`/review`), and an **FAQ** for new Muslims (`/faq`).
 
 Every phrase lists its hadith or usage source. **Please have a qualified teacher review the Arabic and sources before launch.**
 
