@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { PackPicker } from "@/components/PackPicker";
 import { HeroGreeting } from "@/components/HeroGreeting";
+import { ShahadahCard } from "@/components/ShahadahCard";
 
 export default function Home() {
   return (
     <div className="space-y-6">
+      <ShahadahCard />
       <section className="rounded-3xl bg-gradient-to-br from-forest-soft to-forest-deep p-6 text-bone shadow-lg ring-1 ring-gold/50">
         <HeroGreeting />
         <p className="mt-2 text-sm text-sand">
@@ -20,7 +22,7 @@ export default function Home() {
         <span aria-hidden className="text-3xl">🌱</span>
         <span className="min-w-0 flex-1">
           <span className="block font-serif font-semibold text-forest">New Muslim? Start here</span>
-          <span className="block text-sm text-espresso/90">The essentials in a gentle order, starting with the prayer.</span>
+          <span className="block text-sm text-espresso/90">The essentials in a gentle order, starting with the shahādah.</span>
         </span>
         <span aria-hidden className="text-forest">→</span>
       </Link>

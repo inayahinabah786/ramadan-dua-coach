@@ -11,6 +11,7 @@ const SECTIONS: {
   packIds: string[];
   includeLibrary?: boolean;
 }[] = [
+  { heading: "The testimony of faith", packIds: ["shahadah"] },
   {
     heading: "Prayer foundations",
     packIds: [
