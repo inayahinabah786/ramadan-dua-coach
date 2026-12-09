@@ -17,7 +17,7 @@ const ITEMS: StepItem[] = START_STAGES.flatMap((stage) =>
 
 export function StartHereView() {
   const { progress } = useProgress();
-  const [started, setStarted] = useState(false);
+  const [startIndex, setStartIndex] = useState<number | null>(null);
   const done = ITEMS.filter((i) => progress.mastered.includes(i.phrase.id)).length;
 
   return (
@@ -43,10 +43,15 @@ export function StartHereView() {
         </p>
       </section>
 
-      {!started ? (
+      {startIndex === null ? (
         <>
           <ol className="space-y-4" data-testid="start-outline">
-            {START_STAGES.map((stage) => (
+            {START_STAGES.map((stage) => {
+              const stageIds = stage.steps.map((s) => s.id);
+              const firstIdx = ITEMS.findIndex((i) => i.phrase.id === stageIds[0]);
+              const nextIdx = ITEMS.findIndex((i) => stageIds.includes(i.phrase.id) && !progress.mastered.includes(i.phrase.id));
+              const stageDone = stageIds.filter((id) => progress.mastered.includes(id)).length;
+              return (
               <li key={stage.title} className="rounded-2xl bg-card p-4 ring-1 ring-gold/30">
                 <h2 className="font-serif text-base font-semibold text-forest">{stage.title}</h2>
                 <p className="text-sm text-espresso/90">{stage.intro}</p>
@@ -65,23 +70,24 @@ export function StartHereView() {
                     );
                   })}
                 </ul>
+                <button
+                  type="button"
+                  onClick={() => setStartIndex(Math.max(0, nextIdx >= 0 ? nextIdx : firstIdx))}
+                  data-testid={`start-begin-${stage.title.slice(0, 7).replace(/\W+/g, "").toLowerCase()}`}
+                  className="mt-3 w-full rounded-xl bg-forest py-3 text-sm font-semibold text-bone ring-1 ring-gold/60 hover:bg-forest-deep"
+                >
+                  {stageDone === stageIds.length ? "Review this stage" : stageDone > 0 ? "Continue this stage" : "Start this stage"}
+                </button>
               </li>
-            ))}
+              );
+            })}
           </ol>
-          <button
-            type="button"
-            onClick={() => setStarted(true)}
-            data-testid="start-begin"
-            className="w-full rounded-xl bg-forest py-3 text-sm font-semibold text-bone ring-1 ring-gold/60 hover:bg-forest-deep"
-          >
-            {done > 0 ? "Continue the path" : "Begin"}
-          </button>
         </>
       ) : (
         <PhraseStepper
           items={ITEMS}
           testId="start-stepper"
-          startIndex={Math.max(0, ITEMS.findIndex((i) => !progress.mastered.includes(i.phrase.id)))}
+          startIndex={startIndex}
           doneMessage={
             <>
               <p className="font-serif text-lg font-semibold text-forest">You&apos;ve walked the whole path. Alḥamdulillāh!</p>
