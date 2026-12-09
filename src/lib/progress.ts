@@ -55,10 +55,26 @@ function announceMastered(phraseId: string) {
   window.dispatchEvent(new CustomEvent(MASTERED_EVENT, { detail: { phraseId } }));
 }
 
-function write(next: Progress) {
+/** Fired on window whenever progress or favourites change on this device (used by account sync). */
+export const LOCAL_CHANGE_EVENT = "rdc:local-change";
+
+function write(next: Progress, { silent = false } = {}) {
   window.localStorage.setItem(KEY, JSON.stringify(next));
   listeners.forEach((l) => l());
+  if (!silent) window.dispatchEvent(new Event(LOCAL_CHANGE_EVENT));
 }
+
+/** Current progress on this device (for account sync). */
+export function readProgress(): Progress {
+  return read();
+}
+
+/** Replace progress on this device without triggering another sync (for account sync). */
+export function replaceProgress(next: Progress) {
+  write({ ...EMPTY, ...next }, { silent: true });
+}
+
+export const EMPTY_PROGRESS = EMPTY;
 
 function subscribe(cb: () => void) {
   listeners.add(cb);
