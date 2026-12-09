@@ -66,6 +66,7 @@ export interface Campaign {
   donationCount: number;
   daysLeft: number | null;
   zakatVerified: boolean;
+  status: string;
 }
 
 function config() {
@@ -132,6 +133,7 @@ function shape(c: RawCampaign): Campaign {
     donationCount: c.donationCount,
     daysLeft: c.daysLeft,
     zakatVerified: c.zakatVerified,
+    status: c.status,
   };
 }
 
@@ -177,5 +179,7 @@ export function wellCampaignId(): string | null {
 export async function getWellCampaign(): Promise<Campaign | null> {
   const id = wellCampaignId();
   if (!id || !isLaunchGoodConfigured()) return null;
-  return getCampaign(id);
+  const c = await getCampaign(id);
+  // Never promote a finished, failed or wrong campaign as ours: it must still be taking gifts.
+  return c && c.status === "active" ? c : null;
 }
