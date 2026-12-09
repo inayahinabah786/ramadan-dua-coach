@@ -1,0 +1,7 @@
+{
+  "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTiQ3ZLg-y57pjkZtqwkg2k_C4JZl6wsdY1ppn4p4zU8rxaHnmAZv1IS8euT2IZJ7reHMpLf6ItXxZR/pub?gid=880100&single=true&output=csv",
+  "refresh_minutes": 60,
+  "links": {},
+  "not_duplicates": [],
+  "_help": "csv_url: The Giving Well Du'a Library tab, published as CSV (DUA_LIBRARY_CSV_URL overrides it). links: Du'a ID -> practice phrase id, for a du'a the matcher misses. not_duplicates: Du'a IDs the matcher wrongly treats as already in the packs."
+}

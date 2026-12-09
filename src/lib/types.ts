@@ -58,6 +58,8 @@ export interface Phrase {
   gender_variants: GenderVariants | null;
   call_prompt: CallPrompt | null;
   recitation?: RecitationRef | null;
+  /** The Giving Well Du'a Library ID, for du'as that come from the library sheet. */
+  dua_id?: string;
 }
 
 export interface Pack {
