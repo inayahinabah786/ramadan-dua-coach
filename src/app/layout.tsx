@@ -4,6 +4,7 @@ import Link from "next/link";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { SadaqahBanner } from "@/components/SadaqahBanner";
+import { SocialLinks } from "@/components/SocialLinks";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               www.thegivingwell.ca
             </a>
           </p>
+          <SocialLinks />
           <p className="pt-1 font-brand text-[11px] tracking-wide text-espresso/80">Powered by Barakah Social Enterprise Inc.</p>
           <p className="space-x-3 pt-1">
             <Link href="/faq" className="underline underline-offset-2 hover:text-forest">
