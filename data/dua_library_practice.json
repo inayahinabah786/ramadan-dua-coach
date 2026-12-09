@@ -5,11 +5,31 @@
       "title": "Refuge from worry and grief",
       "why_it_matters": "Sayyiduna Anas ibn Mālik (raḍiyAllāhu ʿanhu), who served the Prophet ﷺ, said he often heard him say this du'a.",
       "key_letters": [
-        { "letter": "ه", "name": "hāʾ (hamm)", "hint": "A soft, light h from the deepest part of the throat, like a gentle sigh." },
-        { "letter": "ح", "name": "ḥāʾ (ḥazan)", "hint": "A clean, breathy ḥ from the middle of the throat. Hamm and ḥazan start with different letters." },
-        { "letter": "ع", "name": "ʿayn (ʿajz)", "hint": "Tighten the middle of the throat as if starting a gentle gulp." },
-        { "letter": "ض", "name": "ḍād (ḍalaʿ)", "hint": "Press the side of the tongue against the upper back teeth and keep the sound full and heavy." },
-        { "letter": "غ", "name": "ghayn (ghalabah)", "hint": "A soft gargle from the top of the throat, close to the mouth." }
+        {
+          "letter": "ه",
+          "name": "hāʾ (hamm)",
+          "hint": "A soft, light h from the deepest part of the throat, like a gentle sigh."
+        },
+        {
+          "letter": "ح",
+          "name": "ḥāʾ (ḥazan)",
+          "hint": "A clean, breathy ḥ from the middle of the throat. Hamm and ḥazan start with different letters."
+        },
+        {
+          "letter": "ع",
+          "name": "ʿayn (ʿajz)",
+          "hint": "Tighten the middle of the throat as if starting a gentle gulp."
+        },
+        {
+          "letter": "ض",
+          "name": "ḍād (ḍalaʿ)",
+          "hint": "Press the side of the tongue against the upper back teeth and keep the sound full and heavy."
+        },
+        {
+          "letter": "غ",
+          "name": "ghayn (ghalabah)",
+          "hint": "A soft gargle from the top of the throat, close to the mouth."
+        }
       ],
       "pronunciation_tip": "Keep hamm with a soft h and ḥazan with a breathy ḥ, so the two words stay different.",
       "delivery": "say_quietly",
@@ -27,9 +47,21 @@
       "title": "Allah is enough for us",
       "why_it_matters": "In the Qur'an (3:173), when the believers were told that people had gathered against them, it increased them in faith and they said these words.",
       "key_letters": [
-        { "letter": "ح", "name": "ḥāʾ (ḥasbunā)", "hint": "A clean, breathy ḥ from the middle of the throat, not a plain h." },
-        { "letter": "ل", "name": "lām (heavy in ḥasbuna-llāh)", "hint": "After the u of ḥasbunā, the l in Allāh is full and heavy." },
-        { "letter": "ك", "name": "kāf (wakīl)", "hint": "A light k from the back of the tongue, with a little breath after it." }
+        {
+          "letter": "ح",
+          "name": "ḥāʾ (ḥasbunā)",
+          "hint": "A clean, breathy ḥ from the middle of the throat, not a plain h."
+        },
+        {
+          "letter": "ل",
+          "name": "lām (heavy in ḥasbuna-llāh)",
+          "hint": "After the u of ḥasbunā, the l in Allāh is full and heavy."
+        },
+        {
+          "letter": "ك",
+          "name": "kāf (wakīl)",
+          "hint": "A light k from the back of the tongue, with a little breath after it."
+        }
       ],
       "pronunciation_tip": "Let the l in Allāh sound full and heavy here, because it comes after the u of ḥasbunā.",
       "delivery": "say_quietly",
@@ -47,9 +79,21 @@
       "title": "Glory and praise to Allah",
       "why_it_matters": "The Prophet ﷺ said that whoever says it a hundred times in a day has their sins wiped away, even if they are like the foam of the sea.",
       "key_letters": [
-        { "letter": "ح", "name": "ḥāʾ (subḥāna, biḥamdihi)", "hint": "A clean, breathy ḥ from the middle of the throat, twice in this dhikr." },
-        { "letter": "ل", "name": "lām (heavy in subḥāna-llāh)", "hint": "After the a of subḥāna, the l in Allāh is full and heavy." },
-        { "letter": "س", "name": "sīn", "hint": "A light, clear s, not the heavier ṣ." }
+        {
+          "letter": "ح",
+          "name": "ḥāʾ (subḥāna, biḥamdihi)",
+          "hint": "A clean, breathy ḥ from the middle of the throat, twice in this dhikr."
+        },
+        {
+          "letter": "ل",
+          "name": "lām (heavy in subḥāna-llāh)",
+          "hint": "After the a of subḥāna, the l in Allāh is full and heavy."
+        },
+        {
+          "letter": "س",
+          "name": "sīn",
+          "hint": "A light, clear s, not the heavier ṣ."
+        }
       ],
       "pronunciation_tip": "Keep both ḥ sounds breathy, in subḥāna and in biḥamdihi.",
       "delivery": "say_quietly",
@@ -66,9 +110,21 @@
       "title": "No might and no power except through Allah",
       "why_it_matters": "The Prophet ﷺ told Sayyiduna Abū Mūsā al-Ashʿarī (raḍiyAllāhu ʿanhu) that it is a treasure from the treasures of Paradise.",
       "key_letters": [
-        { "letter": "ح", "name": "ḥāʾ (ḥawla)", "hint": "A clean, breathy ḥ from the middle of the throat." },
-        { "letter": "ق", "name": "qāf (quwwata)", "hint": "A deep k from the very back of the tongue, further back than an English k." },
-        { "letter": "ل", "name": "lām (light in billāh)", "hint": "After the i of bi, the l in Allāh stays light, like the l in 'leaf'." }
+        {
+          "letter": "ح",
+          "name": "ḥāʾ (ḥawla)",
+          "hint": "A clean, breathy ḥ from the middle of the throat."
+        },
+        {
+          "letter": "ق",
+          "name": "qāf (quwwata)",
+          "hint": "A deep k from the very back of the tongue, further back than an English k."
+        },
+        {
+          "letter": "ل",
+          "name": "lām (light in billāh)",
+          "hint": "After the i of bi, the l in Allāh stays light, like the l in 'leaf'."
+        }
       ],
       "pronunciation_tip": "Hold the doubled w in quwwata and the doubled l in illā for a moment before moving on.",
       "delivery": "say_quietly",
@@ -86,9 +142,21 @@
       "title": "Asking blessing for others",
       "why_it_matters": "The Prophet ﷺ taught that when you see something you admire in someone, you should pray for blessing for them.",
       "key_letters": [
-        { "letter": "ل", "name": "lām (heavy in Allāhumma)", "hint": "Starting with a, the l in Allāhumma is full and heavy." },
-        { "letter": "ر", "name": "rāʾ (light in bārik)", "hint": "The r in bārik carries an i, so keep it light and quick." },
-        { "letter": "ه", "name": "hāʾ (lahum)", "hint": "A soft, light h, like a gentle breath." }
+        {
+          "letter": "ل",
+          "name": "lām (heavy in Allāhumma)",
+          "hint": "Starting with a, the l in Allāhumma is full and heavy."
+        },
+        {
+          "letter": "ر",
+          "name": "rāʾ (light in bārik)",
+          "hint": "The r in bārik carries an i, so keep it light and quick."
+        },
+        {
+          "letter": "ه",
+          "name": "hāʾ (lahum)",
+          "hint": "A soft, light h, like a gentle breath."
+        }
       ],
       "pronunciation_tip": "Keep the r in bārik light, because it carries an i.",
       "delivery": "say_out_loud",
@@ -106,10 +174,26 @@
       "title": "Forgiveness for me and my parents",
       "why_it_matters": "This is the du'a of the Prophet Ibrāhīm (ʿalayhis-salām) in the Qur'an, asking forgiveness for himself, his parents and all the believers.",
       "key_letters": [
-        { "letter": "غ", "name": "ghayn (ighfir)", "hint": "A soft gargle from the top of the throat, close to the mouth." },
-        { "letter": "ر", "name": "rāʾ (light in ighfir)", "hint": "The r in ighfir comes after an i, so keep it light." },
-        { "letter": "ق", "name": "qāf (yaqūmu)", "hint": "A deep k from the very back of the tongue." },
-        { "letter": "ح", "name": "ḥāʾ (al-ḥisāb)", "hint": "A clean, breathy ḥ from the middle of the throat." }
+        {
+          "letter": "غ",
+          "name": "ghayn (ighfir)",
+          "hint": "A soft gargle from the top of the throat, close to the mouth."
+        },
+        {
+          "letter": "ر",
+          "name": "rāʾ (light in ighfir)",
+          "hint": "The r in ighfir comes after an i, so keep it light."
+        },
+        {
+          "letter": "ق",
+          "name": "qāf (yaqūmu)",
+          "hint": "A deep k from the very back of the tongue."
+        },
+        {
+          "letter": "ح",
+          "name": "ḥāʾ (al-ḥisāb)",
+          "hint": "A clean, breathy ḥ from the middle of the throat."
+        }
       ],
       "pronunciation_tip": "Keep the gh in ighfir soft and the r after it light.",
       "delivery": "say_quietly",
@@ -121,6 +205,132 @@
         "Sākin rāʾ after kasrah is light: Ibn al-Qasih, Sharh al-Shatibiyya 1/120 https://qaf.ai/passages/80550d1e-59b0-5daf-83d6-95d06412e7eb",
         "Ghayn from the top of the throat, qāf from the back of the tongue: al-Marsafi, Hidayat al-Qari 1/65 https://qaf.ai/passages/d494758c-823e-554c-a698-9d6c0d72bd72",
         "Du'a of Ibrahim: quran.com text, Surah Ibrahim 14:41"
+      ]
+    },
+    "DUA-011": {
+      "title": "Beneficial knowledge, good provision",
+      "why_it_matters": "Sayyidatunā Umm Salamah (raḍiyAllāhu ʿanhā) reported that the Prophet ﷺ said it after the dawn prayer, when he gave the salām.",
+      "key_letters": [
+        {
+          "letter": "ء",
+          "name": "hamzah (asʾaluka)",
+          "hint": "A clean little catch in the throat, like the pause in 'uh-oh'."
+        },
+        {
+          "letter": "ع",
+          "name": "ʿayn (ʿilman, ʿamalan)",
+          "hint": "Tighten the middle of the throat as if starting a gentle gulp."
+        },
+        {
+          "letter": "ط",
+          "name": "ṭāʾ (ṭayyiban)",
+          "hint": "A heavy t, with the back of the tongue raised, not a light English t."
+        }
+      ],
+      "pronunciation_tip": "Make the ṭ in ṭayyiban full and heavy, and keep the s in asʾaluka light.",
+      "delivery": "say_quietly",
+      "etiquette": {
+        "when": "After the dawn (Fajr) prayer, once you have given the salām.",
+        "how": "Say it calmly, asking for each of the three: knowledge, provision and accepted deeds."
+      },
+      "tip_sources": [
+        "Said after the salām of the dawn prayer, Ibn Majah 925 graded sahih by al-Albani: al-Musnad al-Mawdu'i 11/218 https://qaf.ai/passages/7ca83cc9-5201-58d6-8054-84b1e16d9d64",
+        "Hamzah from the deepest throat, ʿayn from the middle: al-Marsafi, Hidayat al-Qari 1/65 https://qaf.ai/passages/d494758c-823e-554c-a698-9d6c0d72bd72",
+        "Ṭāʾ is a raised (mustaʿlī) letter and always heavy: al-Safaqusi, Tanbih al-Ghafilin 1/36 https://qaf.ai/passages/9f9f4ca1-29ca-51a4-a0e9-94639971a9eb"
+      ]
+    },
+    "DUA-012": {
+      "title": "Help me remember You",
+      "why_it_matters": "The Prophet ﷺ took Sayyidunā Muʿādh ibn Jabal (raḍiyAllāhu ʿanhu) by the hand, told him he loved him, and advised him never to leave this du'a after every prayer.",
+      "key_letters": [
+        {
+          "letter": "ع",
+          "name": "ʿayn (aʿinnī, ʿalā, ʿibādatik)",
+          "hint": "Tighten the middle of the throat as if starting a gentle gulp. It comes three times."
+        },
+        {
+          "letter": "ن",
+          "name": "nūn (doubled in aʿinnī)",
+          "hint": "Hold the doubled n for a moment, with a gentle hum in the nose."
+        },
+        {
+          "letter": "ح",
+          "name": "ḥāʾ (ḥusni)",
+          "hint": "A clean, breathy ḥ from the middle of the throat."
+        }
+      ],
+      "pronunciation_tip": "Hold the doubled n in aʿinnī, and keep each ʿ from the middle of the throat.",
+      "delivery": "say_quietly",
+      "etiquette": {
+        "when": "At the end of every prayer.",
+        "how": "Say it with love, as the Prophet ﷺ taught it with love."
+      },
+      "tip_sources": [
+        "Advice to Sayyiduna Mu'adh after every prayer (Ibn Khuzaymah 751, Ibn Hibban 2020, graded sahih): al-Musnad al-Mawdu'i 11/217 https://qaf.ai/passages/bb28cfaf-0e0b-5887-925b-c39b3aa9ef30",
+        "ʿAyn and ḥāʾ from the middle of the throat: al-Marsafi, Hidayat al-Qari 1/65 https://qaf.ai/passages/d494758c-823e-554c-a698-9d6c0d72bd72"
+      ]
+    },
+    "DUA-013": {
+      "title": "Increase me in knowledge",
+      "why_it_matters": "In the Qur'an (20:114), Allah tells the Prophet ﷺ to say this du'a.",
+      "key_letters": [
+        {
+          "letter": "ر",
+          "name": "rāʾ (heavy in rabbi)",
+          "hint": "The r in rabbi carries an a, so it is full and heavy."
+        },
+        {
+          "letter": "ز",
+          "name": "zāy (zidnī)",
+          "hint": "A buzzing z, like the z in 'zoo'."
+        },
+        {
+          "letter": "ع",
+          "name": "ʿayn (ʿilmā)",
+          "hint": "Tighten the middle of the throat as if starting a gentle gulp."
+        }
+      ],
+      "pronunciation_tip": "Start rabbi with a full, heavy r, and keep the ʿ in ʿilmā from the middle of the throat.",
+      "delivery": "say_quietly",
+      "etiquette": {
+        "when": "Before you study or learn, and any time you want to grow in knowledge.",
+        "how": "Say it humbly, with hope."
+      },
+      "tip_sources": [
+        "Rāʾ is heavy by default and light only with kasrah: al-Tablawi, al-Sham'a al-Mudiyya 1/199 https://qaf.ai/passages/f2c4845a-3ba2-5bb3-80a5-621d3a0ce984",
+        "ʿAyn from the middle of the throat: al-Marsafi, Hidayat al-Qari 1/65 https://qaf.ai/passages/d494758c-823e-554c-a698-9d6c0d72bd72",
+        "Context of 20:114 ('wa qul rabbi zidnī ʿilmā'): quran.com text, Surah Taha 20:114"
+      ]
+    },
+    "DUA-014": {
+      "title": "Keep my heart firm",
+      "why_it_matters": "Sayyidunā Anas ibn Mālik (raḍiyAllāhu ʿanhu) said the Prophet ﷺ said this often, and Sayyidatunā Umm Salamah (raḍiyAllāhu ʿanhā) said it was the du'a he made most.",
+      "key_letters": [
+        {
+          "letter": "ق",
+          "name": "qāf (muqallib, qulūb, qalbī)",
+          "hint": "A deep k from the very back of the tongue. It comes three times."
+        },
+        {
+          "letter": "ب",
+          "name": "bāʾ (thabbit)",
+          "hint": "Hold the doubled b for a moment before the t."
+        },
+        {
+          "letter": "ل",
+          "name": "lām (doubled in muqallib)",
+          "hint": "Hold the doubled l, keeping it light."
+        }
+      ],
+      "pronunciation_tip": "Keep all three qāfs deep at the back of the tongue, in muqallib, qulūb and qalbī.",
+      "delivery": "say_quietly",
+      "etiquette": {
+        "when": "Often, at any time, and especially when your faith feels weak.",
+        "how": "Say it softly and sincerely, asking Allah to keep your heart steady."
+      },
+      "tip_sources": [
+        "Said often, Tirmidhi 2140 (Sayyiduna Anas) and the narration of Sayyidatuna Umm Salamah: al-Musnad al-Mawdu'i 3/115 https://qaf.ai/passages/4f3d43b6-e0f1-5bc1-86a4-734eb061eafa and https://qaf.ai/passages/7bc0de5a-1ec7-53bb-a4dd-2d617f7c5757",
+        "Qāf from the back of the tongue: al-Marsafi, Hidayat al-Qari 1/65 https://qaf.ai/passages/d494758c-823e-554c-a698-9d6c0d72bd72"
       ]
     }
   }

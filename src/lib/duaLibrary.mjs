@@ -8,7 +8,8 @@
 //      practice packs is skipped as a duplicate (see rule 4). A row that is in the app because this
 //      library put it there stays shown, so marking "In app?" = Yes never makes it disappear.
 //   3. Only types Du'a, Du'a (Qur'an) and Dhikr. Qur'an/Hadith reminders are left out.
-//   4. If the same du'a is already in the practice packs, don't add a second copy; link the IDs.
+//   4. Rows whose "Posted on social?" starts with Published come first, because followers have seen them.
+//   5. If the same du'a is already in the practice packs, don't add a second copy; link the IDs.
 // Text is copied exactly as written in the sheet (only blank space at the very start or end is
 // trimmed). Nothing is corrected, shortened, re-voweled or filled in.
 
@@ -24,6 +25,7 @@ export const COLUMNS = {
   verified: "Verified?",
   inApp: "In app?",
   notes: "Notes",
+  posted: "Posted on social?",
 };
 
 const REQUIRED_COLUMNS = ["id", "type", "arabic", "transliteration", "translation", "source", "verified", "inApp"];
@@ -204,8 +206,11 @@ export function buildLibrary(csvText, packFile, overrides = {}) {
     if (seenArabic.has(folded)) return skip(`Same Arabic as ${seenArabic.get(folded)}`);
     seenArabic.set(folded, id);
 
-    added.push({ ...entry, inApp });
+    added.push({ ...entry, inApp, published: /^published/i.test(get("posted").trim()) });
   });
+
+  // Rule 4: published du'as first; otherwise keep the sheet's order (Array.prototype.sort is stable).
+  added.sort((a, b) => Number(b.published) - Number(a.published));
 
   return { added, duplicates, skipped };
 }

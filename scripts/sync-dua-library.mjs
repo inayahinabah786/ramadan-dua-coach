@@ -38,7 +38,7 @@ async function main() {
   const result = buildLibrary(csv, readJson("data/ramadan_dua_coach_pack.json"), config);
   const report = [
     `Added (${result.added.length}):`,
-    ...result.added.map((d) => `  ${d.duaId}  ${d.transliteration}${d.inApp ? "  [In app? already Yes]" : ""}`),
+    ...result.added.map((d) => `  ${d.duaId}  ${d.transliteration}${d.published ? "  [published]" : ""}${d.inApp ? "  [In app? already Yes]" : ""}`),
     `Already in the practice packs (${result.duplicates.length}):`,
     ...result.duplicates.map((d) => `  ${d.duaId}  ${d.transliteration}  ->  ${d.phraseId} "${d.phraseTitle}" (${d.how})`),
     `Skipped (${result.skipped.length}):`,

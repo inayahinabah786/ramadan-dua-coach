@@ -3,7 +3,7 @@ export declare function buildLibrary(
   packFile: unknown,
   overrides?: { links?: Record<string, string>; not_duplicates?: string[] },
 ): {
-  added: { duaId: string; type: string; arabic: string; transliteration: string; translation: string; source: string; inApp: boolean }[];
+  added: { duaId: string; type: string; arabic: string; transliteration: string; translation: string; source: string; inApp: boolean; published: boolean }[];
   duplicates: { duaId: string; transliteration: string; phraseId: string; packId: string; phraseTitle: string; how: string; inApp: boolean }[];
   skipped: { duaId: string; row: number; transliteration: string; reason: string }[];
 };
