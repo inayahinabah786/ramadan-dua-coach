@@ -40,7 +40,7 @@ export const START_STAGES: StartStage[] = [
       { id: "dp_after_wudu", note: "Said after wuḍūʾ, the washing before prayer." },
       { id: "ps_takbir", note: "Every prayer begins with these two words. If you learn only one thing today, learn this." },
       { id: "ps_fatihah", note: "Al-Fātiḥah is recited in every unit (rakʿah) of every prayer. Take it one ayah at a time, using the Qārī and the slow speed." },
-      { id: "qs_kawthar", note: "After al-Fātiḥah, in the first two rakʿahs, recite a short sūrah. Al-Kawthar is the shortest. Al-Ikhlāṣ, al-Falaq and an-Nās are in the Short Sūrahs pack if you'd like another." },
+      { id: "qs_kawthar", note: "After al-Fātiḥah, in the first two rakʿahs, recite a short sūrah. Al-Kawthar is the shortest. Al-Ikhlāṣ, al-Falaq, an-Nās and Āyat al-Kursī are in the Short Sūrahs pack if you'd like another." },
       { id: "ps_ruku", note: "A short phrase you say while bowing, in every rakʿah." },
       { id: "ps_sujud", note: "Almost the same words as rukūʿ, with one word changed. You say it with your forehead on the ground." },
       { id: "ps_tashahhud", note: "Said while sitting near the end of the prayer. It is longer, so practise it in parts." },

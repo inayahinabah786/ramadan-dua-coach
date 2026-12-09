@@ -1316,7 +1316,7 @@
     {
       "id": "short_surahs",
       "title": "Short Sūrahs for Prayer",
-      "subtitle": "Al-Kawthar and the three Quls: one to recite after al-Fātiḥah",
+      "subtitle": "Al-Kawthar, the three Quls and Āyat al-Kursī: one to recite after al-Fātiḥah",
       "emoji": "📖",
       "practice_mode": "listen_and_repeat",
       "phrases": [
@@ -1518,6 +1518,46 @@
             "surah": 114,
             "ayah_from": 1,
             "ayah_to": 6
+          }
+        },
+        {
+          "gender_variants": null,
+          "call_prompt": null,
+          "delivery": "say_quietly",
+          "id": "qs_ayat_al_kursi",
+          "title": "Āyat al-Kursī (2:255)",
+          "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ، لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ، لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ، مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ، يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ، وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ، وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ، وَلَا يَئُودُهُ حِفْظُهُمَا، وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+          "transliteration": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūm, lā taʾkhudhuhū sinatun wa lā nawm, lahū mā fi-s-samāwāti wa mā fi-l-arḍ, man dha-lladhī yashfaʿu ʿindahū illā bi-idhnih, yaʿlamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shayʾin min ʿilmihī illā bi-mā shāʾ, wasiʿa kursiyyuhu-s-samāwāti wa-l-arḍ, wa lā yaʾūduhū ḥifẓuhumā, wa huwa-l-ʿaliyyu-l-ʿaẓīm",
+          "meaning": "Allah: there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursī extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+          "why_it_matters": "It's good to recite after every obligatory prayer: the Prophet ﷺ said that for whoever does, nothing stands between them and Paradise except death. Recite it at bedtime and Allah keeps a guard over you until morning, with no devil coming near you, as the Prophet ﷺ confirmed. He also called it the greatest verse in the Book of Allah, and as one verse it can be recited after al-Fātiḥah in prayer.",
+          "reflection": "Allah never tires and never sleeps. Whatever you are carrying tonight, He is already holding it.",
+          "source": "Qur'an 2:255 (Sahih International meaning, quran.com). Greatest verse: Ṣaḥīḥ Muslim 810 (Ubayy ibn Kaʿb). Before sleep, a guard from Allah until morning: Ṣaḥīḥ al-Bukhārī 2311 (Abū Hurayrah). After each obligatory prayer: an-Nasāʾī, ʿAmal al-Yawm wa-l-Laylah 100 (Abū Umāmah), graded ṣaḥīḥ by Ibn Ḥibbān, Ibn Ḥajar and al-Albānī (Qaf: al-Ṣanʿānī, Subul al-Salām 2/263, qaf.ai/passages/ff38ad11-2622-5cd6-ac25-0568490f08a4). Any Qur'an after al-Fātiḥah, more than al-Fātiḥah being better: Ṣaḥīḥ al-Bukhārī 772 (Abū Hurayrah).",
+          "key_letters": [
+            {
+              "letter": "ح",
+              "name": "ḥāʾ",
+              "hint": "A clean, breathy h made by gently squeezing the middle of the throat, in al-ḥayy, yuḥīṭūna and ḥifẓuhumā."
+            },
+            {
+              "letter": "ع",
+              "name": "ʿayn",
+              "hint": "A gentle squeeze in the middle of the throat, in yashfaʿu, yaʿlamu, ʿilmihī and al-ʿaẓīm."
+            },
+            {
+              "letter": "ظ",
+              "name": "ẓāʾ",
+              "hint": "Like dhāl but heavy: tongue between the teeth and the back of the tongue raised, in ḥifẓuhumā and al-ʿaẓīm."
+            }
+          ],
+          "pronunciation_tip": "It's long, so take it one phrase at a time, pausing at each comma. Double the yāʾ in al-ḥayyu and al-qayyūm, and keep the qāf deep from the back of the tongue.",
+          "etiquette": {
+            "when": "After each obligatory prayer, when you lie down to sleep, and in prayer after al-Fātiḥah in place of a short sūrah.",
+            "how": "Recite it calmly, pausing at each comma. After an obligatory prayer, recite it once after the taslīm."
+          },
+          "recitation": {
+            "surah": 2,
+            "ayah_from": 255,
+            "ayah_to": 255
           }
         }
       ]
