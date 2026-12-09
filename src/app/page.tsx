@@ -30,18 +30,6 @@ export default function Home() {
         </span>
         <span aria-hidden className="text-forest">→</span>
       </Link>
-      <Link
-        href="/library"
-        data-testid="dua-library-link"
-        className="flex items-center gap-3 rounded-2xl bg-card p-4 ring-1 ring-gold/40 transition hover:shadow-md hover:ring-gold"
-      >
-        <span aria-hidden className="text-3xl">💧</span>
-        <span className="min-w-0 flex-1">
-          <span className="block font-serif font-semibold text-forest">The Giving Well Du&apos;a Library</span>
-          <span className="block text-sm text-espresso/90">The du&apos;as we share on Instagram, TikTok and YouTube Shorts.</span>
-        </span>
-        <span aria-hidden className="text-forest">→</span>
-      </Link>
       <div className="grid grid-cols-2 gap-3 text-sm font-semibold">
         <Link
           href="/review"

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getLibrary } from "@/lib/duaLibrary.server";
-import { getPhrase } from "@/lib/packs";
+import { DUA_LIBRARY_NAME, getPhrase } from "@/lib/packs";
 
 // Re-read The Giving Well's Du'a Library sheet at most once an hour (matches refresh_minutes in data/dua_library.json).
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Du'a Library · The Giving Well",
+  title: `${DUA_LIBRARY_NAME} · Du'a Coach`,
   description: "The du'as and dhikr shared on The Giving Well's Instagram, TikTok and YouTube Shorts.",
 };
 
@@ -20,7 +20,7 @@ export default async function LibraryPage() {
   return (
     <div className="space-y-6" data-testid="dua-library">
       <section className="rounded-3xl bg-gradient-to-br from-forest-soft to-forest-deep p-6 text-bone shadow-lg ring-1 ring-gold/50">
-        <h1 className="font-serif text-2xl font-bold text-bone">The Giving Well Du&apos;a Library</h1>
+        <h1 className="font-serif text-2xl font-bold text-bone">{DUA_LIBRARY_NAME}</h1>
         <p className="mt-2 text-sm text-sand">
           The du&apos;as and dhikr we share on Instagram, TikTok and YouTube Shorts, gathered in one place so you can
           come back to them whenever your heart needs them. Each one is checked against its source before it is added.
