@@ -14,7 +14,7 @@ Built with Next.js (App Router), TypeScript and Tailwind CSS. No login: progress
 
 ### Tools we used
 
-- **Claude Code** (Anthropic) to write and test the code, and to check sources
+- **Claude** (Anthropic, including Claude Code) built the app from start to finish: the code, tests and source checks, with support from **Google Gemini**
 - **Next.js, TypeScript, Tailwind CSS**, hosted on **Vercel**
 - **Google Gemini** (`gemini-2.5-flash`) listens to recordings and gives feedback; **OpenAI** (`gpt-4o-transcribe`, `gpt-4o-mini`) is the fallback
 - **ElevenLabs** (`eleven_multilingual_v2`) for the Muslim and Muslimah voices
