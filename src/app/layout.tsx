@@ -31,10 +31,23 @@ const amiri = Amiri({
   display: "swap",
 });
 
+const SHARE_DESCRIPTION =
+  "Practise du'as, the athan and your prayer out loud, with one gentle tip at a time. Free for new Muslims, no account needed.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ramadan-dua-coach.vercel.app"),
   title: "The Giving Well Du'a & Greetings Coach",
-  description: "Practice Ramadan du'as and community greetings out loud, with gentle pronunciation coaching.",
+  description: SHARE_DESCRIPTION,
   icons: { icon: "/giving-well-favicon.png" },
+  appleWebApp: { title: "Du'a Coach", capable: true, statusBarStyle: "default" },
+  openGraph: {
+    type: "website",
+    siteName: "The Giving Well Du'a Coach",
+    title: "The Giving Well Du'a Coach",
+    description: SHARE_DESCRIPTION,
+    url: "/",
+  },
+  twitter: { card: "summary_large_image", title: "The Giving Well Du'a Coach", description: SHARE_DESCRIPTION },
 };
 
 export const viewport: Viewport = {
