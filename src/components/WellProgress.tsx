@@ -62,6 +62,7 @@ export function WellProgress() {
             {t.giftsFromApp === 1 ? "gift" : "gifts"} from people practising here
           </>
         ) : null}
+        {t.launchgood ? <> · includes {formatCad(t.launchgood)} through LaunchGood</> : null}
         <span className="text-espresso/70"> · updated {updated}</span>
       </p>
     </div>

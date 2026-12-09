@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { isLastTenNights } from "@/lib/hijri";
 import { MASTERED_EVENT } from "@/lib/progress";
 import type { Pack, Phrase } from "@/lib/types";
 import { GiveButtons, GivingNote } from "./SadaqahBanner";
@@ -13,20 +14,6 @@ const subscribeNoop = () => () => {};
 function isHiddenSaved(): boolean {
   try {
     return Number(localStorage.getItem(HIDE_KEY) ?? 0) > Date.now();
-  } catch {
-    return false;
-  }
-}
-
-/** True during the last ten nights of Ramadan (Umm al-Qurā calendar), checked in the browser only. */
-function isLastTenNights(): boolean {
-  try {
-    const parts = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura", { month: "numeric", day: "numeric" }).formatToParts(
-      new Date(),
-    );
-    const month = Number(parts.find((p) => p.type === "month")?.value);
-    const day = Number(parts.find((p) => p.type === "day")?.value);
-    return month === 9 && day >= 20;
   } catch {
     return false;
   }
