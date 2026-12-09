@@ -7,6 +7,7 @@ import { splitArabicWords } from "@/lib/packs";
 import { useCoach } from "@/lib/useCoach";
 import { MicButton } from "./MicButton";
 import { Feedback } from "./Feedback";
+import { RecordPrompt } from "./RecordPrompt";
 
 type Stage = "ready" | "calling" | "countdown" | "replying" | "after";
 
@@ -72,6 +73,11 @@ export function CallAndResponse({ phrase, arabic, transliteration }: { phrase: P
           {call.arabic}
         </p>
         <p className="text-sm italic text-espresso/90">{call.transliteration}</p>
+      </div>
+
+      <div>
+        <p className="mb-2 text-center text-xs font-bold uppercase tracking-wide text-gold-ink">You reply</p>
+        <RecordPrompt arabic={arabic} transliteration={transliteration} />
       </div>
 
       <div className="flex min-h-28 flex-col items-center justify-center" aria-live="assertive">

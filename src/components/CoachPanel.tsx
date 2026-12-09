@@ -4,6 +4,7 @@ import type { Phrase } from "@/lib/types";
 import { useCoach } from "@/lib/useCoach";
 import { MicButton } from "./MicButton";
 import { Feedback } from "./Feedback";
+import { RecordPrompt } from "./RecordPrompt";
 
 export function CoachPanel({ phrase, arabic, transliteration }: { phrase: Phrase; arabic: string; transliteration: string }) {
   const coach = useCoach(phrase, arabic, transliteration);
@@ -15,6 +16,7 @@ export function CoachPanel({ phrase, arabic, transliteration }: { phrase: Phrase
         </h2>
         <p className="text-sm text-espresso/90">Listen once, then record yourself saying it.</p>
       </div>
+      <RecordPrompt arabic={arabic} transliteration={transliteration} />
       <MicButton state={coach.state} onStart={coach.start} onStop={coach.stop} />
       {coach.error && <p className="rounded-xl bg-rose-50 p-3 text-sm text-rose-800">{coach.error}</p>}
       {coach.feedback && <Feedback feedback={coach.feedback} mode={coach.mode} justMastered={coach.justMastered} />}
