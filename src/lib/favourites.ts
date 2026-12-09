@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useSyncExternalStore } from "react";
-import { todayStr } from "./progress";
+import { LOCAL_CHANGE_EVENT, todayStr } from "./progress";
 
 /**
  * Favourites and revision, saved in this browser only.
@@ -43,10 +43,23 @@ function read(): ReviewState {
   return cachedValue;
 }
 
-function write(next: ReviewState) {
+function write(next: ReviewState, { silent = false } = {}) {
   window.localStorage.setItem(KEY, JSON.stringify(next));
   listeners.forEach((l) => l());
+  if (!silent) window.dispatchEvent(new Event(LOCAL_CHANGE_EVENT));
 }
+
+/** Current favourites and revision dates on this device (for account sync). */
+export function readReview(): ReviewState {
+  return read();
+}
+
+/** Replace favourites and revision dates without triggering another sync (for account sync). */
+export function replaceReview(next: ReviewState) {
+  write({ ...EMPTY, ...next }, { silent: true });
+}
+
+export const EMPTY_REVIEW = EMPTY;
 
 function subscribe(cb: () => void) {
   listeners.add(cb);

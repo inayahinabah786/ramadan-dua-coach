@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Amiri, Cinzel, Montserrat, Playfair_Display } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import { AuthSync } from "@/components/AuthSync";
 import { Header } from "@/components/Header";
 import { SadaqahBanner } from "@/components/SadaqahBanner";
 import { SocialLinks } from "@/components/SocialLinks";
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`h-full antialiased ${montserrat.variable} ${playfair.variable} ${cinzel.variable} ${amiri.variable}`}
     >
       <body className="min-h-full flex flex-col font-sans">
+        <AuthSync />
         <Header />
         <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-10 pt-4">
           {children}

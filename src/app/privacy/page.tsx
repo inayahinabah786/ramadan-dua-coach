@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CONTACT_URL, LegalPage } from "@/components/LegalPage";
 
 export const metadata: Metadata = { title: "Privacy Policy · The Giving Well Du'a & Greetings Coach" };
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="8 December 2026">
+    <LegalPage title="Privacy Policy" updated="9 December 2026">
       <p>
         The Giving Well Du&apos;a &amp; Greetings Coach is run by Barakah Social Enterprise Inc. (&quot;we&quot;). It is
-        free and needs no account. This page explains what the app keeps, what it sends to other services, and why.
+        free and needs no account. Signing in is optional, and only saves your progress. This page explains what the app keeps, what it sends to other services, and why.
       </p>
 
       <h2>What stays on your device</h2>
@@ -16,6 +17,25 @@ export default function PrivacyPage() {
         Your progress is saved in your browser&apos;s local storage, not on our servers. That includes your practice
         streak, the phrases you&apos;ve mastered, your favourites and revision dates, your chosen voice, whether you&apos;ve hidden the giving card, and a
         backup made when you turn on Judge Demo mode. Clearing your browser&apos;s site data removes all of it.
+      </p>
+
+      <h2>If you choose to sign in</h2>
+      <p>
+        You can sign in with Google or with a code sent to your email, so your progress follows you to other devices.
+        We then keep two things on our servers: your email address, and your practice progress (streak, mastered
+        phrases, practice counts, favourites and revision dates). We don&apos;t keep your name or photo, even if you
+        sign in with Google, and your account is never linked to your voice recordings or to any gift you make. Judge
+        Demo data is never saved to an account.
+      </p>
+      <p>
+        Accounts are run by <strong>Supabase</strong>, which stores this data in Canada. Sign-in codes are emailed
+        through <strong>Resend</strong>. If you use Google, Google confirms your email address to us. A sign-in session
+        is kept in your browser&apos;s local storage; there are no tracking cookies.
+      </p>
+      <p>
+        You can delete your account at any time from the <Link href="/account">Save progress</Link> page. That permanently
+        removes your email address and saved progress from our servers straight away. Signing out removes the progress
+        from that device.
       </p>
 
       <h2>Your voice recordings</h2>
@@ -37,6 +57,9 @@ export default function PrivacyPage() {
           <strong>Quran Foundation</strong> provides the Qārī recitation. Your browser loads the audio from Quran
           Foundation&apos;s servers, so they receive your IP address. Our server uses its own credentials for the request,
           and nothing about you is sent.
+        </li>
+        <li>
+          <strong>Supabase and Resend</strong> run optional sign-in, only if you choose to sign in, as described above.
         </li>
         <li>
           <strong>Google (Gemini) or OpenAI</strong> receive your recording only when you ask for feedback, as described
@@ -63,7 +86,7 @@ export default function PrivacyPage() {
 
       <h2>What we don&apos;t do</h2>
       <ul>
-        <li>No accounts, no sign-in, and no advertising.</li>
+        <li>No required accounts, and no advertising.</li>
         <li>No tracking cookies or analytics scripts in the app.</li>
         <li>We don&apos;t sell or share your information.</li>
       </ul>
