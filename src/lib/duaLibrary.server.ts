@@ -3,7 +3,7 @@ import packData from "../../data/ramadan_dua_coach_pack.json";
 import config from "../../data/dua_library.json";
 import snapshot from "../../data/dua_library_snapshot.json";
 import practice from "../../data/dua_library_practice.json";
-import { buildLibrary } from "./duaLibrary.mjs";
+import { buildLibrary, libraryPhraseId } from "./duaLibrary.mjs";
 import { DUA_LIBRARY_NAME } from "./packs";
 import type { Delivery, KeyLetter, Pack, Phrase } from "./types";
 
@@ -82,7 +82,6 @@ interface PracticeNote {
 const notes = practice.notes as Record<string, PracticeNote>;
 
 export const LIBRARY_PACK_ID = "from_the_giving_well";
-export const libraryPhraseId = (duaId: string) => `gw_${duaId}`;
 
 /**
  * Library du'as that have practice notes in data/dua_library_practice.json, as a practice pack.
@@ -98,7 +97,7 @@ export function toPracticePack(duas: LibraryDua[]): { pack: Pack; readOnly: Libr
       continue;
     }
     phrases.push({
-      id: libraryPhraseId(d.duaId),
+      id: libraryPhraseId(d.duaId, d.arabic),
       dua_id: d.duaId,
       title: n.title,
       arabic: d.arabic,

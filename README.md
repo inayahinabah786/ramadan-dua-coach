@@ -86,6 +86,7 @@ The `/library` page shows du'as from The Giving Well's own Du'a Library sheet (a
 - The page re-reads the sheet at most once an hour, and `npm run build` refreshes `data/dua_library_snapshot.json` first. If the sheet can't be reached, the page shows the last snapshot.
 - Rules (in `src/lib/duaLibrary.mjs`): only `Verified?` exactly `Yes`; only types Du'a, Du'a (Qur'an) and Dhikr; rows with a missing Arabic, transliteration, translation or source are skipped, never filled in; a du'a already in the packs is linked to that phrase, not copied. Text is shown exactly as written in the sheet.
 - Du'as with notes in `data/dua_library_practice.json` (title, letters to listen for, tip, when and how, keyed by Du'a ID) become practice cards with the AI coach; the rest show as reading cards. Each tip lists its source there.
+- Recordings: `node scripts/generate-library-audio.mjs` records every library du'a that has practice notes with the app's ElevenLabs voices (run it again with `AUDIO_SUBDIR=muslimah ELEVENLABS_VOICE_ID=<Muslimah voice>` for the second voice). Files are named after the card id, which fingerprints the sheet's Arabic, so an edited du'a never plays an old recording; it uses the device voice until it is recorded again.
 - `npm run sync:duas` prints what was added, linked and skipped. `links` and `not_duplicates` in `data/dua_library.json` correct the duplicate matcher by hand.
 
 ## Judge Demo Mode

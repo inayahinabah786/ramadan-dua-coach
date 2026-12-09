@@ -214,3 +214,20 @@ export function buildLibrary(csvText, packFile, overrides = {}) {
 
   return { added, duplicates, skipped };
 }
+
+/**
+ * The practice-card id for a library du'a. It carries a short fingerprint of the sheet's exact
+ * Arabic, and the recordings are named after it (public/audio/<id>.mp3). If the Arabic in the sheet
+ * is ever edited, the id changes, so an old recording can never play over new text: the card uses
+ * the device voice until it is recorded again.
+ * @param {string} duaId
+ * @param {string} arabic
+ */
+export function libraryPhraseId(duaId, arabic) {
+  let h = 0x811c9dc5;
+  for (const ch of arabic) {
+    h ^= ch.codePointAt(0);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return `gw_${duaId}_${h.toString(16).padStart(8, "0")}`;
+}

@@ -9,3 +9,4 @@ export declare function buildLibrary(
 };
 export declare function parseCsv(text: string): string[][];
 export declare function foldArabic(s: string): string;
+export declare function libraryPhraseId(duaId: string, arabic: string): string;
