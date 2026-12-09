@@ -181,5 +181,7 @@ export async function getWellCampaign(): Promise<Campaign | null> {
   if (!id || !isLaunchGoodConfigured()) return null;
   const c = await getCampaign(id);
   // Never promote a finished, failed or wrong campaign as ours: it must still be taking gifts.
-  return c && c.status === "active" ? c : null;
+  if (!c || c.status !== "active") return null;
+  // It's our campaign: name The Giving Well rather than the personal account that created it.
+  return { ...c, organization: "The Giving Well" };
 }
