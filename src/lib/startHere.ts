@@ -10,6 +10,15 @@ export interface StartStage {
 
 export const START_STAGES: StartStage[] = [
   {
+    title: "Stage 0 · The shahādah",
+    intro: "The testimony of faith, at the heart of Islam. Listen and learn how the words sound, one half at a time.",
+    steps: [
+      { id: "sh_first", note: "The first half: there is no god but Allah." },
+      { id: "sh_second", note: "The second half: Muhammad ﷺ is the Messenger of Allah." },
+      { id: "sh_full", note: "Both halves together. Saying them sincerely, believing them in your heart, is how a person becomes Muslim, whenever your heart is ready." },
+    ],
+  },
+  {
     title: "Stage 1 · The call to prayer (athan)",
     intro: "Five times a day you will hear the athan. Learn what each line means, how it sounds, and what to say back.",
     steps: [

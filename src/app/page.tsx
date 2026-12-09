@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PackPicker } from "@/components/PackPicker";
+import { ShahadahCard } from "@/components/ShahadahCard";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
           heart drawing closer to Allah ﷻ.
         </p>
       </section>
+      <ShahadahCard />
       <Link
         href="/start"
         data-testid="start-here-link"
@@ -26,7 +28,7 @@ export default function Home() {
         <span aria-hidden className="text-3xl">🌱</span>
         <span className="min-w-0 flex-1">
           <span className="block font-serif font-semibold text-forest">New Muslim? Start here</span>
-          <span className="block text-sm text-espresso/90">The essentials in a gentle order, starting with the prayer.</span>
+          <span className="block text-sm text-espresso/90">The essentials in a gentle order, starting with the shahādah.</span>
         </span>
         <span aria-hidden className="text-forest">→</span>
       </Link>

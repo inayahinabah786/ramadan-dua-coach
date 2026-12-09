@@ -4,6 +4,105 @@
   "notes": "Arabic is fully voweled (tashkeel). Sources are listed per phrase so a teacher can review them. delivery is one of: say_out_loud, say_quietly, before_stepping_in, after_stepping_out, say_in_reply. practice_mode is one of: listen_and_repeat, call_and_response.",
   "packs": [
     {
+      "id": "shahadah",
+      "title": "The Shahādah",
+      "subtitle": "The testimony of faith, at the heart of Islam",
+      "emoji": "🤍",
+      "practice_mode": "listen_and_repeat",
+      "phrases": [
+        {
+          "id": "sh_first",
+          "title": "1. There is no god but Allah",
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+          "transliteration": "Ashhadu an lā ilāha illā Allāh",
+          "meaning": "I bear witness that there is no god but Allah.",
+          "why_it_matters": "The first half of the shahādah: Allah alone is worthy of worship.",
+          "reflection": "Every other part of Islam grows from this one sentence.",
+          "source": "Ṣaḥīḥ al-Bukhārī 8 (Ibn ʿUmar); al-Mawsūʿa al-Fiqhiyya al-Kuwaytiyya 4/266; al-Nawawī, al-Adhkār 1/555",
+          "key_letters": [
+            {
+              "letter": "ش",
+              "name": "shīn",
+              "hint": "A soft sh, like in “shop”."
+            },
+            {
+              "letter": "ه",
+              "name": "hāʾ in ilāha",
+              "hint": "A light breathy h. Don't stop on it."
+            }
+          ],
+          "pronunciation_tip": "Don't stretch the A at the start of Ashhadu: a long “Āshhadu” turns it into a question. Say “lā ilāha illā Allāh” in one breath, without stopping after ilāha.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Learn this half first, one word at a time.",
+            "how": "Listen, then follow the words. Use the slow speed until it feels natural."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "sh_second",
+          "title": "2. Muhammad is the Messenger of Allah",
+          "arabic": "وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+          "transliteration": "Wa ashhadu anna Muḥammadan rasūlu Allāh",
+          "meaning": "And I bear witness that Muhammad is the Messenger of Allah.",
+          "why_it_matters": "The second half: Muhammad ﷺ is the Messenger whose teaching shows how to worship Allah.",
+          "reflection": "Believing in the Messenger ﷺ means following what he brought from Allah.",
+          "source": "Ṣaḥīḥ al-Bukhārī 8 (Ibn ʿUmar); al-Mawsūʿa al-Fiqhiyya al-Kuwaytiyya 4/266; al-Nawawī, al-Adhkār 1/555",
+          "key_letters": [
+            {
+              "letter": "ش",
+              "name": "shīn",
+              "hint": "A soft sh, like in “shop”."
+            },
+            {
+              "letter": "ح",
+              "name": "ḥāʾ in Muḥammad",
+              "hint": "A clean, breathy h from the middle of the throat, stronger than an English h."
+            }
+          ],
+          "pronunciation_tip": "Hold the doubled n in “anna” and the doubled m in “Muḥammad” a moment longer. Muḥammadan ends in “-an” because it follows anna.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Learn this half once the first feels easy.",
+            "how": "Listen, then follow the words. Join it smoothly to the first half with “wa” (and)."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        },
+        {
+          "id": "sh_full",
+          "title": "3. The full shahādah",
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+          "transliteration": "Ashhadu an lā ilāha illā Allāh, wa ashhadu anna Muḥammadan rasūlu Allāh",
+          "meaning": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+          "why_it_matters": "These are the words at the heart of Islam. A person becomes Muslim by saying them sincerely, believing them in their heart.",
+          "reflection": "It's a personal step between you and Allah, and it's yours to take whenever your heart is ready.",
+          "source": "Ṣaḥīḥ al-Bukhārī 8 (Ibn ʿUmar); al-Mawsūʿa al-Fiqhiyya al-Kuwaytiyya 4/266; al-Nawawī, al-Adhkār 1/555; ghusl after: Sunan Abī Dāwūd 355 (Qays ibn ʿĀṣim; ṣaḥīḥ)",
+          "key_letters": [
+            {
+              "letter": "ش",
+              "name": "shīn",
+              "hint": "A soft sh, like in “shop”."
+            },
+            {
+              "letter": "ح",
+              "name": "ḥāʾ in Muḥammad",
+              "hint": "A clean, breathy h from the middle of the throat, stronger than an English h."
+            }
+          ],
+          "pronunciation_tip": "Take a breath before you start and at the comma, not after “lā ilāha”.",
+          "delivery": "say_out_loud",
+          "etiquette": {
+            "when": "Here you can listen and learn how the words sound. You can say the shahādah anywhere, with no ceremony, witness or permission needed.",
+            "how": "Many people like to say it with a local masjid or a Muslim friend, who can welcome and support them. Afterwards it is sunnah to take a ghusl (a full shower) as a fresh start."
+          },
+          "gender_variants": null,
+          "call_prompt": null
+        }
+      ]
+    },
+    {
       "id": "ramadan_fasting",
       "title": "Ramadan, Fasting & Night of Power",
       "subtitle": "The moon, the fast, iftar, and the last ten nights",
