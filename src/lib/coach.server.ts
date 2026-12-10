@@ -57,6 +57,29 @@ function firstSentence(s: string): string {
   return (m ? m[0] : s).trim();
 }
 
+/** Shown when nobody could be heard: every word "missing", never praise for a silent take. */
+export function couldNotHearFeedback(p: EvaluatePayload): CoachFeedback {
+  return sanitizeFeedback(
+    {
+      encouragement: "I couldn't quite hear you that time, and that's okay.",
+      word_feedback: splitArabicWords(p.arabic).map((w) => ({ word: w, transliteration: "", status: "missing", note: "" })),
+      single_tip: "Hold your phone a little closer and say the phrase at a comfortable volume.",
+      focus_word: "",
+    },
+    p,
+  );
+}
+
+type ModelFeedback = Partial<CoachFeedback> & { heard_text?: unknown; speech_detected?: unknown };
+
+/** The model's answer, unless it says it heard no speech: then the gentle "couldn't hear" result. */
+function fromModel(raw: unknown, p: EvaluatePayload): CoachFeedback {
+  const r = (raw ?? {}) as ModelFeedback;
+  const heard = typeof r.heard_text === "string" ? r.heard_text.trim() : "";
+  if (r.speech_detected === false || !heard) return couldNotHearFeedback(p);
+  return sanitizeFeedback(r, p);
+}
+
 export function sanitizeFeedback(raw: unknown, p: EvaluatePayload): CoachFeedback {
   const r = (raw ?? {}) as Partial<CoachFeedback>;
   const targetWords = splitArabicWords(p.arabic);
@@ -70,7 +93,7 @@ export function sanitizeFeedback(raw: unknown, p: EvaluatePayload): CoachFeedbac
     return {
       word: w,
       transliteration: (m?.transliteration || (translitWords.length === targetWords.length ? translitWords[i] : "")).replace(/[,،]/g, ""),
-      status: m && valid.includes(m.status as WordStatus) ? (m.status as WordStatus) : "good",
+      status: m && valid.includes(m.status as WordStatus) ? (m.status as WordStatus) : "missing",
       note: soften(m?.note ?? ""),
     };
   });
@@ -94,17 +117,7 @@ const ENCOURAGEMENTS = [
 
 export function mockFeedback(p: EvaluatePayload, audioBytes: number): CoachFeedback {
   const words = splitArabicWords(p.arabic);
-  if (audioBytes < 1500) {
-    return sanitizeFeedback(
-      {
-        encouragement: "I couldn't quite hear you that time, and that's okay.",
-        word_feedback: words.map((w) => ({ word: w, transliteration: "", status: "missing", note: "" })),
-        single_tip: "Hold your phone a little closer and say the phrase at a comfortable volume.",
-        focus_word: "",
-      },
-      p,
-    );
-  }
+  if (audioBytes < 1500) return couldNotHearFeedback(p);
   // Pick a word that contains one of the key letters to "polish" about half the time.
   const keyLetters = p.key_letters.map((k) => k.letter);
   const focusIdx = words.findIndex((w) => keyLetters.some((l) => w.includes(l)));
@@ -137,6 +150,9 @@ function toGeminiSchema(schema: unknown): unknown {
       if (k === "additionalProperties") continue;
       out[k] = toGeminiSchema(v);
     }
+    // Make Gemini write fields in schema order, so it notes what it heard before judging.
+    const props = (schema as { properties?: unknown }).properties;
+    if (props && typeof props === "object") out.propertyOrdering = Object.keys(props);
     return out;
   }
   return schema;
@@ -176,7 +192,7 @@ export async function evaluateWithGemini(audio: Blob, p: EvaluatePayload): Promi
   if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const json = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
   const text = json.candidates?.[0]?.content?.parts?.map((x) => x.text ?? "").join("") ?? "{}";
-  return sanitizeFeedback(JSON.parse(text), p);
+  return fromModel(JSON.parse(text), p);
 }
 
 // ---------- OpenAI (transcribe, then judge with strict JSON schema) ----------
@@ -197,6 +213,7 @@ export async function evaluateWithOpenAI(audio: Blob, p: EvaluatePayload): Promi
   });
   if (!tr.ok) throw new Error(`OpenAI transcription error ${tr.status}: ${(await tr.text()).slice(0, 300)}`);
   const transcript = ((await tr.json()) as { text?: string }).text ?? "";
+  if (!transcript.trim()) return couldNotHearFeedback(p);
 
   const chat = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
@@ -222,7 +239,7 @@ export async function evaluateWithOpenAI(audio: Blob, p: EvaluatePayload): Promi
   });
   if (!chat.ok) throw new Error(`OpenAI error ${chat.status}: ${(await chat.text()).slice(0, 300)}`);
   const cj = (await chat.json()) as { choices?: { message?: { content?: string } }[] };
-  return sanitizeFeedback(JSON.parse(cj.choices?.[0]?.message?.content ?? "{}"), p);
+  return fromModel(JSON.parse(cj.choices?.[0]?.message?.content ?? "{}"), p);
 }
 
 export function coachMode(): "mock" | "gemini" | "openai" {
