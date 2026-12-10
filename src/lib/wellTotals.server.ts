@@ -52,7 +52,7 @@ type Order = {
 function isWellGift(li: LineItem): boolean {
   const handle = li.product?.handle;
   if (handle === WELL_HANDLE) return true;
-  return handle === DIRECT_HANDLE && /muslim hands/i.test(li.variant?.title ?? "");
+  return handle === DIRECT_HANDLE && /idrf|muslim hands/i.test(li.variant?.title ?? "");
 }
 
 function fromApp(o: Order): boolean {

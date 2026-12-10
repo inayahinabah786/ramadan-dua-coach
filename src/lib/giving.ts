@@ -7,7 +7,7 @@ export const WELL_URL =
   process.env.NEXT_PUBLIC_DONATION_URL ||
   `https://www.thegivingwell.ca/products/community-water-well-collective-dua-sadaqah-jariyah?${UTM}&utm_campaign=well`;
 
-/** Direct Donation, preset to the $10 / Muslim Hands Canada (Water Well Project) variant. */
+/** Direct Donation, preset to the $10 / IDRF (Water Well Project) variant. */
 export const GIVE_10_URL = `https://www.thegivingwell.ca/products/sadaqah-jariyah-direct-donation?variant=68881961386178&${UTM}&utm_campaign=give10`;
 
 export const LEDGER_URL = `https://www.thegivingwell.ca/pages/our-promise?${UTM}&utm_campaign=ledger`;

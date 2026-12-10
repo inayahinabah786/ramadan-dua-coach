@@ -16,8 +16,35 @@ const RATE_LIMIT = 30;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
 const hits = new Map<string, number[]>();
 
+// Daily ceilings keep the free AI quota (or a billing cap) from being used up by one person or a bot.
+// Also in memory per server instance, so they are soft guards. Set COACH_DAILY_LIMIT / COACH_IP_DAILY_LIMIT to tune.
+const envNum = (v: string | undefined, d: number) => (Number.isFinite(Number(v)) && Number(v) > 0 ? Number(v) : d);
+const DAILY_TOTAL = envNum(process.env.COACH_DAILY_LIMIT, 400);
+const DAILY_PER_IP = envNum(process.env.COACH_IP_DAILY_LIMIT, 60);
+const day = { key: "", total: 0, ips: new Map<string, number>() };
+
+function clientIp(req: Request): string {
+  return req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip") || "unknown";
+}
+
+/** Counts one coach check against today's (UTC) ceilings. Returns "ip" or "total" when a ceiling is hit. */
+function dailyLimit(req: Request): "ip" | "total" | null {
+  const today = new Date().toISOString().slice(0, 10);
+  if (day.key !== today) Object.assign(day, { key: today, total: 0, ips: new Map<string, number>() });
+  const ip = clientIp(req);
+  const mine = day.ips.get(ip) ?? 0;
+  if (mine >= DAILY_PER_IP) return "ip";
+  if (day.total >= DAILY_TOTAL) return "total";
+  day.ips.set(ip, mine + 1);
+  day.total += 1;
+  return null;
+}
+
+const RESTING =
+  "The coach is resting for now because lots of people are practising. You can still listen and repeat as much as you like, and try the coach again a little later.";
+
 function rateLimited(req: Request): boolean {
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip") || "unknown";
+  const ip = clientIp(req);
   const now = Date.now();
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < RATE_WINDOW_MS);
   recent.push(now);
@@ -99,6 +126,17 @@ export async function POST(req: Request) {
   const payload = trustedPayload(phrase, typeof sent.arabic === "string" ? sent.arabic : "");
 
   const mode = coachMode();
+  // Only real AI checks count towards the daily ceilings; the demo mock is free.
+  if (mode !== "mock") {
+    const limit = dailyLimit(req);
+    if (limit === "ip") {
+      return NextResponse.json(
+        { error: "That's a lot of practice today, mashaAllah. The coach needs a rest until tomorrow. You can keep listening and repeating." },
+        { status: 429 },
+      );
+    }
+    if (limit === "total") return NextResponse.json({ error: RESTING, resting: true }, { status: 503 });
+  }
   try {
     const feedback =
       mode === "gemini"
@@ -109,6 +147,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ feedback, mode } satisfies EvaluateResponse);
   } catch (err) {
     console.error("[evaluate]", err);
+    // Google's quota or capacity ran out even after retries: say the coach is resting, not that something broke.
+    if (err instanceof Error && /Gemini error (429|503)/.test(err.message)) {
+      return NextResponse.json({ error: RESTING, resting: true }, { status: 503 });
+    }
     // Be honest: don't invent feedback for a recording nobody listened to.
     return NextResponse.json(
       { error: "The coach couldn't listen this time. Please try again in a moment. You can keep listening and repeating meanwhile." },

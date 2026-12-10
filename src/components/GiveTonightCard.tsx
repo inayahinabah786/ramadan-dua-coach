@@ -112,8 +112,9 @@ export function GiveTonightCard() {
           Give on LaunchGood →
         </a>
         <p className="mt-2 text-[11px] text-espresso/80">
-          The Giving Well&apos;s own campaign on LaunchGood, for the same Muslim Hands Canada well as the shares in our
-          shop. 100% of every gift goes to the well, after payment and platform fees. We keep $0.
+          The Giving Well&apos;s own campaign on LaunchGood. Funds go to IDRF (International Development and Relief
+          Foundation), a registered Canadian charity, for clean water projects. 100% of every gift is passed on, after
+          payment and platform fees. We keep $0.
         </p>
       </div>
     </aside>

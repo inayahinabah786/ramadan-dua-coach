@@ -35,7 +35,7 @@ const amiri = Amiri({
 export const metadata: Metadata = {
   metadataBase: new URL("https://ramadan-dua-coach.vercel.app"),
   ...pageMetadata({ path: "/" }),
-  icons: { icon: "/giving-well-favicon.png" },
+  icons: { icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/icon-192.png", type: "image/png", sizes: "192x192" }] },
   appleWebApp: { title: "Du'a Coach", capable: true, statusBarStyle: "default" },
 };
 

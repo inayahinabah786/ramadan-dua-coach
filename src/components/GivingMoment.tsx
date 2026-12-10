@@ -110,7 +110,7 @@ export function GivingMoment({ pack, phrase, mastered }: { pack: Pack; phrase: P
       </div>
       <p className="text-sm text-ink">{moment.body}</p>
       <p className="text-sm font-semibold text-forest" data-testid="well-headline">
-        Help us dig a Community Deep Water Well. The Giving Well raises it, and Muslim Hands Canada, a registered
+        Help us dig a Community Deep Water Well. The Giving Well raises it, and IDRF, a registered Canadian
         charity, builds it. Your gift becomes water that keeps giving.
       </p>
       {moment.dua && <CollectiveDuaCard />}
