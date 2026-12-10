@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://ramadan-dua-coach.vercel.app"),
   title: "The Giving Well Du'a & Greetings Coach",
   description: SHARE_DESCRIPTION,
-  icons: { icon: "/giving-well-favicon.png" },
+  icons: { icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/icon-192.png", type: "image/png", sizes: "192x192" }] },
   appleWebApp: { title: "Du'a Coach", capable: true, statusBarStyle: "default" },
   openGraph: {
     type: "website",
