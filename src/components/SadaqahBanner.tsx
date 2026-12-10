@@ -36,9 +36,8 @@ export function GiveButtons({ compact = false }: { compact?: boolean }) {
 export function GivingNote() {
   return (
     <p className="text-xs text-espresso/90">
-      100% of every gift goes to The Giving Well&apos;s Community Deep Water Well, built through Muslim Hands Canada, a
-      registered charity, after payment and platform fees (Shopify). Gifts on LaunchGood go to IDRF, a registered Canadian
-      charity, for clean water projects. We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
+      100% of every gift goes to The Giving Well&apos;s Community Deep Water Well, built through IDRF, a registered Canadian
+      charity, after payment and platform fees (Shopify). Gifts on LaunchGood also go to IDRF, for clean water projects. We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
       so gifts don&apos;t get a tax receipt.{" "}
       <a
         href={LEDGER_URL}
@@ -74,13 +73,13 @@ export function SadaqahBanner() {
           <>
             When Sa&apos;d ibn &apos;Ubadah (may Allah be pleased with him) asked which charity is best, the Prophet ﷺ
             answered, &ldquo;Water&rdquo; (Sunan Abī Dāwūd 1679). If this free app is helping you, every share flows into
-            The Giving Well&apos;s Community Deep Water Well. It&apos;s built through Muslim Hands Canada, a registered
-            charity, so clean water reaches a whole community, and the reward keeps flowing.
+            The Giving Well&apos;s Community Deep Water Well. It&apos;s built through IDRF, a registered
+            Canadian charity, so clean water reaches a whole community, and the reward keeps flowing.
           </>
         ) : (
           <>
             This du&apos;a coach is free for everyone, always. Every share flows into The Giving Well&apos;s Community
-            Deep Water Well. It&apos;s built through Muslim Hands Canada, a registered charity, so clean water reaches
+            Deep Water Well. It&apos;s built through IDRF, a registered Canadian charity, so clean water reaches
             a whole community, and the reward keeps flowing.
           </>
         )}
