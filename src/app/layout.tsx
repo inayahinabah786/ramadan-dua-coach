@@ -5,6 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { SadaqahBanner } from "@/components/SadaqahBanner";
 import { SocialLinks } from "@/components/SocialLinks";
+import { pageMetadata } from "@/lib/seo";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -31,23 +32,11 @@ const amiri = Amiri({
   display: "swap",
 });
 
-const SHARE_DESCRIPTION =
-  "Practise du'as, the athan and your prayer out loud, with one gentle tip at a time. Free for new Muslims, no account needed.";
-
 export const metadata: Metadata = {
   metadataBase: new URL("https://ramadan-dua-coach.vercel.app"),
-  title: "The Giving Well Du'a & Greetings Coach",
-  description: SHARE_DESCRIPTION,
+  ...pageMetadata({ path: "/" }),
   icons: { icon: "/giving-well-favicon.png" },
   appleWebApp: { title: "Du'a Coach", capable: true, statusBarStyle: "default" },
-  openGraph: {
-    type: "website",
-    siteName: "The Giving Well Du'a Coach",
-    title: "The Giving Well Du'a Coach",
-    description: SHARE_DESCRIPTION,
-    url: "/",
-  },
-  twitter: { card: "summary_large_image", title: "The Giving Well Du'a Coach", description: SHARE_DESCRIPTION },
 };
 
 export const viewport: Viewport = {

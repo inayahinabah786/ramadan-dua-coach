@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 // The picture shown when someone shares the app on WhatsApp, iMessage, Instagram or social media.
-export const alt = "The Giving Well Du'a Coach: say your du'as out loud, with confidence";
+export const alt = "The Giving Well Du'a & Greetings Coach: say your du'as out loud, with confidence";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

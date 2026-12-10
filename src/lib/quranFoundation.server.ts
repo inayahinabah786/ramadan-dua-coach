@@ -99,10 +99,29 @@ interface AudioFile {
 }
 
 /**
- * Audio URLs for an ayah range, in order. Returns [] when not configured or on any error,
- * so the app falls back to its own recordings.
+ * Direct al-ʿAfāsī ayah files on the same CDN the API points to (verses.quran.com/Alafasy/mp3/SSSAAA.mp3).
+ * Used when the API is not configured or has no audio for a sūrah (e.g. pre-live keys only cover some chapters).
+ * Only for the default reciter, since that is the only folder name we know.
+ */
+function directAfasyUrls(ref: RecitationRef): string[] {
+  const id = process.env.QF_RECITATION_ID?.trim() || DEFAULT_RECITATION_ID;
+  if (id !== DEFAULT_RECITATION_ID) return [];
+  const pad = (n: number) => String(n).padStart(3, "0");
+  const urls: string[] = [];
+  for (let n = ref.ayah_from; n <= ref.ayah_to; n++) urls.push(`${AUDIO_BASE_URL}/Alafasy/mp3/${pad(ref.surah)}${pad(n)}.mp3`);
+  return urls;
+}
+
+/**
+ * Audio URLs for an ayah range, in order. Tries the Quran Foundation API first, then the direct
+ * al-ʿAfāsī files; returns [] only if both are unavailable, so the app falls back to its own recordings.
  */
 export async function getRecitationUrls(ref: RecitationRef): Promise<string[]> {
+  const fromApi = await getApiRecitationUrls(ref);
+  return fromApi.length ? fromApi : directAfasyUrls(ref);
+}
+
+async function getApiRecitationUrls(ref: RecitationRef): Promise<string[]> {
   const cfg = config();
   if (!cfg) return [];
   try {

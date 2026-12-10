@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CONTACT_URL, LegalPage } from "@/components/LegalPage";
 
-export const metadata: Metadata = { title: "Terms of Use · The Giving Well Du'a & Greetings Coach" };
+export const metadata: Metadata = pageMetadata({ title: "Terms of Use", path: "/terms" });
 
 export default function TermsPage() {
   return (

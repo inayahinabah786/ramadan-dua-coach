@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { PracticeView } from "@/components/PracticeView";
 import { getLibrary, toPracticePack } from "@/lib/duaLibrary.server";
@@ -7,10 +8,11 @@ import { DUA_LIBRARY_NAME, getPhrase } from "@/lib/packs";
 // Re-read The Giving Well's Du'a Library sheet at most once an hour (matches refresh_minutes in data/dua_library.json).
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: `${DUA_LIBRARY_NAME} · Du'a Coach`,
+export const metadata: Metadata = pageMetadata({
+  title: DUA_LIBRARY_NAME,
   description: "The du'as and dhikr shared on The Giving Well's Instagram, TikTok and YouTube Shorts.",
-};
+  path: "/library",
+});
 
 export default async function LibraryPage() {
   const { duas, links } = await getLibrary();
