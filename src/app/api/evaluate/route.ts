@@ -6,7 +6,9 @@ import type { EvaluatePayload, EvaluateResponse, Phrase } from "@/lib/types";
 
 export const runtime = "nodejs";
 
-const MAX_AUDIO_BYTES = 8 * 1024 * 1024;
+// Vercel refuses request bodies over 4.5 MB before this route runs; stay under it.
+const MAX_AUDIO_BYTES = 4 * 1024 * 1024;
+const MIN_AUDIO_BYTES = 1_000;
 
 // A gentle per-visitor limit so a shared link can't run up the AI bill.
 // Kept in memory, so it is per server instance: a soft guard, not a hard quota.
@@ -69,6 +71,14 @@ export async function POST(req: Request) {
   const payloadRaw = form.get("payload");
   if (!(audio instanceof Blob) || typeof payloadRaw !== "string") {
     return NextResponse.json({ error: "Missing 'audio' file or 'payload' JSON." }, { status: 400 });
+  }
+  // Don't send empty takes or non-audio files to the AI: there is nothing to listen to.
+  const type = audio.type.toLowerCase();
+  if (audio.size < MIN_AUDIO_BYTES || (type && !type.startsWith("audio/") && !type.startsWith("video/") && type !== "application/octet-stream")) {
+    return NextResponse.json(
+      { error: "I couldn't hear anything in that recording. Check your mic, then tap record and say the phrase again." },
+      { status: 400 },
+    );
   }
   if (audio.size > MAX_AUDIO_BYTES) {
     return NextResponse.json({ error: "Recording is too long. Try a shorter take." }, { status: 413 });
