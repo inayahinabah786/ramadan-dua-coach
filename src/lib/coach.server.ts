@@ -77,7 +77,25 @@ function fromModel(raw: unknown, p: EvaluatePayload): CoachFeedback {
   const r = (raw ?? {}) as ModelFeedback;
   const heard = typeof r.heard_text === "string" ? r.heard_text.trim() : "";
   if (r.speech_detected === false || !heard) return couldNotHearFeedback(p);
-  return sanitizeFeedback(r, p);
+  const feedback = sanitizeFeedback(r, p);
+  // If none of the target words appear in what was heard, the learner said something else:
+  // don't let a "good" stand for a word nobody said.
+  const heardWords = new Set(splitArabicWords(heard).map(bareArabic));
+  const anyHeard = feedback.word_feedback.some((w) => heardWords.has(bareArabic(w.word)));
+  if (!anyHeard) {
+    for (const w of feedback.word_feedback) if (w.status === "good") w.status = "missing";
+  }
+  return feedback;
+}
+
+/** Arabic without tashkeel, tatweel or alef/yā/tā marbūṭa spelling differences, for loose matching. */
+function bareArabic(word: string): string {
+  return word
+    .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "")
+    .replace(/[\u0622\u0623\u0625\u0671]/g, "\u0627")
+    .replace(/\u0649/g, "\u064A")
+    .replace(/\u0629/g, "\u0647")
+    .replace(/[^\u0621-\u064A]/g, "");
 }
 
 export function sanitizeFeedback(raw: unknown, p: EvaluatePayload): CoachFeedback {
@@ -158,38 +176,69 @@ function toGeminiSchema(schema: unknown): unknown {
   return schema;
 }
 
+/** Browsers and tools sometimes send no type (application/octet-stream): read it from the file's first bytes. */
+function audioMimeType(declared: string, bytes: Buffer): string {
+  const t = declared.split(";")[0].trim().toLowerCase();
+  if (t.startsWith("audio/") || t.startsWith("video/")) return t.replace(/^video\//, "audio/");
+  const head = bytes.subarray(0, 12);
+  const ascii = head.toString("latin1");
+  if (head[0] === 0x1a && head[1] === 0x45 && head[2] === 0xdf && head[3] === 0xa3) return "audio/webm";
+  if (ascii.startsWith("OggS")) return "audio/ogg";
+  if (ascii.startsWith("RIFF") && ascii.slice(8, 12) === "WAVE") return "audio/wav";
+  if (ascii.startsWith("fLaC")) return "audio/flac";
+  if (ascii.slice(4, 8) === "ftyp") return "audio/mp4";
+  if (ascii.startsWith("ID3") || (head[0] === 0xff && (head[1] & 0xe0) === 0xe0)) return "audio/mpeg";
+  return "audio/webm";
+}
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
 export async function evaluateWithGemini(audio: Blob, p: EvaluatePayload): Promise<CoachFeedback> {
+  const bytes = Buffer.from(await audio.arrayBuffer());
+  // A take this small holds no speech; don't spend a Gemini call (it rejects empty media anyway).
+  if (bytes.length < 1500) return couldNotHearFeedback(p);
+
   const prompt = await loadCoachPrompt();
-  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
-  const b64 = Buffer.from(await audio.arrayBuffer()).toString("base64");
-  const mimeType = (audio.type || "audio/webm").split(";")[0];
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-  // Gemini sometimes answers 429/500/503 for a moment when it is busy: try once more before giving up.
-  const call = () => fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY! },
-    body: JSON.stringify({
-      system_instruction: { parts: [{ text: prompt.system }] },
-      contents: [
-        {
-          role: "user",
-          parts: [{ text: buildUserMessage(prompt.userTemplate, p) }, { inline_data: { mime_type: mimeType, data: b64 } }],
-        },
-      ],
-      generationConfig: {
-        temperature: 0.3,
-        responseMimeType: "application/json",
-        responseSchema: toGeminiSchema(prompt.schema),
+  const primary = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+  // A second model has its own quota and capacity, so it can answer when the first is busy or rate-limited.
+  const fallback = process.env.GEMINI_FALLBACK_MODEL || "gemini-3.5-flash";
+  const body = JSON.stringify({
+    system_instruction: { parts: [{ text: prompt.system }] },
+    contents: [
+      {
+        role: "user",
+        parts: [
+          { text: buildUserMessage(prompt.userTemplate, p) },
+          { inline_data: { mime_type: audioMimeType(audio.type || "", bytes), data: bytes.toString("base64") } },
+        ],
       },
-    }),
+    ],
+    generationConfig: {
+      temperature: 0.3,
+      responseMimeType: "application/json",
+      responseSchema: toGeminiSchema(prompt.schema),
+    },
   });
-  let res = await call();
-  if (res.status === 429 || res.status >= 500) {
-    console.warn(`[evaluate] Gemini ${res.status}, retrying once`);
-    await new Promise((r) => setTimeout(r, 800));
-    res = await call();
+  const call = (model: string) =>
+    fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY! },
+      body,
+    });
+  const busy = (r: Response) => r.status === 429 || r.status >= 500;
+
+  // Gemini answers 429 (quota) or 503 (high demand) at busy moments: retry once, then try the fallback model.
+  let res = await call(primary);
+  if (busy(res)) {
+    console.warn(`[evaluate] Gemini ${primary} ${res.status}, retrying`);
+    await sleep(1000);
+    res = await call(primary);
   }
-  if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  if (busy(res) && fallback && fallback !== primary) {
+    console.warn(`[evaluate] Gemini ${primary} ${res.status}, trying ${fallback}`);
+    res = await call(fallback);
+  }
+  if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 600)}`);
   const json = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
   const text = json.candidates?.[0]?.content?.parts?.map((x) => x.text ?? "").join("") ?? "{}";
   return fromModel(JSON.parse(text), p);
