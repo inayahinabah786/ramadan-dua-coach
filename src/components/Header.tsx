@@ -11,12 +11,12 @@ export function Header() {
       <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-4 py-3">
         <Link href="/" className="flex min-w-0 items-center gap-2">
           <Image
-            src="/giving-well-favicon.png"
+            src="/giving-well-medallion.png"
             alt=""
-            width={36}
-            height={36}
+            width={40}
+            height={40}
             priority
-            className="h-9 w-9 shrink-0 rounded-lg object-cover ring-1 ring-gold/50 shadow-sm"
+            className="h-10 w-10 shrink-0 rounded-full object-cover shadow-sm"
           />
           <span className="font-brand truncate text-sm font-semibold leading-tight sm:text-[15px]"><span className="sm:hidden">Du&apos;a Coach</span><span className="hidden sm:inline">The Giving Well Du&apos;a &amp; Greetings Coach</span></span>
         </Link>
