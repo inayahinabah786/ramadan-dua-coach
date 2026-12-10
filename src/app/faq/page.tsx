@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-export const metadata: Metadata = { title: "Questions from new Muslims · The Giving Well Du'a & Greetings Coach" };
+export const metadata: Metadata = pageMetadata({ title: "Questions from new Muslims", path: "/faq" });
 
 const QAF = "https://qaf.ai/passages/";
 

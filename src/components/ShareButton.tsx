@@ -12,7 +12,7 @@ export function ShareButton({ className = "" }: { className?: string }) {
     const url = `${window.location.origin}/?utm_source=share&utm_medium=app`;
     if (navigator.share) {
       try {
-        await navigator.share({ title: "The Giving Well Du'a Coach", text: SHARE_TEXT, url });
+        await navigator.share({ title: "The Giving Well Du'a & Greetings Coach", text: SHARE_TEXT, url });
       } catch {
         /* the person closed the share sheet */
       }
