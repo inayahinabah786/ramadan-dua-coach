@@ -42,8 +42,10 @@ export default function TermsPage() {
           Well&apos;s campaign on launchgood.com, under LaunchGood&apos;s own terms.
         </li>
         <li>
-          100% of every gift to the Community Deep Water Well goes to the well, built through Muslim Hands Canada, after
-          payment and platform fees (Shopify, LaunchGood). The Giving Well keeps $0.
+          100% of every gift to the Community Deep Water Well in the store goes to the well, built through Muslim Hands
+          Canada, after payment and platform fees. Gifts to The Giving Well&apos;s LaunchGood campaign are passed on in full
+          to IDRF (International Development and Relief Foundation), a registered Canadian charity, after LaunchGood&apos;s
+          fees. The Giving Well keeps $0.
         </li>
         <li>
           The Giving Well is not a registered charity, so gifts made through it don&apos;t come with a tax receipt.

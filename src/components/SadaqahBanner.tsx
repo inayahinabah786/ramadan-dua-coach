@@ -37,7 +37,8 @@ export function GivingNote() {
   return (
     <p className="text-xs text-espresso/90">
       100% of every gift goes to The Giving Well&apos;s Community Deep Water Well, built through Muslim Hands Canada, a
-      registered charity, after payment and platform fees (Shopify, LaunchGood). We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
+      registered charity, after payment and platform fees (Shopify). Gifts on LaunchGood go to IDRF, a registered Canadian
+      charity, for clean water projects. We keep $0. The Giving Well itself is a social enterprise, not a registered charity,
       so gifts don&apos;t get a tax receipt.{" "}
       <a
         href={LEDGER_URL}
