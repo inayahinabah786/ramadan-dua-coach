@@ -147,7 +147,9 @@ export async function evaluateWithGemini(audio: Blob, p: EvaluatePayload): Promi
   const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   const b64 = Buffer.from(await audio.arrayBuffer()).toString("base64");
   const mimeType = (audio.type || "audio/webm").split(";")[0];
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+  // Gemini sometimes answers 429/500/503 for a moment when it is busy: try once more before giving up.
+  const call = () => fetch(url, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY! },
     body: JSON.stringify({
@@ -165,6 +167,12 @@ export async function evaluateWithGemini(audio: Blob, p: EvaluatePayload): Promi
       },
     }),
   });
+  let res = await call();
+  if (res.status === 429 || res.status >= 500) {
+    console.warn(`[evaluate] Gemini ${res.status}, retrying once`);
+    await new Promise((r) => setTimeout(r, 800));
+    res = await call();
+  }
   if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const json = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
   const text = json.candidates?.[0]?.content?.parts?.map((x) => x.text ?? "").join("") ?? "{}";
