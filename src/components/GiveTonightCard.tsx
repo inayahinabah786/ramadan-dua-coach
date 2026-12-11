@@ -2,7 +2,6 @@
 
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { isLastTenNights } from "@/lib/hijri";
-import { useProgress } from "@/lib/progress";
 
 interface Campaign {
   id: string;
@@ -26,14 +25,13 @@ const money = (n: number, currency: string) =>
   new Intl.NumberFormat("en", { style: "currency", currency, maximumFractionDigits: 0 }).format(n);
 
 /**
- * During the last ten nights of Ramadan (or in Judge Demo mode), invite people to give to The Giving Well's
+ * Shown all year. During the last ten nights of Ramadan it speaks to tonight; otherwise it frames the last ten nights as upcoming. Invites people to give to The Giving Well's
  * own LaunchGood campaign for the Collective Du'a Community Well. Gifts there count toward the same well
  * as the Shopify shares. Hidden until LAUNCHGOOD_WELL_CAMPAIGN_ID is set, or if LaunchGood can't be reached.
  */
 export function GiveTonightCard() {
   const lastTen = useSyncExternalStore(subscribeNoop, () => isLastTenNights(), () => false);
-  const { progress } = useProgress();
-  const show = lastTen || progress.demoMode;
+  const show = true;
   const [campaign, setCampaign] = useState<Campaign | null>(null);
 
   useEffect(() => {
@@ -66,11 +64,12 @@ export function GiveTonightCard() {
       )}
       <div className="p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-gold-ink">
-          🌙 {lastTen ? "The last ten nights" : "Last ten nights preview"} · Give tonight
+          🌙 {lastTen ? "The last ten nights · Give tonight" : "Ramadan giving · Ready for the last ten nights"}
         </p>
         <p className="mt-1 text-sm text-ink">
-          Laylat al-Qadr is better than a thousand months (Sūrat al-Qadr 97:3). You can also give to our Collective
-          Du&apos;a Community Well through LaunchGood. It counts toward the same well.
+          Laylat al-Qadr is better than a thousand months (Sūrat al-Qadr 97:3).{" "}
+          {lastTen ? "" : "It falls in the last ten nights of Ramadan, and charity is loved in every month. "}You can
+          also give to our Collective Du&apos;a Community Well through LaunchGood. It counts toward the same well.
         </p>
         <h3 id="give-tonight-heading" className="mt-3 text-base font-semibold text-forest">
           {campaign.name}
