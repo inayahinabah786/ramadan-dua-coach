@@ -30,11 +30,10 @@ export default function PrivacyPage() {
         account.
       </p>
       <p>
-        Please know that the AI service is run by Google, not by us. The app is in beta, so for now we use Gemini&apos;s free
-        tier. Under Google&apos;s terms for that tier, Google may use what is sent to improve its products, and people at Google
-        may review it. If you&apos;d rather that didn&apos;t happen, simply don&apos;t record; everything else in the app
-        works without it. We plan to move to Google&apos;s paid service after the beta, which has different data terms, and we
-        will update this page when we do.
+        Please know that the AI service is run by Google, not by us. We use Gemini&apos;s paid service. Under Google&apos;s
+        terms for it, Google does not use what is sent to improve its products. Google keeps prompts and responses for a
+        limited time, only to detect and prevent misuse and to meet legal requirements. If you&apos;d rather your recording
+        weren&apos;t sent at all, simply don&apos;t record; everything else in the app works without it.
       </p>
 
       <h2>Daily limits on the coach</h2>
