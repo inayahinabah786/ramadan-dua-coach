@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMetadata({ title: "Privacy Policy", path: 
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="8 December 2026">
+    <LegalPage title="Privacy Policy" updated="11 December 2026">
       <p>
         The Giving Well Du&apos;a &amp; Greetings Coach is run by Barakah Social Enterprise Inc. (&quot;we&quot;). It is
         free and needs no account. This page explains what the app keeps, what it sends to other services, and why.
@@ -21,11 +21,28 @@ export default function PrivacyPage() {
 
       <h2>Your voice recordings</h2>
       <p>
-        When you record yourself and ask for feedback, the recording and the phrase you practised are sent to our server,
-        which passes them to an AI service, Google&apos;s Gemini API (or OpenAI, if Gemini isn&apos;t set up), to write the
-        feedback. We don&apos;t save your recording, and we don&apos;t link it to your name or any account. The AI provider
-        processes it under its own API terms. If you&apos;d rather not send a recording, you can still listen and practise
-        without recording.
+        Recording is always your choice. You can listen, repeat and practise every phrase without ever recording.
+      </p>
+      <p>
+        If you do record and ask for feedback, the recording and the phrase you practised are sent to our server, which
+        passes them to Google&apos;s Gemini API so it can listen and write your tip. (If Gemini isn&apos;t available, the
+        app can use OpenAI instead.) Our app does not save your recording, and we don&apos;t link it to your name or any
+        account.
+      </p>
+      <p>
+        Please know that the AI service is run by Google, not by us. The app is in beta, so for now we use Gemini&apos;s free
+        tier. Under Google&apos;s terms for that tier, Google may use what is sent to improve its products, and people at Google
+        may review it. If you&apos;d rather that didn&apos;t happen, simply don&apos;t record; everything else in the app
+        works without it. We plan to move to Google&apos;s paid service after the beta, which has different data terms, and we
+        will update this page when we do.
+      </p>
+
+      <h2>Daily limits on the coach</h2>
+      <p>
+        To keep the coach available for everyone, each person can ask for a limited number of recording checks per day,
+        and the coach as a whole has a daily limit too. If it is resting, you&apos;ll see a friendly message. You can
+        keep listening and repeating, and try the coach again later. To apply these limits our server briefly counts
+        requests by IP address; these counts are kept in temporary server memory, not in a database, and reset each day.
       </p>
 
       <h2>Services the app uses</h2>
@@ -69,8 +86,13 @@ export default function PrivacyPage() {
         <li>We don&apos;t sell or share your information.</li>
       </ul>
 
-      <h2>Children</h2>
-      <p>The app is for learners of all ages. Children should use the recording feature with a parent or guardian.</p>
+      <h2>Age</h2>
+      <p>
+        The lessons, audio and du&apos;as are for learners of every age. The recording and AI feedback feature is for
+        people aged 18 and over, because Google&apos;s terms for the AI service we use don&apos;t allow it to be used
+        by under-18s. Younger learners are welcome to use the rest of the app, and to practise with a parent or guardian
+        listening along and giving feedback instead of recording.
+      </p>
 
       <h2>Changes and contact</h2>
       <p>

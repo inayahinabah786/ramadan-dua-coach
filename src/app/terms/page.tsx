@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { CONTACT_URL, LegalPage } from "@/components/LegalPage";
 
@@ -6,7 +7,7 @@ export const metadata: Metadata = pageMetadata({ title: "Terms of Use", path: "/
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms of Use" updated="8 December 2026">
+    <LegalPage title="Terms of Use" updated="11 December 2026">
       <p>
         The Giving Well Du&apos;a &amp; Greetings Coach is a free learning tool run by Barakah Social Enterprise Inc. By
         using it, you agree to these terms.
@@ -23,7 +24,9 @@ export default function TermsPage() {
       <h2>AI feedback</h2>
       <p>
         Feedback on your recordings is written by an AI service. It can be wrong, especially about fine points of
-        pronunciation and tajweed. Treat it as encouragement, not a final judgement.
+        pronunciation and tajweed. Treat it as encouragement, not a final judgement. Recording is optional and for people
+        aged 18 and over; the coach also has daily limits, and may sometimes be resting. See our{" "}
+        <Link href="/privacy">Privacy Policy</Link> for what happens to your recording.
       </p>
 
       <h2>Qur&apos;an recitation</h2>
