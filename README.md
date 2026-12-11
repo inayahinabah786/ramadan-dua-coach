@@ -9,7 +9,7 @@ Built with Next.js (App Router), TypeScript and Tailwind CSS. No login: progress
 - **Live app:** https://ramadan-dua-coach.vercel.app
 - **Who it's for:** new Muslims, reverts and anyone learning alone who feels shy saying du'as and greetings out loud. They can listen to a native voice or a Qārī, slow it down, record themselves, and get one gentle tip at a time. Every phrase shows its source.
 - **Why:** many new Muslims learn from screenshots and transliteration, with no one to hear them. The app gives them a private, judgment-free place to practise, and every gift goes to a community water well (sadaqah jariyah).
-- **For judges:** there is no login. Turn on **Judge Demo** in the header to pre-fill progress and see the seasonal features (last ten nights, Eid, the giving cards) outside Ramadan. Recording needs microphone permission in the browser.
+- **For judges:** there is no login. The Ramadan extras (greeting, last-ten-nights giving card, Ramadan & Eid packs) show all year. Turn on **Judge Demo** in the header to pre-fill sample progress. Recording needs microphone permission in the browser.
 - **Built during build week:** the first commit is 7 Dec 2026, 05:04 Pacific, after the 6 Dec 10 PM Pacific start.
 
 ### Tools we used
