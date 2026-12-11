@@ -28,11 +28,21 @@ const WUDU_STEPS = [
   "Say the testimony from the “After wuḍūʾ” card in this stage (Ashhadu an lā ilāha illa-llāh…). Many people then pray two rakʿahs.",
 ];
 
+const WUDU_REWARDS = [
+  "When you wash your face, every sin your eyes looked at leaves with the water; your hands, every sin they did; your feet, every sin they walked towards. You come out clean of sins (Muslim 244, Abū Hurayrah). In another report, the sins come out of the body, even from under the fingernails (Muslim 245, ʿUthmān).",
+  "On the Day of Resurrection the Prophet ﷺ will know his ummah by their shining faces and limbs, from the traces of wuḍūʾ (al-Bukhārī 136, Muslim 246, Abū Hurayrah).",
+  "Saying the testimony after wuḍūʾ: the eight gates of Paradise are opened for you, and you may enter by whichever you wish (Muslim 234, ʿUmar).",
+  "Two rakʿahs after wuḍūʾ, without letting your mind wander to worldly matters: your earlier sins are forgiven (al-Bukhārī 159, Muslim 226, ʿUthmān).",
+  "Two rakʿahs after wuḍūʾ, turning to them with your heart and your face: Paradise becomes due for you (Muslim 234, ʿUqbah ibn ʿĀmir).",
+  "Bilāl told the Prophet ﷺ his most hopeful deed was that he never made wuḍūʾ, day or night, without praying with it what was written for him; the Prophet ﷺ had heard his footsteps ahead of him in Paradise (al-Bukhārī 1149).",
+];
+
 const FIQH_SUNNAH = "https://qaf.ai/passages/";
 const WUDU_SOURCES = [
   { label: "the required parts and their order", id: "2c05b6aa-6e48-5371-9f2f-745c7927b9d3" },
   { label: "the sunnahs, including three times", id: "9a3875a2-e5c9-56b5-b41c-0929b15b6efd" },
-  { label: "the du'a after", id: "51c9cddc-b55e-5cdf-82aa-61f3dbaf31fd" },
+  { label: "the du'a after and the two rakʿahs", id: "51c9cddc-b55e-5cdf-82aa-61f3dbaf31fd" },
+  { label: "its virtues", id: "69522aaa-d1cd-52f4-bd62-b1eee38e331b" },
 ];
 
 const RAKAH_SOURCE = "https://qaf.ai/passages/25a80ce8-0874-5515-aa02-091701165834";
@@ -48,7 +58,17 @@ export function PrayerAtAGlance() {
             <li key={s}>{s}</li>
           ))}
         </ol>
+        <h4 className="mt-3 text-sm font-semibold text-forest">What wuḍūʾ is worth</h4>
+        <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-espresso/90" data-testid="wudu-rewards">
+          {WUDU_REWARDS.map((r) => (
+            <li key={r}>{r}</li>
+          ))}
+        </ul>
         <p className="mt-1 text-xs text-espresso/90">
+          These are promises from the Prophet ﷺ; only Allah knows what is accepted. Wuḍūʾ is worship in itself, not
+          only a way to be pure.
+        </p>
+        <p className="mt-3 text-xs text-espresso/90">
           Do the parts in this order, one after another. Three washes is the sunnah; going past three is wasteful, so
           do not add more. Once your skin is wet through, one wash of each part is also valid.
         </p>
